@@ -1,0 +1,107 @@
+[general]
+frequency = 10e9
+coord_tsv = "main_optimize_32el.tsv"
+#mag_tsv = "main_optimize_X_10_tmp.tsv"
+#phases_tsv = "main_optimize_X_10_tmp.tsv"
+scan_phi = 0
+scan_theta = 0
+
+[[tasks]]
+task = "plot_array"
+element_sx = 17e-3
+element_sy = 9e-3
+shape = "round"
+diameter = 200e-3
+#shape = "rect"
+#rect_sx = 150e-3
+#rect_sy = 120e-3
+
+[[tasks]]
+task = "uv_2d"
+step_u = 0.01
+step_v = 0.01
+
+[[tasks]]
+task = "uv_2d"
+step_u = 0.01
+step_v = 0.01
+scan_phi = 0
+scan_theta = 0
+
+[[tasks]]
+task = "uv_2d"
+step_u = 0.01
+step_v = 0.01
+scan_phi = 0
+scan_theta = 45
+
+[[tasks]]
+task = "uv_2d"
+step_u = 0.01
+step_v = 0.01
+scan_phi = 90
+scan_theta = 45
+
+[[tasks]]
+task = "uv_2d"
+step_u = 0.01
+step_v = 0.01
+scan_phi = 45
+scan_theta = 45
+
+[[tasks]]
+task = "uv_2d"
+step_u = 0.01
+step_v = 0.01
+scan_phi = 135
+scan_theta = 45
+
+#[[tasks]]
+#task = "theta_phi_2d"
+#theta_min = 0
+#theta_max = 90
+#theta_step = 0.5
+#phi_min = 0
+#phi_max = 360
+#phi_step = 0.5
+#fname_out = "dir_2d_theta_phi_out.txt"
+
+#[[tasks]]
+#task = "theta_phi_1d"
+#phi = 45
+#theta_step = 0.1
+#fname_out = ""
+
+[[tasks]]
+task = "save_tsv"
+tsv_out = "32_scan_default.tsv"
+
+[[tasks]]
+task = "save_tsv"
+tsv_out = "32_scan_phi_0_theta_0.tsv"
+scan_phi = 0
+scan_theta = 0
+
+[[tasks]]
+task = "save_tsv"
+tsv_out = "32_scan_phi_0_theta_45.tsv"
+scan_phi = 0
+scan_theta = 45
+
+[[tasks]]
+task = "save_tsv"
+tsv_out = "32_scan_phi_90_theta_45.tsv"
+scan_phi = 90
+scan_theta = 45
+
+[[tasks]]
+task = "save_tsv"
+tsv_out = "32_scan_phi_45_theta_45.tsv"
+scan_phi = 45
+scan_theta = 45
+
+[[tasks]]
+task = "save_tsv"
+tsv_out = "32_scan_phi_135_theta_45.tsv"
+scan_phi = 135
+scan_theta = 45
