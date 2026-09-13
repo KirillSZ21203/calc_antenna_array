@@ -3,7 +3,10 @@ import numpy.typing as npt
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
 
-from antarray.arrayfactor import ArrayFactor, PhaseCalculator
+try:
+    from .arrayfactor import ArrayFactor, PhaseCalculator
+except ImportError:  # pragma: no cover - compatibility for script execution
+    from arrayfactor import ArrayFactor, PhaseCalculator
 
 
 def get_lambda(freq: float) -> float:
@@ -54,8 +57,11 @@ def calc_F_theta_phi_norm(
     phi_mesh: npt.NDArray,
     A0: npt.NDArray,
     phases_rad: npt.NDArray,
-):
-    F = np.zeros_like(theta_mesh)
+    corrector: object | None = None,
+    ml_correction_rect1el: bool = False,
+    normalize: bool = True
+) -> npt.NDArray:
+    F = np.zeros(theta_mesh.shape, dtype=float)
 
     coord_x = coord[:, 0]
     coord_y = coord[:, 1]
@@ -74,8 +80,24 @@ def calc_F_theta_phi_norm(
             current_F = phased_array.getFactor(current_phi, current_theta, phases_rad)
             F[n_theta, n_phi] = current_F
 
-    F *= np.cos(np.deg2rad(theta_mesh))
-    return F / np.nanmax(F)
+    # cos(theta) принят в проекте как парциальная ДН излучателя по мощности.
+    # За передней полусферой отрицательная мощность физически невозможна.
+    element_power_pattern = np.clip(np.cos(np.deg2rad(theta_mesh)), 0.0, None)
+    F *= element_power_pattern
+
+    # ML-коррекция (если флаг включен и есть корректор)
+    if ml_correction_rect1el and corrector is not None:
+        raise ValueError(
+            "ML-коррекция больше не применяется внутри линейного расчёта. "
+            "Используйте antarray.ml.inference.GPRPatternCorrector и складывайте величины в дБ."
+        )
+
+    if normalize:
+        max_val = np.nanmax(F)
+        if max_val > 0:
+            F /= max_val
+
+    return F
 
 
 def get_side_lobes(F: npt.NDArray) -> list[tuple[int, int, float]]:
@@ -179,7 +201,12 @@ def get_directivity_theta_phi(
 ) -> float:
     theta_mesh_rad = np.deg2rad(theta_mesh_deg)
     sin_theta = np.sin(theta_mesh_rad)
-    tmp = np.sum(F_norm * sin_theta) * (
-        np.deg2rad(step_theta_deg) * np.deg2rad(step_phi_deg)
-    )
-    return 4 * np.pi / tmp
+    integrand = F_norm * sin_theta
+    dtheta = np.deg2rad(step_theta_deg)
+    dphi = np.deg2rad(step_phi_deg)
+    # Трапецеидальные веса не удваивают совпадающие границы 0° и 360°.
+    integral_theta = np.trapezoid(integrand, dx=dtheta, axis=1)
+    integral = np.trapezoid(integral_theta, dx=dphi, axis=0)
+    if not np.isfinite(integral) or integral <= 0.0:
+        raise ValueError("Интеграл мощности должен быть положительным и конечным")
+    return 4 * np.pi / integral

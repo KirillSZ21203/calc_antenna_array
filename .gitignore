@@ -1,0 +1,32 @@
+# Кэш Python
+__pycache__/
+*.py[cod]
+*.so
+
+# pytest
+.pytest_cache/
+
+# Специфичные папки проекта
+antarray/__pycache__/
+antarray/ml/__pycache__/
+antarray/ml/Farfield_Export_10GHz_2el/
+antarray/ml/models/old/
+
+# Тесты
+tests/__pycache__/
+
+# Прочее
+docs/
+files_from_colab/
+To-do.txt
+AGENTS.md
+2_el_default.tsv
+2_el_phi_0_theta_0.tsv
+
+# Окружения
+.venv/
+.env
+
+# IDE
+.idea/
+.vscode/

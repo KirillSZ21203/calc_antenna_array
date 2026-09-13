@@ -1,29 +1,5 @@
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
-"""
-Версия 1.3 (19.08.2025)
-    * Добавление type hints.
-    * Фазы излучателей рассчитываются вне класса ArrayFactor.
-
-Версия 1.2.2 (28.10.2024)
-    * Переписывание устаревшего кода.
-
-Версия 1.2.1 (08.02.2019)
-    * Форматирование кода.
-
-Версия 1.2 (22.01.2016)
-    * Исправление ошибок.
-
-Версия 1.1 (13.01.2016)
-    * Добавлен метод getPhase.
-
-Версия 1.2 (14.01.2016)
-    * ArrayFactor разделен на несколько классов.
-"""
-
-__version__ = "1.3"
-
-
 from collections.abc import Iterable
 
 import numpy as np
@@ -68,7 +44,10 @@ class ArrayFactor:
     def getNormFactor(self):
         """Возвращает число, на которое будет нормироваться поле в
         дальней зоне."""
-        return np.sum(self.A0)
+        norm = np.sum(self.A0)
+        if np.isclose(norm, 0.0):
+            raise ValueError("Сумма амплитуд возбуждения равна нулю; нормировка множителя невозможна")
+        return norm
 
     def _get_a(self, phi, theta):
         """
@@ -83,7 +62,7 @@ class ArrayFactor:
 
     def getFactor(self, phi_deg: float, theta_deg: float, phases_rad: NDArray):
         """
-        Возвращает значение множителя решетки в направлении
+        Возвращает нормированный множитель решетки по мощности |f|² в направлении
         phi_deg, theta_deg - угол наблюдения (в градусах)
         phases_rad - фазы излучателей (в радианах)
         """

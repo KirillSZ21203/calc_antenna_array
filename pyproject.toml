@@ -2,10 +2,14 @@
 name = "calc_array"
 version = "0.20"
 description = "Расчет ДН антенных решеток"
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.15"
 dependencies = [
-    "matplotlib>=3.10.3",
-    "numpy>=2.3.0",
+    "numpy>=2.1.0,<3",
+    "scipy>=1.14.0,<2",
+    "scikit-learn==1.8.0",
+    "pandas>=2.2.3,<3.1",
+    "matplotlib>=3.9.2,<4",
+    "joblib>=1.5,<2",
 ]
 
 [dependency-groups]

@@ -1,0 +1,86 @@
+1)
+----------------------------------------------------------------------------------------------
+Начат процесс обучения модели
+C:\Users\kiril\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: 
+The optimal value found for dimension 0 of parameter k1__k1__constant_value is close to the specified lower bound 0.001. 
+Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\kiril\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\gaussian_process\kernels.py:450: ConvergenceWarning: 
+The optimal value found for dimension 0 of parameter k1__k2__length_scale is close to the specified upper bound 100000.0. 
+Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\kiril\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\gaussian_process\kernels.py:450: ConvergenceWarning: 
+The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified upper bound 1.0. 
+Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+Обучение завершено за 255.125 секунд
+
+почему так:
+Ваш процессор считал задачу целых 4 минуты и выдал предупреждения ровно по одной простой причине: 
+модель запуталась, потому что мы дали ей слишком мало подсказок.
+
+Представьте, что вы учите человека. Вы даете ему 1000 карточек, и на каждой из них написано: 
+«Координата антенны = 10 мм». Но при этом ответы на карточках совершенно разные: на одной -2 дБ, на другой -15 дБ, на третьей 0 дБ. 
+Человек сойдет с ума, потому что условие везде одинаковое, а ответы — разные. Он скажет: «Это какой-то случайный шум, тут нет никакой логики!». 
+
+Ровно это вам и написала модель в своих ConvergenceWarning.
+Она не знает, что эти карточки — на самом деле замеры под разными углами.
+----------------------------------------------------------------------------------------------
+
+2) RBF(length_scale=[1.0]*len(cols), length_scale_bounds=(1e-5, 1e5))
+----------------------------------------------------------------------------------------------
+Длина обучающей выборки: 66
+Длина тестовой выборки: 17
+Начат процесс обучения модели
+C:\Users\kiril\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+Обучение завершено за 251.47295022010803 секунд
+
+Метрики на тестовых позициях:
+MAE: 0.1275013632159544 dB
+Сойдет.
+----------------------------------------------------------------------------------------------
+
+3) RBF(length_scale=[1.0]*len(cols), length_scale_bounds=(1e-7, 1e5))
+----------------------------------------------------------------------------------------------
+Длина обучающей выборки: 66
+Длина тестовой выборки: 17
+Начат процесс обучения модели
+C:\Users\kiril\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified lower bound 1e-07. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+Обучение завершено за 5 мин 9 сек
+
+Метрики на тестовых позициях:
+MAE: 0.5844605619683086 dB
+Доработать.
+----------------------------------------------------------------------------------------------
+
+4) RBF(length_scale=[1.0]*len(cols), length_scale_bounds=(1e-2, 1e5))
+----------------------------------------------------------------------------------------------
+Длина обучающей выборки: 66
+Длина тестовой выборки: 17
+Начат процесс обучения модели
+Обучение завершено за 8 мин 6 сек
+
+Метрики на тестовых позициях:
+MAE: 0.11252447284457827 dB
+Сойдет.
+
+(видимо, этот параметр влияет на переобучение)
+----------------------------------------------------------------------------------------------
+
+5) kernel = (
+        C(1.0, (1e-3, 1e3)) * 
+        Matern(length_scale=[1.0]*len(cols), length_scale_bounds=(1e-2, 1e5), nu=1.5)
+    )
+----------------------------------------------------------------------------------------------
+Начат процесс обучения модели
+Обучение завершено за 0 мин 28 сек
+
+Метрики на тестовых позициях:
+MAE: 10.584900097216673 dB
+Доработать.
+
+Как "спасти" метрики?
+----------------------------------------------------------------------------------------------
+

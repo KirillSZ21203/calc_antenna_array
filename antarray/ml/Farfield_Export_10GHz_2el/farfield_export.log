@@ -1,0 +1,1371 @@
+2026-09-07 13:09:02 | === START === Input: 9,73,1,1,74,1,1,0,90,45
+2026-09-07 13:09:02 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-07 13:09:02 | Geometries=2145; skipped=2665; files=12870; 10 GHz; Realized Gain; ports 1,2.
+2026-09-07 13:09:02 | Run: x1=9; x_el=1
+2026-09-07 13:09:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_1_000_1.txt
+2026-09-07 13:09:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_1_000_2.txt
+2026-09-07 13:09:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_1_045_1.txt
+2026-09-07 13:09:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_1_045_2.txt
+2026-09-07 13:09:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_1_090_1.txt
+2026-09-07 13:09:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_1_090_2.txt
+2026-09-07 13:09:23 | Progress: 0,0% (1/2145); files=6
+2026-09-07 13:09:23 | Run: x1=9; x_el=2
+2026-09-07 13:09:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_2_000_1.txt
+2026-09-07 13:09:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_2_000_2.txt
+2026-09-07 13:09:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_2_045_1.txt
+2026-09-07 13:09:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_2_045_2.txt
+2026-09-07 13:09:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_2_090_1.txt
+2026-09-07 13:09:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_2_090_2.txt
+2026-09-07 13:09:46 | Progress: 0,1% (2/2145); files=12
+2026-09-07 13:09:46 | Run: x1=9; x_el=3
+2026-09-07 13:10:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_3_000_1.txt
+2026-09-07 13:10:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_3_000_2.txt
+2026-09-07 13:10:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_3_045_1.txt
+2026-09-07 13:10:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_3_045_2.txt
+2026-09-07 13:10:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_3_090_1.txt
+2026-09-07 13:10:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_3_090_2.txt
+2026-09-07 13:10:12 | Progress: 0,1% (3/2145); files=18
+2026-09-07 13:10:12 | Run: x1=9; x_el=4
+2026-09-07 13:19:17 | === START === Input: 9,73,1,1,74,1,1,0,90,45
+2026-09-07 13:19:17 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-07 13:19:17 | Geometries=2145; skipped=2665; files=12870; 10 GHz; Realized Gain; ports 1,2.
+2026-09-07 13:19:17 | Existing geometries=3; existing files=18
+2026-09-07 13:19:17 | Skip geometry (all exports exist): x1=9; x_el=1
+2026-09-07 13:19:17 | Progress: 0,0% (1/2145); files=0
+2026-09-07 13:19:17 | Skip geometry (all exports exist): x1=9; x_el=2
+2026-09-07 13:19:17 | Progress: 0,1% (2/2145); files=0
+2026-09-07 13:19:17 | Skip geometry (all exports exist): x1=9; x_el=3
+2026-09-07 13:19:17 | Progress: 0,1% (3/2145); files=0
+2026-09-07 13:19:17 | Run: x1=9; x_el=4
+2026-09-07 13:19:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_4_000_1.txt
+2026-09-07 13:22:26 | === START === Input: 9,73,1,1,74,1,1,0,90,45
+2026-09-07 13:22:26 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-07 13:22:26 | Geometries=2145; skipped=2665; files=12870; 10 GHz; Realized Gain; ports 1,2.
+2026-09-07 13:22:26 | Existing geometries=3; existing files=20
+2026-09-07 13:22:26 | Skip geometry (all exports exist): x1=9; x_el=1
+2026-09-07 13:22:26 | Progress: 0,0% (1/2145); files=0
+2026-09-07 13:22:26 | Skip geometry (all exports exist): x1=9; x_el=2
+2026-09-07 13:22:26 | Progress: 0,1% (2/2145); files=0
+2026-09-07 13:22:26 | Skip geometry (all exports exist): x1=9; x_el=3
+2026-09-07 13:22:26 | Progress: 0,1% (3/2145); files=0
+2026-09-07 13:22:26 | Run: x1=9; x_el=4
+2026-09-07 13:22:43 | Skip file (already exists): C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_4_000_1.txt
+2026-09-07 13:22:43 | Skip file (already exists): C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_4_000_2.txt
+2026-09-07 13:22:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_4_045_1.txt
+2026-09-07 13:22:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_4_045_2.txt
+2026-09-07 13:22:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_4_090_1.txt
+2026-09-07 13:22:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_4_090_2.txt
+2026-09-07 13:22:49 | Progress: 0,2% (4/2145); files=4
+2026-09-07 13:22:49 | Run: x1=9; x_el=5
+2026-09-07 13:23:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_5_000_1.txt
+2026-09-07 13:23:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_5_000_2.txt
+2026-09-07 13:23:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_5_045_1.txt
+2026-09-07 13:23:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_5_045_2.txt
+2026-09-07 13:23:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_5_090_1.txt
+2026-09-07 13:23:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_5_090_2.txt
+2026-09-07 13:23:14 | Progress: 0,2% (5/2145); files=10
+2026-09-07 13:23:14 | Run: x1=9; x_el=6
+2026-09-07 13:23:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_6_000_1.txt
+2026-09-07 13:23:34 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_6_000_2.txt
+2026-09-07 13:23:35 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_6_045_1.txt
+2026-09-07 13:23:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_6_045_2.txt
+2026-09-07 13:23:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_6_090_1.txt
+2026-09-07 13:23:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_6_090_2.txt
+2026-09-07 13:23:38 | Progress: 0,3% (6/2145); files=16
+2026-09-07 13:23:38 | Run: x1=9; x_el=7
+2026-09-07 13:23:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_7_000_1.txt
+2026-09-07 13:24:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_7_000_2.txt
+2026-09-07 13:24:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_7_045_1.txt
+2026-09-07 13:24:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_7_045_2.txt
+2026-09-07 13:24:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_7_090_1.txt
+2026-09-07 13:24:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_7_090_2.txt
+2026-09-07 13:24:04 | Progress: 0,3% (7/2145); files=22
+2026-09-07 13:24:04 | Run: x1=9; x_el=8
+2026-09-07 13:24:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_8_000_1.txt
+2026-09-07 13:24:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_8_000_2.txt
+2026-09-07 13:24:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_8_045_1.txt
+2026-09-07 13:24:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_8_045_2.txt
+2026-09-07 13:24:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_8_090_1.txt
+2026-09-07 13:24:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_8_090_2.txt
+2026-09-07 13:24:29 | Progress: 0,4% (8/2145); files=28
+2026-09-07 13:24:29 | Run: x1=9; x_el=9
+2026-09-07 13:24:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_9_000_1.txt
+2026-09-07 13:24:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_9_000_2.txt
+2026-09-07 13:24:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_9_045_1.txt
+2026-09-07 13:24:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_9_045_2.txt
+2026-09-07 13:24:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_9_090_1.txt
+2026-09-07 13:24:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_9_090_2.txt
+2026-09-07 13:24:54 | Progress: 0,4% (9/2145); files=34
+2026-09-07 13:24:54 | Run: x1=9; x_el=10
+2026-09-07 13:25:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_10_000_1.txt
+2026-09-07 13:25:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_10_000_2.txt
+2026-09-07 13:25:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_10_045_1.txt
+2026-09-07 13:25:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_10_045_2.txt
+2026-09-07 13:25:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_10_090_1.txt
+2026-09-07 13:25:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_10_090_2.txt
+2026-09-07 13:25:19 | Progress: 0,5% (10/2145); files=40
+2026-09-07 13:25:19 | Run: x1=9; x_el=11
+2026-09-07 13:25:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_11_000_1.txt
+2026-09-07 13:25:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_11_000_2.txt
+2026-09-07 13:25:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_11_045_1.txt
+2026-09-07 13:25:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_11_045_2.txt
+2026-09-07 13:25:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_11_090_1.txt
+2026-09-07 13:25:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_11_090_2.txt
+2026-09-07 13:25:45 | Progress: 0,5% (11/2145); files=46
+2026-09-07 13:25:45 | Run: x1=9; x_el=12
+2026-09-07 13:26:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_12_000_1.txt
+2026-09-07 13:26:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_12_000_2.txt
+2026-09-07 13:26:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_12_045_1.txt
+2026-09-07 13:26:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_12_045_2.txt
+2026-09-07 13:26:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_12_090_1.txt
+2026-09-07 13:26:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_12_090_2.txt
+2026-09-07 13:26:11 | Progress: 0,6% (12/2145); files=52
+2026-09-07 13:26:11 | Run: x1=9; x_el=13
+2026-09-07 13:26:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_13_000_1.txt
+2026-09-07 13:26:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_13_000_2.txt
+2026-09-07 13:26:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_13_045_1.txt
+2026-09-07 13:26:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_13_045_2.txt
+2026-09-07 13:26:34 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_13_090_1.txt
+2026-09-07 13:26:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_13_090_2.txt
+2026-09-07 13:26:36 | Progress: 0,6% (13/2145); files=58
+2026-09-07 13:26:36 | Run: x1=9; x_el=14
+2026-09-07 13:26:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_14_000_1.txt
+2026-09-07 13:26:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_14_000_2.txt
+2026-09-07 13:26:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_14_045_1.txt
+2026-09-07 13:27:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_14_045_2.txt
+2026-09-07 13:27:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_14_090_1.txt
+2026-09-07 13:27:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_14_090_2.txt
+2026-09-07 13:27:02 | Progress: 0,7% (14/2145); files=64
+2026-09-07 13:27:02 | Run: x1=9; x_el=15
+2026-09-07 13:27:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_15_000_1.txt
+2026-09-07 13:27:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_15_000_2.txt
+2026-09-07 13:27:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_15_045_1.txt
+2026-09-07 13:27:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_15_045_2.txt
+2026-09-07 13:27:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_15_090_1.txt
+2026-09-07 13:27:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_15_090_2.txt
+2026-09-07 13:27:28 | Progress: 0,7% (15/2145); files=70
+2026-09-07 13:27:28 | Run: x1=9; x_el=16
+2026-09-07 13:27:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_16_000_1.txt
+2026-09-07 13:27:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_16_000_2.txt
+2026-09-07 13:27:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_16_045_1.txt
+2026-09-07 13:27:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_16_045_2.txt
+2026-09-07 13:27:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_16_090_1.txt
+2026-09-07 13:27:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_16_090_2.txt
+2026-09-07 13:27:53 | Progress: 0,7% (16/2145); files=76
+2026-09-07 13:27:53 | Run: x1=9; x_el=17
+2026-09-07 13:28:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_17_000_1.txt
+2026-09-07 13:28:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_17_000_2.txt
+2026-09-07 13:28:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_17_045_1.txt
+2026-09-07 13:28:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_17_045_2.txt
+2026-09-07 13:28:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_17_090_1.txt
+2026-09-07 13:28:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_17_090_2.txt
+2026-09-07 13:28:19 | Progress: 0,8% (17/2145); files=82
+2026-09-07 13:28:19 | Run: x1=9; x_el=18
+2026-09-07 13:28:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_18_000_1.txt
+2026-09-07 13:28:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_18_000_2.txt
+2026-09-07 13:28:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_18_045_1.txt
+2026-09-07 13:28:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_18_045_2.txt
+2026-09-07 13:28:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_18_090_1.txt
+2026-09-07 13:28:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_18_090_2.txt
+2026-09-07 13:28:45 | Progress: 0,8% (18/2145); files=88
+2026-09-07 13:28:45 | Run: x1=9; x_el=19
+2026-09-07 13:29:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_19_000_1.txt
+2026-09-07 13:29:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_19_000_2.txt
+2026-09-07 13:29:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_19_045_1.txt
+2026-09-07 13:29:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_19_045_2.txt
+2026-09-07 13:29:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_19_090_1.txt
+2026-09-07 13:29:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_19_090_2.txt
+2026-09-07 13:29:12 | Progress: 0,9% (19/2145); files=94
+2026-09-07 13:29:12 | Run: x1=9; x_el=20
+2026-09-07 13:29:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_20_000_1.txt
+2026-09-07 13:29:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_20_000_2.txt
+2026-09-07 13:29:34 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_20_045_1.txt
+2026-09-07 13:29:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_20_090_1.txt
+2026-09-07 13:29:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_20_090_2.txt
+2026-09-07 13:29:37 | Progress: 0,9% (20/2145); files=100
+2026-09-07 13:29:37 | Run: x1=9; x_el=21
+2026-09-07 13:29:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_21_000_1.txt
+2026-09-07 13:30:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_21_000_2.txt
+2026-09-07 13:30:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_21_045_1.txt
+2026-09-07 13:30:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_21_045_2.txt
+2026-09-07 13:30:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_21_090_1.txt
+2026-09-07 13:30:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_21_090_2.txt
+2026-09-07 13:30:04 | Progress: 1,0% (21/2145); files=106
+2026-09-07 13:30:04 | Run: x1=9; x_el=22
+2026-09-07 13:30:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_22_000_1.txt
+2026-09-07 13:30:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_22_000_2.txt
+2026-09-07 13:30:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_22_045_1.txt
+2026-09-07 13:30:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_22_045_2.txt
+2026-09-07 13:30:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_22_090_1.txt
+2026-09-07 13:30:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_22_090_2.txt
+2026-09-07 13:30:29 | Progress: 1,0% (22/2145); files=112
+2026-09-07 13:30:29 | Run: x1=9; x_el=23
+2026-09-07 13:30:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_23_000_1.txt
+2026-09-07 13:30:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_23_000_2.txt
+2026-09-07 13:30:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_23_045_1.txt
+2026-09-07 13:30:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_23_045_2.txt
+2026-09-07 13:30:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_23_090_1.txt
+2026-09-07 13:30:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_23_090_2.txt
+2026-09-07 13:30:55 | Progress: 1,1% (23/2145); files=118
+2026-09-07 13:30:55 | Run: x1=9; x_el=24
+2026-09-07 13:31:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_24_000_1.txt
+2026-09-07 13:31:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_24_000_2.txt
+2026-09-07 13:31:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_24_045_1.txt
+2026-09-07 13:31:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_24_045_2.txt
+2026-09-07 13:31:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_24_090_1.txt
+2026-09-07 13:31:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_24_090_2.txt
+2026-09-07 13:31:21 | Progress: 1,1% (24/2145); files=124
+2026-09-07 13:31:21 | Run: x1=9; x_el=25
+2026-09-07 13:31:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_25_000_1.txt
+2026-09-07 13:31:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_25_000_2.txt
+2026-09-07 13:31:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_25_045_1.txt
+2026-09-07 13:31:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_25_045_2.txt
+2026-09-07 13:31:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_25_090_1.txt
+2026-09-07 13:31:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_25_090_2.txt
+2026-09-07 13:31:47 | Progress: 1,2% (25/2145); files=130
+2026-09-07 13:31:47 | Run: x1=9; x_el=26
+2026-09-07 13:32:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_26_000_1.txt
+2026-09-07 13:32:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_26_000_2.txt
+2026-09-07 13:32:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_26_045_1.txt
+2026-09-07 13:32:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_26_045_2.txt
+2026-09-07 13:32:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_26_090_1.txt
+2026-09-07 13:32:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_26_090_2.txt
+2026-09-07 13:32:13 | Progress: 1,2% (26/2145); files=136
+2026-09-07 13:32:13 | Run: x1=9; x_el=27
+2026-09-07 13:32:35 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_27_000_1.txt
+2026-09-07 13:32:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_27_000_2.txt
+2026-09-07 13:32:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_27_045_1.txt
+2026-09-07 13:32:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_27_045_2.txt
+2026-09-07 13:32:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_27_090_1.txt
+2026-09-07 13:32:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_27_090_2.txt
+2026-09-07 13:32:41 | Progress: 1,3% (27/2145); files=142
+2026-09-07 13:32:41 | Run: x1=9; x_el=28
+2026-09-07 13:33:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_28_000_1.txt
+2026-09-07 13:33:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_28_000_2.txt
+2026-09-07 13:33:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_28_045_1.txt
+2026-09-07 13:33:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_28_045_2.txt
+2026-09-07 13:33:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_28_090_1.txt
+2026-09-07 13:33:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_28_090_2.txt
+2026-09-07 13:33:07 | Progress: 1,3% (28/2145); files=148
+2026-09-07 13:33:07 | Run: x1=9; x_el=29
+2026-09-07 13:33:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_29_000_1.txt
+2026-09-07 13:33:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_29_000_2.txt
+2026-09-07 13:33:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_29_045_1.txt
+2026-09-07 13:33:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_29_045_2.txt
+2026-09-07 13:33:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_29_090_1.txt
+2026-09-07 13:33:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_29_090_2.txt
+2026-09-07 13:33:33 | Progress: 1,4% (29/2145); files=154
+2026-09-07 13:33:33 | Run: x1=9; x_el=30
+2026-09-07 13:33:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_30_000_1.txt
+2026-09-07 13:33:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_30_000_2.txt
+2026-09-07 13:33:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_30_045_1.txt
+2026-09-07 13:33:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_30_045_2.txt
+2026-09-07 13:33:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_30_090_1.txt
+2026-09-07 13:33:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_30_090_2.txt
+2026-09-07 13:33:59 | Progress: 1,4% (30/2145); files=160
+2026-09-07 13:33:59 | Run: x1=9; x_el=31
+2026-09-07 13:34:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_31_000_1.txt
+2026-09-07 13:34:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_31_000_2.txt
+2026-09-07 13:34:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_31_045_1.txt
+2026-09-07 13:34:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_31_045_2.txt
+2026-09-07 13:34:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_31_090_1.txt
+2026-09-07 13:34:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_31_090_2.txt
+2026-09-07 13:34:26 | Progress: 1,4% (31/2145); files=166
+2026-09-07 13:34:26 | Run: x1=9; x_el=32
+2026-09-07 13:34:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_32_000_1.txt
+2026-09-07 13:34:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_32_000_2.txt
+2026-09-07 13:34:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_32_045_1.txt
+2026-09-07 13:34:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_32_045_2.txt
+2026-09-07 13:34:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_32_090_1.txt
+2026-09-07 13:34:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_32_090_2.txt
+2026-09-07 13:34:51 | Progress: 1,5% (32/2145); files=172
+2026-09-07 13:34:51 | Run: x1=9; x_el=33
+2026-09-07 13:35:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_33_000_1.txt
+2026-09-07 13:35:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_33_000_2.txt
+2026-09-07 13:35:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_33_045_1.txt
+2026-09-07 13:35:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_33_045_2.txt
+2026-09-07 13:35:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_33_090_1.txt
+2026-09-07 13:35:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_33_090_2.txt
+2026-09-07 13:35:17 | Progress: 1,5% (33/2145); files=178
+2026-09-07 13:35:17 | Run: x1=9; x_el=34
+2026-09-07 13:35:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_34_000_1.txt
+2026-09-07 13:35:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_34_000_2.txt
+2026-09-07 13:35:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_34_045_1.txt
+2026-09-07 13:35:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_34_045_2.txt
+2026-09-07 13:35:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_34_090_1.txt
+2026-09-07 13:35:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_34_090_2.txt
+2026-09-07 13:35:45 | Progress: 1,6% (34/2145); files=184
+2026-09-07 13:35:45 | Run: x1=9; x_el=35
+2026-09-07 13:36:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_35_000_1.txt
+2026-09-07 13:36:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_35_000_2.txt
+2026-09-07 13:36:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_35_045_1.txt
+2026-09-07 13:36:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_35_045_2.txt
+2026-09-07 13:36:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_35_090_1.txt
+2026-09-07 13:36:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_35_090_2.txt
+2026-09-07 13:36:12 | Progress: 1,6% (35/2145); files=190
+2026-09-07 13:36:12 | Run: x1=9; x_el=36
+2026-09-07 13:36:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_36_000_1.txt
+2026-09-07 13:36:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_36_000_2.txt
+2026-09-07 13:36:34 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_36_045_1.txt
+2026-09-07 13:36:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_36_045_2.txt
+2026-09-07 13:36:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_36_090_1.txt
+2026-09-07 13:36:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_36_090_2.txt
+2026-09-07 13:36:37 | Progress: 1,7% (36/2145); files=196
+2026-09-07 13:36:37 | Run: x1=9; x_el=37
+2026-09-07 13:36:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_37_000_1.txt
+2026-09-07 13:36:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_37_000_2.txt
+2026-09-07 13:37:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_37_045_1.txt
+2026-09-07 13:37:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_37_045_2.txt
+2026-09-07 13:37:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_37_090_1.txt
+2026-09-07 13:37:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_37_090_2.txt
+2026-09-07 13:37:04 | Progress: 1,7% (37/2145); files=202
+2026-09-07 13:37:04 | Run: x1=9; x_el=38
+2026-09-07 13:37:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_38_000_1.txt
+2026-09-07 13:37:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_38_000_2.txt
+2026-09-07 13:37:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_38_045_1.txt
+2026-09-07 13:37:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_38_045_2.txt
+2026-09-07 13:37:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_38_090_1.txt
+2026-09-07 13:37:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_38_090_2.txt
+2026-09-07 13:37:31 | Progress: 1,8% (38/2145); files=208
+2026-09-07 13:37:31 | Run: x1=9; x_el=39
+2026-09-07 13:37:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_39_000_1.txt
+2026-09-07 13:37:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_39_000_2.txt
+2026-09-07 13:37:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_39_045_1.txt
+2026-09-07 13:37:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_39_045_2.txt
+2026-09-07 13:37:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_39_090_1.txt
+2026-09-07 13:37:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_39_090_2.txt
+2026-09-07 13:37:59 | Progress: 1,8% (39/2145); files=214
+2026-09-07 13:37:59 | Run: x1=9; x_el=40
+2026-09-07 13:38:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_40_000_1.txt
+2026-09-07 13:38:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_40_000_2.txt
+2026-09-07 13:38:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_40_045_1.txt
+2026-09-07 13:38:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_40_045_2.txt
+2026-09-07 13:38:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_40_090_1.txt
+2026-09-07 13:38:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_40_090_2.txt
+2026-09-07 13:38:26 | Progress: 1,9% (40/2145); files=220
+2026-09-07 13:38:26 | Run: x1=9; x_el=41
+2026-09-07 13:38:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_41_000_1.txt
+2026-09-07 13:38:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_41_000_2.txt
+2026-09-07 13:38:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_41_045_1.txt
+2026-09-07 13:38:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_41_045_2.txt
+2026-09-07 13:38:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_41_090_1.txt
+2026-09-07 13:38:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_41_090_2.txt
+2026-09-07 13:38:52 | Progress: 1,9% (41/2145); files=226
+2026-09-07 13:38:52 | Run: x1=9; x_el=42
+2026-09-07 13:39:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_42_000_1.txt
+2026-09-07 13:39:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_42_000_2.txt
+2026-09-07 13:39:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_42_045_1.txt
+2026-09-07 13:39:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_42_045_2.txt
+2026-09-07 13:39:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_42_090_1.txt
+2026-09-07 13:39:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_42_090_2.txt
+2026-09-07 13:39:20 | Progress: 2,0% (42/2145); files=232
+2026-09-07 13:39:20 | Run: x1=9; x_el=43
+2026-09-07 13:39:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_43_000_1.txt
+2026-09-07 13:39:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_43_000_2.txt
+2026-09-07 13:39:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_43_045_1.txt
+2026-09-07 13:39:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_43_045_2.txt
+2026-09-07 13:39:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_43_090_1.txt
+2026-09-07 13:39:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_43_090_2.txt
+2026-09-07 13:39:46 | Progress: 2,0% (43/2145); files=238
+2026-09-07 13:39:46 | Run: x1=9; x_el=44
+2026-09-07 13:40:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_44_000_1.txt
+2026-09-07 13:40:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_44_000_2.txt
+2026-09-07 13:40:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_44_045_1.txt
+2026-09-07 13:40:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_44_045_2.txt
+2026-09-07 13:40:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_44_090_1.txt
+2026-09-07 13:40:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_44_090_2.txt
+2026-09-07 13:40:12 | Progress: 2,1% (44/2145); files=244
+2026-09-07 13:40:12 | Run: x1=9; x_el=45
+2026-09-07 13:40:35 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_45_000_1.txt
+2026-09-07 13:40:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_45_000_2.txt
+2026-09-07 13:40:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_45_045_1.txt
+2026-09-07 13:40:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_45_045_2.txt
+2026-09-07 13:40:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_45_090_1.txt
+2026-09-07 13:40:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_45_090_2.txt
+2026-09-07 13:40:41 | Progress: 2,1% (45/2145); files=250
+2026-09-07 13:40:41 | Run: x1=9; x_el=46
+2026-09-07 13:41:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_46_000_1.txt
+2026-09-07 13:41:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_46_000_2.txt
+2026-09-07 13:41:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_46_045_1.txt
+2026-09-07 13:41:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_46_045_2.txt
+2026-09-07 13:41:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_46_090_1.txt
+2026-09-07 13:41:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_46_090_2.txt
+2026-09-07 13:41:12 | Progress: 2,1% (46/2145); files=256
+2026-09-07 13:41:12 | Run: x1=9; x_el=47
+2026-09-07 13:41:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_47_000_1.txt
+2026-09-07 13:41:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_47_000_2.txt
+2026-09-07 13:41:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_47_045_1.txt
+2026-09-07 13:41:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_47_045_2.txt
+2026-09-07 13:41:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_47_090_1.txt
+2026-09-07 13:41:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_47_090_2.txt
+2026-09-07 13:41:41 | Progress: 2,2% (47/2145); files=262
+2026-09-07 13:41:41 | Run: x1=9; x_el=48
+2026-09-07 13:42:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_48_000_1.txt
+2026-09-07 13:42:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_48_000_2.txt
+2026-09-07 13:42:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_48_045_1.txt
+2026-09-07 13:42:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_48_045_2.txt
+2026-09-07 13:42:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_48_090_1.txt
+2026-09-07 13:42:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_48_090_2.txt
+2026-09-07 13:42:12 | Progress: 2,2% (48/2145); files=268
+2026-09-07 13:42:12 | Run: x1=9; x_el=49
+2026-09-07 13:42:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_49_000_1.txt
+2026-09-07 13:42:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_49_000_2.txt
+2026-09-07 13:42:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_49_045_1.txt
+2026-09-07 13:42:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_49_045_2.txt
+2026-09-07 13:42:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_49_090_1.txt
+2026-09-07 13:42:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_49_090_2.txt
+2026-09-07 13:42:44 | Progress: 2,3% (49/2145); files=274
+2026-09-07 13:42:44 | Run: x1=9; x_el=50
+2026-09-07 13:43:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_50_000_1.txt
+2026-09-07 13:43:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_50_000_2.txt
+2026-09-07 13:43:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_50_045_1.txt
+2026-09-07 13:43:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_50_045_2.txt
+2026-09-07 13:43:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_50_090_1.txt
+2026-09-07 13:43:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_50_090_2.txt
+2026-09-07 13:43:16 | Progress: 2,3% (50/2145); files=280
+2026-09-07 13:43:16 | Run: x1=9; x_el=51
+2026-09-07 13:43:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_51_000_1.txt
+2026-09-07 13:43:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_51_000_2.txt
+2026-09-07 13:43:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_51_045_1.txt
+2026-09-07 13:43:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_51_045_2.txt
+2026-09-07 13:43:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_51_090_1.txt
+2026-09-07 13:43:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_51_090_2.txt
+2026-09-07 13:43:47 | Progress: 2,4% (51/2145); files=286
+2026-09-07 13:43:47 | Run: x1=9; x_el=52
+2026-09-07 13:44:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_52_000_1.txt
+2026-09-07 13:44:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_52_000_2.txt
+2026-09-07 13:44:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_52_045_1.txt
+2026-09-07 13:44:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_52_045_2.txt
+2026-09-07 13:44:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_52_090_1.txt
+2026-09-07 13:44:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_52_090_2.txt
+2026-09-07 13:44:19 | Progress: 2,4% (52/2145); files=292
+2026-09-07 13:44:19 | Run: x1=9; x_el=53
+2026-09-07 13:44:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_53_000_1.txt
+2026-09-07 13:44:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_53_000_2.txt
+2026-09-07 13:44:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_53_045_1.txt
+2026-09-07 13:44:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_53_045_2.txt
+2026-09-07 13:44:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_53_090_1.txt
+2026-09-07 13:44:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_53_090_2.txt
+2026-09-07 13:44:51 | Progress: 2,5% (53/2145); files=298
+2026-09-07 13:44:51 | Run: x1=9; x_el=54
+2026-09-07 13:45:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_54_000_1.txt
+2026-09-07 13:45:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_54_000_2.txt
+2026-09-07 13:45:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_54_045_1.txt
+2026-09-07 13:45:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_54_045_2.txt
+2026-09-07 13:45:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_54_090_1.txt
+2026-09-07 13:45:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_54_090_2.txt
+2026-09-07 13:45:21 | Progress: 2,5% (54/2145); files=304
+2026-09-07 13:45:21 | Run: x1=9; x_el=55
+2026-09-07 13:45:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_55_000_1.txt
+2026-09-07 13:45:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_55_000_2.txt
+2026-09-07 13:45:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_55_045_1.txt
+2026-09-07 13:45:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_55_045_2.txt
+2026-09-07 13:45:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_55_090_1.txt
+2026-09-07 13:45:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_55_090_2.txt
+2026-09-07 13:45:53 | Progress: 2,6% (55/2145); files=310
+2026-09-07 13:45:53 | Run: x1=9; x_el=56
+2026-09-07 13:46:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_56_000_1.txt
+2026-09-07 13:46:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_56_000_2.txt
+2026-09-07 13:46:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_56_045_1.txt
+2026-09-07 13:46:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_56_045_2.txt
+2026-09-07 13:46:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_56_090_1.txt
+2026-09-07 13:46:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_56_090_2.txt
+2026-09-07 13:46:23 | Progress: 2,6% (56/2145); files=316
+2026-09-07 13:46:23 | Run: x1=9; x_el=57
+2026-09-07 13:46:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_57_000_1.txt
+2026-09-07 13:46:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_57_000_2.txt
+2026-09-07 13:46:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_57_045_1.txt
+2026-09-07 13:46:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_57_045_2.txt
+2026-09-07 13:46:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_57_090_1.txt
+2026-09-07 13:46:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_57_090_2.txt
+2026-09-07 13:46:55 | Progress: 2,7% (57/2145); files=322
+2026-09-07 13:46:55 | Run: x1=9; x_el=58
+2026-09-07 13:47:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_58_000_1.txt
+2026-09-07 13:47:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_58_000_2.txt
+2026-09-07 13:47:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_58_045_1.txt
+2026-09-07 13:47:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_58_045_2.txt
+2026-09-07 13:47:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_58_090_1.txt
+2026-09-07 13:47:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_58_090_2.txt
+2026-09-07 13:47:25 | Progress: 2,7% (58/2145); files=328
+2026-09-07 13:47:25 | Run: x1=9; x_el=59
+2026-09-07 13:47:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_59_000_1.txt
+2026-09-07 13:47:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_59_000_2.txt
+2026-09-07 13:47:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_59_045_1.txt
+2026-09-07 13:47:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_59_045_2.txt
+2026-09-07 13:47:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_59_090_1.txt
+2026-09-07 13:47:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_59_090_2.txt
+2026-09-07 13:47:55 | Progress: 2,8% (59/2145); files=334
+2026-09-07 13:47:55 | Run: x1=9; x_el=60
+2026-09-07 13:48:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_60_000_1.txt
+2026-09-07 13:48:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_60_000_2.txt
+2026-09-07 13:48:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_60_045_1.txt
+2026-09-07 13:48:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_60_045_2.txt
+2026-09-07 13:48:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_60_090_1.txt
+2026-09-07 13:48:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_60_090_2.txt
+2026-09-07 13:48:28 | Progress: 2,8% (60/2145); files=340
+2026-09-07 13:48:28 | Run: x1=9; x_el=61
+2026-09-07 13:48:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_61_000_1.txt
+2026-09-07 13:48:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_61_000_2.txt
+2026-09-07 13:48:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_61_045_1.txt
+2026-09-07 13:48:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_61_045_2.txt
+2026-09-07 13:48:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_61_090_1.txt
+2026-09-07 13:49:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_61_090_2.txt
+2026-09-07 13:49:00 | Progress: 2,8% (61/2145); files=346
+2026-09-07 13:49:00 | Run: x1=9; x_el=62
+2026-09-07 13:49:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_62_000_1.txt
+2026-09-07 13:49:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_62_000_2.txt
+2026-09-07 13:49:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_62_045_1.txt
+2026-09-07 13:49:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_62_045_2.txt
+2026-09-07 13:49:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_62_090_1.txt
+2026-09-07 13:49:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_62_090_2.txt
+2026-09-07 13:49:30 | Progress: 2,9% (62/2145); files=352
+2026-09-07 13:49:30 | Run: x1=9; x_el=63
+2026-09-07 13:49:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_63_000_1.txt
+2026-09-07 13:49:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_63_000_2.txt
+2026-09-07 13:49:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_63_045_1.txt
+2026-09-07 13:49:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_63_045_2.txt
+2026-09-07 13:50:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_63_090_1.txt
+2026-09-07 13:50:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_63_090_2.txt
+2026-09-07 13:50:02 | Progress: 2,9% (63/2145); files=358
+2026-09-07 13:50:02 | Run: x1=9; x_el=64
+2026-09-07 13:50:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_64_000_1.txt
+2026-09-07 13:50:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_64_000_2.txt
+2026-09-07 13:50:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_64_045_1.txt
+2026-09-07 13:50:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_64_045_2.txt
+2026-09-07 13:50:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_64_090_1.txt
+2026-09-07 13:50:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_64_090_2.txt
+2026-09-07 13:50:33 | Progress: 3,0% (64/2145); files=364
+2026-09-07 13:50:33 | Run: x1=9; x_el=65
+2026-09-07 13:50:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_65_000_1.txt
+2026-09-07 13:51:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_65_000_2.txt
+2026-09-07 13:51:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_65_045_1.txt
+2026-09-07 13:51:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_65_045_2.txt
+2026-09-07 13:51:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_65_090_1.txt
+2026-09-07 13:51:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\9_65_090_2.txt
+2026-09-07 13:51:05 | Progress: 3,0% (65/2145); files=370
+2026-09-07 13:51:05 | Run: x1=10; x_el=1
+2026-09-07 13:51:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_1_000_1.txt
+2026-09-07 13:51:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_1_000_2.txt
+2026-09-07 13:51:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_1_045_1.txt
+2026-09-07 13:51:35 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_1_045_2.txt
+2026-09-07 13:51:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_1_090_1.txt
+2026-09-07 13:51:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_1_090_2.txt
+2026-09-07 13:51:37 | Progress: 3,1% (66/2145); files=376
+2026-09-07 13:51:37 | Run: x1=10; x_el=2
+2026-09-07 13:52:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_2_000_1.txt
+2026-09-07 13:52:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_2_000_2.txt
+2026-09-07 13:52:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_2_045_1.txt
+2026-09-07 13:52:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_2_045_2.txt
+2026-09-07 13:52:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_2_090_1.txt
+2026-09-07 13:52:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_2_090_2.txt
+2026-09-07 13:52:08 | Progress: 3,1% (67/2145); files=382
+2026-09-07 13:52:08 | Run: x1=10; x_el=3
+2026-09-07 13:52:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_3_000_1.txt
+2026-09-07 13:52:35 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_3_000_2.txt
+2026-09-07 13:52:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_3_045_1.txt
+2026-09-07 13:52:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_3_045_2.txt
+2026-09-07 13:52:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_3_090_1.txt
+2026-09-07 13:52:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_3_090_2.txt
+2026-09-07 13:52:39 | Progress: 3,2% (68/2145); files=388
+2026-09-07 13:52:39 | Run: x1=10; x_el=4
+2026-09-07 13:53:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_4_000_1.txt
+2026-09-07 13:53:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_4_000_2.txt
+2026-09-07 13:53:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_4_045_1.txt
+2026-09-07 13:53:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_4_045_2.txt
+2026-09-07 13:53:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_4_090_1.txt
+2026-09-07 13:53:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_4_090_2.txt
+2026-09-07 13:53:11 | Progress: 3,2% (69/2145); files=394
+2026-09-07 13:53:11 | Run: x1=10; x_el=5
+2026-09-07 13:53:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_5_000_1.txt
+2026-09-07 13:53:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_5_000_2.txt
+2026-09-07 13:53:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_5_045_1.txt
+2026-09-07 13:53:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_5_045_2.txt
+2026-09-07 13:53:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_5_090_1.txt
+2026-09-07 13:53:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_5_090_2.txt
+2026-09-07 13:53:45 | Progress: 3,3% (70/2145); files=400
+2026-09-07 13:53:45 | Run: x1=10; x_el=6
+2026-09-07 13:54:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_6_000_1.txt
+2026-09-07 13:54:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_6_000_2.txt
+2026-09-07 13:54:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_6_045_1.txt
+2026-09-07 13:54:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_6_045_2.txt
+2026-09-07 13:54:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_6_090_1.txt
+2026-09-07 13:54:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_6_090_2.txt
+2026-09-07 13:54:18 | Progress: 3,3% (71/2145); files=406
+2026-09-07 13:54:18 | Run: x1=10; x_el=7
+2026-09-07 13:54:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_7_000_1.txt
+2026-09-07 13:54:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_7_000_2.txt
+2026-09-07 13:54:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_7_045_1.txt
+2026-09-07 13:54:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_7_045_2.txt
+2026-09-07 13:54:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_7_090_1.txt
+2026-09-07 13:54:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_7_090_2.txt
+2026-09-07 13:54:51 | Progress: 3,4% (72/2145); files=412
+2026-09-07 13:54:51 | Run: x1=10; x_el=8
+2026-09-07 13:55:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_8_000_1.txt
+2026-09-07 13:55:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_8_000_2.txt
+2026-09-07 13:55:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_8_045_1.txt
+2026-09-07 13:55:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_8_045_2.txt
+2026-09-07 13:55:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_8_090_1.txt
+2026-09-07 13:55:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_8_090_2.txt
+2026-09-07 13:55:23 | Progress: 3,4% (73/2145); files=418
+2026-09-07 13:55:23 | Run: x1=10; x_el=9
+2026-09-07 13:55:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_9_000_1.txt
+2026-09-07 13:55:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_9_000_2.txt
+2026-09-07 13:55:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_9_045_1.txt
+2026-09-07 13:55:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_9_045_2.txt
+2026-09-07 13:55:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_9_090_1.txt
+2026-09-07 13:55:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_9_090_2.txt
+2026-09-07 13:55:58 | Progress: 3,4% (74/2145); files=424
+2026-09-07 13:55:58 | Run: x1=10; x_el=10
+2026-09-07 13:56:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_10_000_1.txt
+2026-09-07 13:56:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_10_000_2.txt
+2026-09-07 13:56:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_10_045_1.txt
+2026-09-07 13:56:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_10_045_2.txt
+2026-09-07 13:56:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_10_090_1.txt
+2026-09-07 13:56:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_10_090_2.txt
+2026-09-07 13:56:29 | Progress: 3,5% (75/2145); files=430
+2026-09-07 13:56:29 | Run: x1=10; x_el=11
+2026-09-07 13:56:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_11_000_1.txt
+2026-09-07 13:56:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_11_000_2.txt
+2026-09-07 13:56:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_11_045_1.txt
+2026-09-07 13:56:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_11_045_2.txt
+2026-09-07 13:56:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_11_090_1.txt
+2026-09-07 13:56:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_11_090_2.txt
+2026-09-07 13:56:58 | Progress: 3,5% (76/2145); files=436
+2026-09-07 13:56:58 | Run: x1=10; x_el=12
+2026-09-07 13:57:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_12_000_1.txt
+2026-09-07 13:57:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_12_000_2.txt
+2026-09-07 13:57:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_12_045_1.txt
+2026-09-07 13:57:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_12_045_2.txt
+2026-09-07 13:57:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_12_090_1.txt
+2026-09-07 13:57:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_12_090_2.txt
+2026-09-07 13:57:30 | Progress: 3,6% (77/2145); files=442
+2026-09-07 13:57:30 | Run: x1=10; x_el=13
+2026-09-07 13:57:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_13_000_1.txt
+2026-09-07 13:57:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_13_000_2.txt
+2026-09-07 13:58:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_13_045_1.txt
+2026-09-07 13:58:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_13_045_2.txt
+2026-09-07 13:58:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_13_090_1.txt
+2026-09-07 13:58:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_13_090_2.txt
+2026-09-07 13:58:03 | Progress: 3,6% (78/2145); files=448
+2026-09-07 13:58:03 | Run: x1=10; x_el=14
+2026-09-07 13:58:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_14_000_1.txt
+2026-09-07 13:58:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_14_000_2.txt
+2026-09-07 13:58:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_14_045_1.txt
+2026-09-07 13:58:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_14_045_2.txt
+2026-09-07 13:58:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_14_090_1.txt
+2026-09-07 13:58:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_14_090_2.txt
+2026-09-07 13:58:33 | Progress: 3,7% (79/2145); files=454
+2026-09-07 13:58:33 | Run: x1=10; x_el=15
+2026-09-07 13:58:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_15_000_1.txt
+2026-09-07 13:59:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_15_000_2.txt
+2026-09-07 13:59:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_15_045_1.txt
+2026-09-07 13:59:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_15_045_2.txt
+2026-09-07 13:59:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_15_090_1.txt
+2026-09-07 13:59:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\10_15_090_2.txt
+2026-09-07 13:59:05 | Progress: 3,7% (80/2145); files=460
+2026-09-07 13:59:05 | Run: x1=10; x_el=16
+2026-09-08 11:02:19 | === START === Input: 9,73,6,1,74,6,1,0,90,45
+2026-09-08 11:02:19 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-08 11:02:19 | Geometries=66; skipped=77; files=396; 10 GHz; Realized Gain; ports 1,2.
+2026-09-08 11:02:19 | Existing geometries=11; existing files=66
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=1
+2026-09-08 11:02:19 | Progress: 1,5% (1/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=7
+2026-09-08 11:02:19 | Progress: 3,0% (2/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=13
+2026-09-08 11:02:19 | Progress: 4,5% (3/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=19
+2026-09-08 11:02:19 | Progress: 6,1% (4/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=25
+2026-09-08 11:02:19 | Progress: 7,6% (5/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=31
+2026-09-08 11:02:19 | Progress: 9,1% (6/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=37
+2026-09-08 11:02:19 | Progress: 10,6% (7/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=43
+2026-09-08 11:02:19 | Progress: 12,1% (8/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=49
+2026-09-08 11:02:19 | Progress: 13,6% (9/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=55
+2026-09-08 11:02:19 | Progress: 15,2% (10/66); files=0
+2026-09-08 11:02:19 | Skip geometry (all exports exist): x1=9; x_el=61
+2026-09-08 11:02:19 | Progress: 16,7% (11/66); files=0
+2026-09-08 11:02:19 | Run: x1=15; x_el=1
+2026-09-08 11:02:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_1_000_1.txt
+2026-09-08 11:02:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_1_000_2.txt
+2026-09-08 11:02:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_1_045_1.txt
+2026-09-08 11:02:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_1_045_2.txt
+2026-09-08 11:02:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_1_090_1.txt
+2026-09-08 11:02:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_1_090_2.txt
+2026-09-08 11:02:45 | Progress: 18,2% (12/66); files=6
+2026-09-08 11:02:45 | Run: x1=15; x_el=7
+2026-09-08 11:03:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_7_000_1.txt
+2026-09-08 11:03:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_7_000_2.txt
+2026-09-08 11:03:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_7_045_1.txt
+2026-09-08 11:03:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_7_045_2.txt
+2026-09-08 11:03:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_7_090_1.txt
+2026-09-08 11:03:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_7_090_2.txt
+2026-09-08 11:03:07 | Progress: 19,7% (13/66); files=12
+2026-09-08 11:03:07 | Run: x1=15; x_el=13
+2026-09-08 11:03:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_13_000_1.txt
+2026-09-08 11:03:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_13_000_2.txt
+2026-09-08 11:03:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_13_045_1.txt
+2026-09-08 11:03:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_13_045_2.txt
+2026-09-08 11:03:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_13_090_1.txt
+2026-09-08 11:03:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_13_090_2.txt
+2026-09-08 11:03:32 | Progress: 21,2% (14/66); files=18
+2026-09-08 11:03:32 | Run: x1=15; x_el=19
+2026-09-08 11:03:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_19_000_1.txt
+2026-09-08 11:03:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_19_000_2.txt
+2026-09-08 11:03:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_19_045_1.txt
+2026-09-08 11:03:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_19_045_2.txt
+2026-09-08 11:03:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_19_090_1.txt
+2026-09-08 11:03:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_19_090_2.txt
+2026-09-08 11:03:57 | Progress: 22,7% (15/66); files=24
+2026-09-08 11:03:57 | Run: x1=15; x_el=25
+2026-09-08 11:04:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_25_000_1.txt
+2026-09-08 11:04:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_25_000_2.txt
+2026-09-08 11:04:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_25_045_1.txt
+2026-09-08 11:04:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_25_045_2.txt
+2026-09-08 11:04:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_25_090_1.txt
+2026-09-08 11:04:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_25_090_2.txt
+2026-09-08 11:04:20 | Progress: 24,2% (16/66); files=30
+2026-09-08 11:04:20 | Run: x1=15; x_el=31
+2026-09-08 11:04:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_31_000_1.txt
+2026-09-08 11:04:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_31_000_2.txt
+2026-09-08 11:04:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_31_045_1.txt
+2026-09-08 11:04:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_31_045_2.txt
+2026-09-08 11:04:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_31_090_1.txt
+2026-09-08 11:04:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_31_090_2.txt
+2026-09-08 11:04:43 | Progress: 25,8% (17/66); files=36
+2026-09-08 11:04:43 | Run: x1=15; x_el=37
+2026-09-08 11:05:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_37_000_1.txt
+2026-09-08 11:05:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_37_000_2.txt
+2026-09-08 11:05:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_37_045_1.txt
+2026-09-08 11:05:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_37_045_2.txt
+2026-09-08 11:05:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_37_090_1.txt
+2026-09-08 11:05:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_37_090_2.txt
+2026-09-08 11:05:07 | Progress: 27,3% (18/66); files=42
+2026-09-08 11:05:07 | Run: x1=15; x_el=43
+2026-09-08 11:05:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_43_000_1.txt
+2026-09-08 11:05:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_43_000_2.txt
+2026-09-08 11:05:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_43_045_1.txt
+2026-09-08 11:05:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_43_045_2.txt
+2026-09-08 11:05:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_43_090_1.txt
+2026-09-08 11:05:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_43_090_2.txt
+2026-09-08 11:05:30 | Progress: 28,8% (19/66); files=48
+2026-09-08 11:05:30 | Run: x1=15; x_el=49
+2026-09-08 11:05:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_49_000_1.txt
+2026-09-08 11:05:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_49_000_2.txt
+2026-09-08 11:05:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_49_045_1.txt
+2026-09-08 11:05:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_49_045_2.txt
+2026-09-08 11:05:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_49_090_1.txt
+2026-09-08 11:05:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_49_090_2.txt
+2026-09-08 11:05:54 | Progress: 30,3% (20/66); files=54
+2026-09-08 11:05:54 | Run: x1=15; x_el=55
+2026-09-08 11:06:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_55_000_1.txt
+2026-09-08 11:06:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_55_000_2.txt
+2026-09-08 11:06:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_55_045_1.txt
+2026-09-08 11:06:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_55_045_2.txt
+2026-09-08 11:06:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_55_090_1.txt
+2026-09-08 11:06:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\15_55_090_2.txt
+2026-09-08 11:06:18 | Progress: 31,8% (21/66); files=60
+2026-09-08 11:06:18 | Run: x1=21; x_el=1
+2026-09-08 11:06:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_1_000_1.txt
+2026-09-08 11:06:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_1_000_2.txt
+2026-09-08 11:06:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_1_045_1.txt
+2026-09-08 11:06:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_1_045_2.txt
+2026-09-08 11:06:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_1_090_1.txt
+2026-09-08 11:06:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_1_090_2.txt
+2026-09-08 11:06:42 | Progress: 33,3% (22/66); files=66
+2026-09-08 11:06:42 | Run: x1=21; x_el=7
+2026-09-08 11:07:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_7_000_1.txt
+2026-09-08 11:07:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_7_000_2.txt
+2026-09-08 11:07:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_7_045_1.txt
+2026-09-08 11:07:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_7_045_2.txt
+2026-09-08 11:07:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_7_090_1.txt
+2026-09-08 11:07:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_7_090_2.txt
+2026-09-08 11:07:05 | Progress: 34,8% (23/66); files=72
+2026-09-08 11:07:05 | Run: x1=21; x_el=13
+2026-09-08 11:07:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_13_000_1.txt
+2026-09-08 11:07:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_13_000_2.txt
+2026-09-08 11:07:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_13_045_1.txt
+2026-09-08 11:07:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_13_045_2.txt
+2026-09-08 11:07:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_13_090_1.txt
+2026-09-08 11:07:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_13_090_2.txt
+2026-09-08 11:07:28 | Progress: 36,4% (24/66); files=78
+2026-09-08 11:07:28 | Run: x1=21; x_el=19
+2026-09-08 11:07:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_19_000_1.txt
+2026-09-08 11:07:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_19_000_2.txt
+2026-09-08 11:07:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_19_045_1.txt
+2026-09-08 11:07:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_19_045_2.txt
+2026-09-08 11:07:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_19_090_1.txt
+2026-09-08 11:07:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_19_090_2.txt
+2026-09-08 11:07:52 | Progress: 37,9% (25/66); files=84
+2026-09-08 11:07:52 | Run: x1=21; x_el=25
+2026-09-08 11:08:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_25_000_1.txt
+2026-09-08 11:08:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_25_000_2.txt
+2026-09-08 11:08:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_25_045_1.txt
+2026-09-08 11:08:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_25_045_2.txt
+2026-09-08 11:08:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_25_090_1.txt
+2026-09-08 11:08:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_25_090_2.txt
+2026-09-08 11:08:16 | Progress: 39,4% (26/66); files=90
+2026-09-08 11:08:16 | Run: x1=21; x_el=31
+2026-09-08 11:08:35 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_31_000_1.txt
+2026-09-08 11:08:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_31_000_2.txt
+2026-09-08 11:08:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_31_045_1.txt
+2026-09-08 11:08:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_31_045_2.txt
+2026-09-08 11:08:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_31_090_1.txt
+2026-09-08 11:08:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_31_090_2.txt
+2026-09-08 11:08:40 | Progress: 40,9% (27/66); files=96
+2026-09-08 11:08:40 | Run: x1=21; x_el=37
+2026-09-08 11:09:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_37_000_1.txt
+2026-09-08 11:09:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_37_000_2.txt
+2026-09-08 11:09:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_37_045_1.txt
+2026-09-08 11:09:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_37_045_2.txt
+2026-09-08 11:09:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_37_090_1.txt
+2026-09-08 11:09:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_37_090_2.txt
+2026-09-08 11:09:05 | Progress: 42,4% (28/66); files=102
+2026-09-08 11:09:05 | Run: x1=21; x_el=43
+2026-09-08 11:09:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_43_000_1.txt
+2026-09-08 11:09:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_43_000_2.txt
+2026-09-08 11:09:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_43_045_1.txt
+2026-09-08 11:09:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_43_045_2.txt
+2026-09-08 11:09:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_43_090_1.txt
+2026-09-08 11:09:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_43_090_2.txt
+2026-09-08 11:09:29 | Progress: 43,9% (29/66); files=108
+2026-09-08 11:09:29 | Run: x1=21; x_el=49
+2026-09-08 11:09:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_49_000_1.txt
+2026-09-08 11:09:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_49_000_2.txt
+2026-09-08 11:09:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_49_045_1.txt
+2026-09-08 11:09:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_49_045_2.txt
+2026-09-08 11:09:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_49_090_1.txt
+2026-09-08 11:09:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\21_49_090_2.txt
+2026-09-08 11:09:54 | Progress: 45,5% (30/66); files=114
+2026-09-08 11:09:54 | Run: x1=27; x_el=1
+2026-09-08 11:10:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_1_000_1.txt
+2026-09-08 11:10:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_1_000_2.txt
+2026-09-08 11:10:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_1_045_1.txt
+2026-09-08 11:10:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_1_045_2.txt
+2026-09-08 11:10:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_1_090_1.txt
+2026-09-08 11:10:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_1_090_2.txt
+2026-09-08 11:10:17 | Progress: 47,0% (31/66); files=120
+2026-09-08 11:10:17 | Run: x1=27; x_el=7
+2026-09-08 11:10:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_7_000_1.txt
+2026-09-08 11:10:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_7_000_2.txt
+2026-09-08 11:10:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_7_045_1.txt
+2026-09-08 11:10:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_7_045_2.txt
+2026-09-08 11:10:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_7_090_1.txt
+2026-09-08 11:10:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_7_090_2.txt
+2026-09-08 11:10:41 | Progress: 48,5% (32/66); files=126
+2026-09-08 11:10:41 | Run: x1=27; x_el=13
+2026-09-08 11:11:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_13_000_1.txt
+2026-09-08 11:11:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_13_000_2.txt
+2026-09-08 11:11:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_13_045_1.txt
+2026-09-08 11:11:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_13_045_2.txt
+2026-09-08 11:11:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_13_090_1.txt
+2026-09-08 11:11:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_13_090_2.txt
+2026-09-08 11:11:06 | Progress: 50,0% (33/66); files=132
+2026-09-08 11:11:06 | Run: x1=27; x_el=19
+2026-09-08 11:11:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_19_000_1.txt
+2026-09-08 11:11:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_19_000_2.txt
+2026-09-08 11:11:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_19_045_1.txt
+2026-09-08 11:11:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_19_045_2.txt
+2026-09-08 11:11:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_19_090_1.txt
+2026-09-08 11:11:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_19_090_2.txt
+2026-09-08 11:11:31 | Progress: 51,5% (34/66); files=138
+2026-09-08 11:11:31 | Run: x1=27; x_el=25
+2026-09-08 11:11:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_25_000_1.txt
+2026-09-08 11:11:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_25_000_2.txt
+2026-09-08 11:11:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_25_045_1.txt
+2026-09-08 11:11:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_25_045_2.txt
+2026-09-08 11:11:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_25_090_1.txt
+2026-09-08 11:11:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_25_090_2.txt
+2026-09-08 11:11:55 | Progress: 53,0% (35/66); files=144
+2026-09-08 11:11:55 | Run: x1=27; x_el=31
+2026-09-08 11:12:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_31_000_1.txt
+2026-09-08 11:12:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_31_000_2.txt
+2026-09-08 11:12:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_31_045_1.txt
+2026-09-08 11:12:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_31_045_2.txt
+2026-09-08 11:12:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_31_090_1.txt
+2026-09-08 11:12:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_31_090_2.txt
+2026-09-08 11:12:19 | Progress: 54,5% (36/66); files=150
+2026-09-08 11:12:19 | Run: x1=27; x_el=37
+2026-09-08 11:12:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_37_000_1.txt
+2026-09-08 11:12:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_37_000_2.txt
+2026-09-08 11:12:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_37_045_1.txt
+2026-09-08 11:12:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_37_045_2.txt
+2026-09-08 11:12:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_37_090_1.txt
+2026-09-08 11:12:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_37_090_2.txt
+2026-09-08 11:12:43 | Progress: 56,1% (37/66); files=156
+2026-09-08 11:12:43 | Run: x1=27; x_el=43
+2026-09-08 11:13:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_43_000_1.txt
+2026-09-08 11:13:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_43_000_2.txt
+2026-09-08 11:13:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_43_045_1.txt
+2026-09-08 11:13:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_43_045_2.txt
+2026-09-08 11:13:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_43_090_1.txt
+2026-09-08 11:13:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\27_43_090_2.txt
+2026-09-08 11:13:08 | Progress: 57,6% (38/66); files=162
+2026-09-08 11:13:08 | Run: x1=33; x_el=1
+2026-09-08 11:13:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_1_000_1.txt
+2026-09-08 11:13:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_1_000_2.txt
+2026-09-08 11:13:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_1_045_1.txt
+2026-09-08 11:13:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_1_045_2.txt
+2026-09-08 11:13:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_1_090_1.txt
+2026-09-08 11:13:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_1_090_2.txt
+2026-09-08 11:13:33 | Progress: 59,1% (39/66); files=168
+2026-09-08 11:13:33 | Run: x1=33; x_el=7
+2026-09-08 11:13:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_7_000_1.txt
+2026-09-08 11:13:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_7_000_2.txt
+2026-09-08 11:13:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_7_045_1.txt
+2026-09-08 11:13:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_7_045_2.txt
+2026-09-08 11:13:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_7_090_1.txt
+2026-09-08 11:13:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_7_090_2.txt
+2026-09-08 11:13:57 | Progress: 60,6% (40/66); files=174
+2026-09-08 11:13:57 | Run: x1=33; x_el=13
+2026-09-08 11:14:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_13_000_1.txt
+2026-09-08 11:14:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_13_000_2.txt
+2026-09-08 11:14:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_13_045_1.txt
+2026-09-08 11:14:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_13_045_2.txt
+2026-09-08 11:14:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_13_090_1.txt
+2026-09-08 11:14:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_13_090_2.txt
+2026-09-08 11:14:23 | Progress: 62,1% (41/66); files=180
+2026-09-08 11:14:23 | Run: x1=33; x_el=19
+2026-09-08 11:14:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_19_000_1.txt
+2026-09-08 11:14:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_19_000_2.txt
+2026-09-08 11:14:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_19_045_1.txt
+2026-09-08 11:14:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_19_045_2.txt
+2026-09-08 11:14:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_19_090_1.txt
+2026-09-08 11:14:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_19_090_2.txt
+2026-09-08 11:14:48 | Progress: 63,6% (42/66); files=186
+2026-09-08 11:14:48 | Run: x1=33; x_el=25
+2026-09-08 11:15:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_25_000_1.txt
+2026-09-08 11:15:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_25_000_2.txt
+2026-09-08 11:15:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_25_045_1.txt
+2026-09-08 11:15:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_25_045_2.txt
+2026-09-08 11:15:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_25_090_1.txt
+2026-09-08 11:15:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_25_090_2.txt
+2026-09-08 11:15:12 | Progress: 65,2% (43/66); files=192
+2026-09-08 11:15:12 | Run: x1=33; x_el=31
+2026-09-08 11:15:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_31_000_1.txt
+2026-09-08 11:15:33 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_31_000_2.txt
+2026-09-08 11:15:34 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_31_045_1.txt
+2026-09-08 11:15:35 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_31_045_2.txt
+2026-09-08 11:15:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_31_090_1.txt
+2026-09-08 11:15:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_31_090_2.txt
+2026-09-08 11:15:37 | Progress: 66,7% (44/66); files=198
+2026-09-08 11:15:37 | Run: x1=33; x_el=37
+2026-09-08 11:15:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_37_000_1.txt
+2026-09-08 11:15:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_37_000_2.txt
+2026-09-08 11:15:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_37_045_1.txt
+2026-09-08 11:15:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_37_045_2.txt
+2026-09-08 11:16:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_37_090_1.txt
+2026-09-08 11:16:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\33_37_090_2.txt
+2026-09-08 11:16:01 | Progress: 68,2% (45/66); files=204
+2026-09-08 11:16:01 | Run: x1=39; x_el=1
+2026-09-08 11:16:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_1_000_1.txt
+2026-09-08 11:16:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_1_000_2.txt
+2026-09-08 11:16:23 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_1_045_1.txt
+2026-09-08 11:16:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_1_045_2.txt
+2026-09-08 11:16:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_1_090_1.txt
+2026-09-08 11:16:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_1_090_2.txt
+2026-09-08 11:16:27 | Progress: 69,7% (46/66); files=210
+2026-09-08 11:16:27 | Run: x1=39; x_el=7
+2026-09-08 11:16:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_7_000_1.txt
+2026-09-08 11:16:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_7_000_2.txt
+2026-09-08 11:16:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_7_045_1.txt
+2026-09-08 11:16:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_7_045_2.txt
+2026-09-08 11:16:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_7_090_1.txt
+2026-09-08 11:16:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_7_090_2.txt
+2026-09-08 11:16:53 | Progress: 71,2% (47/66); files=216
+2026-09-08 11:16:53 | Run: x1=39; x_el=13
+2026-09-08 11:17:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_13_000_1.txt
+2026-09-08 11:17:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_13_000_2.txt
+2026-09-08 11:17:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_13_045_1.txt
+2026-09-08 11:17:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_13_045_2.txt
+2026-09-08 11:17:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_13_090_1.txt
+2026-09-08 11:17:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_13_090_2.txt
+2026-09-08 11:17:17 | Progress: 72,7% (48/66); files=222
+2026-09-08 11:17:17 | Run: x1=39; x_el=19
+2026-09-08 11:17:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_19_000_1.txt
+2026-09-08 11:17:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_19_000_2.txt
+2026-09-08 11:17:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_19_045_1.txt
+2026-09-08 11:17:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_19_045_2.txt
+2026-09-08 11:17:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_19_090_1.txt
+2026-09-08 11:17:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_19_090_2.txt
+2026-09-08 11:17:41 | Progress: 74,2% (49/66); files=228
+2026-09-08 11:17:41 | Run: x1=39; x_el=25
+2026-09-08 11:18:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_25_000_1.txt
+2026-09-08 11:18:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_25_000_2.txt
+2026-09-08 11:18:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_25_045_1.txt
+2026-09-08 11:18:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_25_045_2.txt
+2026-09-08 11:18:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_25_090_1.txt
+2026-09-08 11:18:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_25_090_2.txt
+2026-09-08 11:18:05 | Progress: 75,8% (50/66); files=234
+2026-09-08 11:18:05 | Run: x1=39; x_el=31
+2026-09-08 11:18:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_31_000_1.txt
+2026-09-08 11:18:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_31_000_2.txt
+2026-09-08 11:18:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_31_045_1.txt
+2026-09-08 11:18:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_31_045_2.txt
+2026-09-08 11:18:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_31_090_1.txt
+2026-09-08 11:18:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\39_31_090_2.txt
+2026-09-08 11:18:29 | Progress: 77,3% (51/66); files=240
+2026-09-08 11:18:29 | Run: x1=45; x_el=1
+2026-09-08 11:18:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_1_000_1.txt
+2026-09-08 11:18:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_1_000_2.txt
+2026-09-08 11:18:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_1_045_1.txt
+2026-09-08 11:18:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_1_045_2.txt
+2026-09-08 11:18:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_1_090_2.txt
+2026-09-08 11:18:54 | Progress: 78,8% (52/66); files=246
+2026-09-08 11:18:54 | Run: x1=45; x_el=7
+2026-09-08 11:19:14 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_7_000_1.txt
+2026-09-08 11:19:15 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_7_000_2.txt
+2026-09-08 11:19:16 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_7_045_1.txt
+2026-09-08 11:19:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_7_045_2.txt
+2026-09-08 11:19:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_7_090_1.txt
+2026-09-08 11:19:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_7_090_2.txt
+2026-09-08 11:19:19 | Progress: 80,3% (53/66); files=252
+2026-09-08 11:19:19 | Run: x1=45; x_el=13
+2026-09-08 11:19:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_13_000_1.txt
+2026-09-08 11:19:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_13_000_2.txt
+2026-09-08 11:19:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_13_045_1.txt
+2026-09-08 11:19:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_13_045_2.txt
+2026-09-08 11:19:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_13_090_1.txt
+2026-09-08 11:19:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_13_090_2.txt
+2026-09-08 11:19:42 | Progress: 81,8% (54/66); files=258
+2026-09-08 11:19:42 | Run: x1=45; x_el=19
+2026-09-08 11:20:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_19_000_1.txt
+2026-09-08 11:20:02 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_19_000_2.txt
+2026-09-08 11:20:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_19_045_1.txt
+2026-09-08 11:20:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_19_045_2.txt
+2026-09-08 11:20:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_19_090_1.txt
+2026-09-08 11:20:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_19_090_2.txt
+2026-09-08 11:20:06 | Progress: 83,3% (55/66); files=264
+2026-09-08 11:20:06 | Run: x1=45; x_el=25
+2026-09-08 11:20:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_25_000_1.txt
+2026-09-08 11:20:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_25_000_2.txt
+2026-09-08 11:20:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_25_045_1.txt
+2026-09-08 11:20:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_25_045_2.txt
+2026-09-08 11:20:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_25_090_1.txt
+2026-09-08 11:20:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\45_25_090_2.txt
+2026-09-08 11:20:30 | Progress: 84,8% (56/66); files=270
+2026-09-08 11:20:30 | Run: x1=51; x_el=1
+2026-09-08 11:20:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_1_000_1.txt
+2026-09-08 11:20:50 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_1_000_2.txt
+2026-09-08 11:20:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_1_045_1.txt
+2026-09-08 11:20:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_1_045_2.txt
+2026-09-08 11:20:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_1_090_1.txt
+2026-09-08 11:20:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_1_090_2.txt
+2026-09-08 11:20:54 | Progress: 86,4% (57/66); files=276
+2026-09-08 11:20:54 | Run: x1=51; x_el=7
+2026-09-08 11:21:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_7_000_1.txt
+2026-09-08 11:21:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_7_000_2.txt
+2026-09-08 11:21:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_7_045_1.txt
+2026-09-08 11:21:20 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_7_045_2.txt
+2026-09-08 11:21:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_7_090_1.txt
+2026-09-08 11:21:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_7_090_2.txt
+2026-09-08 11:21:22 | Progress: 87,9% (58/66); files=282
+2026-09-08 11:21:22 | Run: x1=51; x_el=13
+2026-09-08 11:30:16 | === START === Input: 9,73,6,1,74,6,1,0,90,45
+2026-09-08 11:30:16 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-08 11:30:16 | Geometries=66; skipped=77; files=396; 10 GHz; Realized Gain; ports 1,2.
+2026-09-08 11:30:16 | Existing geometries=58; existing files=348
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=1
+2026-09-08 11:30:16 | Progress: 1,5% (1/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=7
+2026-09-08 11:30:16 | Progress: 3,0% (2/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=13
+2026-09-08 11:30:16 | Progress: 4,5% (3/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=19
+2026-09-08 11:30:16 | Progress: 6,1% (4/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=25
+2026-09-08 11:30:16 | Progress: 7,6% (5/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=31
+2026-09-08 11:30:16 | Progress: 9,1% (6/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=37
+2026-09-08 11:30:16 | Progress: 10,6% (7/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=43
+2026-09-08 11:30:16 | Progress: 12,1% (8/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=49
+2026-09-08 11:30:16 | Progress: 13,6% (9/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=55
+2026-09-08 11:30:16 | Progress: 15,2% (10/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=9; x_el=61
+2026-09-08 11:30:16 | Progress: 16,7% (11/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=1
+2026-09-08 11:30:16 | Progress: 18,2% (12/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=7
+2026-09-08 11:30:16 | Progress: 19,7% (13/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=13
+2026-09-08 11:30:16 | Progress: 21,2% (14/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=19
+2026-09-08 11:30:16 | Progress: 22,7% (15/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=25
+2026-09-08 11:30:16 | Progress: 24,2% (16/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=31
+2026-09-08 11:30:16 | Progress: 25,8% (17/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=37
+2026-09-08 11:30:16 | Progress: 27,3% (18/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=43
+2026-09-08 11:30:16 | Progress: 28,8% (19/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=49
+2026-09-08 11:30:16 | Progress: 30,3% (20/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=15; x_el=55
+2026-09-08 11:30:16 | Progress: 31,8% (21/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=1
+2026-09-08 11:30:16 | Progress: 33,3% (22/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=7
+2026-09-08 11:30:16 | Progress: 34,8% (23/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=13
+2026-09-08 11:30:16 | Progress: 36,4% (24/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=19
+2026-09-08 11:30:16 | Progress: 37,9% (25/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=25
+2026-09-08 11:30:16 | Progress: 39,4% (26/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=31
+2026-09-08 11:30:16 | Progress: 40,9% (27/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=37
+2026-09-08 11:30:16 | Progress: 42,4% (28/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=43
+2026-09-08 11:30:16 | Progress: 43,9% (29/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=21; x_el=49
+2026-09-08 11:30:16 | Progress: 45,5% (30/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=27; x_el=1
+2026-09-08 11:30:16 | Progress: 47,0% (31/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=27; x_el=7
+2026-09-08 11:30:16 | Progress: 48,5% (32/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=27; x_el=13
+2026-09-08 11:30:16 | Progress: 50,0% (33/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=27; x_el=19
+2026-09-08 11:30:16 | Progress: 51,5% (34/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=27; x_el=25
+2026-09-08 11:30:16 | Progress: 53,0% (35/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=27; x_el=31
+2026-09-08 11:30:16 | Progress: 54,5% (36/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=27; x_el=37
+2026-09-08 11:30:16 | Progress: 56,1% (37/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=27; x_el=43
+2026-09-08 11:30:16 | Progress: 57,6% (38/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=33; x_el=1
+2026-09-08 11:30:16 | Progress: 59,1% (39/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=33; x_el=7
+2026-09-08 11:30:16 | Progress: 60,6% (40/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=33; x_el=13
+2026-09-08 11:30:16 | Progress: 62,1% (41/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=33; x_el=19
+2026-09-08 11:30:16 | Progress: 63,6% (42/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=33; x_el=25
+2026-09-08 11:30:16 | Progress: 65,2% (43/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=33; x_el=31
+2026-09-08 11:30:16 | Progress: 66,7% (44/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=33; x_el=37
+2026-09-08 11:30:16 | Progress: 68,2% (45/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=39; x_el=1
+2026-09-08 11:30:16 | Progress: 69,7% (46/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=39; x_el=7
+2026-09-08 11:30:16 | Progress: 71,2% (47/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=39; x_el=13
+2026-09-08 11:30:16 | Progress: 72,7% (48/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=39; x_el=19
+2026-09-08 11:30:16 | Progress: 74,2% (49/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=39; x_el=25
+2026-09-08 11:30:16 | Progress: 75,8% (50/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=39; x_el=31
+2026-09-08 11:30:16 | Progress: 77,3% (51/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=45; x_el=1
+2026-09-08 11:30:16 | Progress: 78,8% (52/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=45; x_el=7
+2026-09-08 11:30:16 | Progress: 80,3% (53/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=45; x_el=13
+2026-09-08 11:30:16 | Progress: 81,8% (54/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=45; x_el=19
+2026-09-08 11:30:16 | Progress: 83,3% (55/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=45; x_el=25
+2026-09-08 11:30:16 | Progress: 84,8% (56/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=51; x_el=1
+2026-09-08 11:30:16 | Progress: 86,4% (57/66); files=0
+2026-09-08 11:30:16 | Skip geometry (all exports exist): x1=51; x_el=7
+2026-09-08 11:30:16 | Progress: 87,9% (58/66); files=0
+2026-09-08 11:30:16 | Run: x1=51; x_el=13
+2026-09-08 11:30:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_13_000_1.txt
+2026-09-08 11:30:37 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_13_000_2.txt
+2026-09-08 11:30:38 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_13_045_1.txt
+2026-09-08 11:30:39 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_13_045_2.txt
+2026-09-08 11:30:40 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_13_090_1.txt
+2026-09-08 11:30:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_13_090_2.txt
+2026-09-08 11:30:41 | Progress: 89,4% (59/66); files=6
+2026-09-08 11:30:41 | Run: x1=51; x_el=19
+2026-09-08 11:30:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_19_000_1.txt
+2026-09-08 11:30:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_19_000_2.txt
+2026-09-08 11:30:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_19_045_1.txt
+2026-09-08 11:30:58 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_19_045_2.txt
+2026-09-08 11:30:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_19_090_1.txt
+2026-09-08 11:31:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\51_19_090_2.txt
+2026-09-08 11:31:00 | Progress: 90,9% (60/66); files=12
+2026-09-08 11:31:00 | Run: x1=57; x_el=1
+2026-09-08 11:31:17 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_1_000_1.txt
+2026-09-08 11:31:18 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_1_000_2.txt
+2026-09-08 11:31:19 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_1_045_1.txt
+2026-09-08 11:31:21 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_1_045_2.txt
+2026-09-08 11:31:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_1_090_1.txt
+2026-09-08 11:31:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_1_090_2.txt
+2026-09-08 11:31:24 | Progress: 92,4% (61/66); files=18
+2026-09-08 11:31:24 | Run: x1=57; x_el=7
+2026-09-08 11:31:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_7_000_1.txt
+2026-09-08 11:31:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_7_000_2.txt
+2026-09-08 11:31:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_7_045_1.txt
+2026-09-08 11:31:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_7_045_2.txt
+2026-09-08 11:31:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_7_090_1.txt
+2026-09-08 11:31:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_7_090_2.txt
+2026-09-08 11:31:47 | Progress: 93,9% (62/66); files=24
+2026-09-08 11:31:47 | Run: x1=57; x_el=13
+2026-09-08 11:32:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_13_000_1.txt
+2026-09-08 11:32:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_13_000_2.txt
+2026-09-08 11:32:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_13_045_1.txt
+2026-09-08 11:32:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_13_045_2.txt
+2026-09-08 11:32:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_13_090_1.txt
+2026-09-08 11:32:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\57_13_090_2.txt
+2026-09-08 11:32:10 | Progress: 95,5% (63/66); files=30
+2026-09-08 11:32:10 | Run: x1=63; x_el=1
+2026-09-08 11:32:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_1_000_1.txt
+2026-09-08 11:32:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_1_000_2.txt
+2026-09-08 11:32:31 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_1_045_1.txt
+2026-09-08 11:32:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_1_045_2.txt
+2026-09-08 11:32:34 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_1_090_1.txt
+2026-09-08 11:32:36 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_1_090_2.txt
+2026-09-08 11:32:36 | Progress: 97,0% (64/66); files=36
+2026-09-08 11:32:36 | Run: x1=63; x_el=7
+2026-09-08 11:33:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_7_000_1.txt
+2026-09-08 11:33:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_7_000_2.txt
+2026-09-08 11:33:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_7_045_1.txt
+2026-09-08 11:33:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_7_045_2.txt
+2026-09-08 11:33:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_7_090_1.txt
+2026-09-08 11:33:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\63_7_090_2.txt
+2026-09-08 11:33:14 | Progress: 98,5% (65/66); files=42
+2026-09-08 11:33:14 | Run: x1=69; x_el=1
+2026-09-08 11:33:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\69_1_000_1.txt
+2026-09-08 11:33:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\69_1_000_2.txt
+2026-09-08 11:33:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\69_1_045_1.txt
+2026-09-08 11:33:46 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\69_1_045_2.txt
+2026-09-08 11:33:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\69_1_090_1.txt
+2026-09-08 11:33:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\69_1_090_2.txt
+2026-09-08 11:33:48 | Progress: 100,0% (66/66); files=48
+2026-09-08 11:33:48 | === DONE === Files: 48; time: 3,5 min
+2026-09-08 11:39:31 | === START === Input: 70,73,1,1,74,5,1,0,90,45
+2026-09-08 11:39:31 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-08 11:39:31 | Geometries=4; skipped=56; files=24; 10 GHz; Realized Gain; ports 1,2.
+2026-09-08 11:39:31 | Existing geometries=0; existing files=0
+2026-09-08 11:39:31 | Run: x1=70; x_el=1
+2026-09-08 11:39:53 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_1_000_1.txt
+2026-09-08 11:39:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_1_000_2.txt
+2026-09-08 11:39:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_1_045_1.txt
+2026-09-08 11:39:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_1_045_2.txt
+2026-09-08 11:39:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_1_090_1.txt
+2026-09-08 11:40:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_1_090_2.txt
+2026-09-08 11:40:00 | Progress: 25,0% (1/4); files=6
+2026-09-08 11:40:00 | Run: x1=71; x_el=1
+2026-09-08 11:40:22 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_1_000_1.txt
+2026-09-08 11:40:24 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_1_000_2.txt
+2026-09-08 11:40:25 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_1_045_1.txt
+2026-09-08 11:40:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_1_045_2.txt
+2026-09-08 11:40:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_1_090_1.txt
+2026-09-08 11:40:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_1_090_2.txt
+2026-09-08 11:40:29 | Progress: 50,0% (2/4); files=12
+2026-09-08 11:40:29 | Run: x1=72; x_el=1
+2026-09-08 11:40:54 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_1_000_1.txt
+2026-09-08 11:40:55 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_1_000_2.txt
+2026-09-08 11:40:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_1_045_1.txt
+2026-09-08 11:40:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_1_045_2.txt
+2026-09-08 11:40:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_1_090_1.txt
+2026-09-08 11:41:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_1_090_2.txt
+2026-09-08 11:41:00 | Progress: 75,0% (3/4); files=18
+2026-09-08 11:41:00 | Run: x1=73; x_el=1
+2026-09-08 11:46:34 | === START === Input: 70,73,1,1,74,5,1,0,90,45
+2026-09-08 11:46:34 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-08 11:46:34 | Geometries=4; skipped=56; files=24; 10 GHz; Realized Gain; ports 1,2.
+2026-09-08 11:46:34 | Existing geometries=3; existing files=18
+2026-09-08 11:46:34 | Skip geometry (all exports exist): x1=70; x_el=1
+2026-09-08 11:46:34 | Progress: 25,0% (1/4); files=0
+2026-09-08 11:46:34 | Skip geometry (all exports exist): x1=71; x_el=1
+2026-09-08 11:46:34 | Progress: 50,0% (2/4); files=0
+2026-09-08 11:46:34 | Skip geometry (all exports exist): x1=72; x_el=1
+2026-09-08 11:46:34 | Progress: 75,0% (3/4); files=0
+2026-09-08 11:46:34 | Run: x1=73; x_el=1
+2026-09-08 11:46:56 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\73_1_000_1.txt
+2026-09-08 11:46:57 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\73_1_000_2.txt
+2026-09-08 11:46:59 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\73_1_045_1.txt
+2026-09-08 11:47:00 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\73_1_045_2.txt
+2026-09-08 11:47:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\73_1_090_1.txt
+2026-09-08 11:47:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\73_1_090_2.txt
+2026-09-08 11:47:03 | Progress: 100,0% (4/4); files=6
+2026-09-08 11:47:03 | === DONE === Files: 6; time: 0,5 min
+2026-09-08 11:47:40 | === START === Input: 70,73,1,1,74,1,1,0,90,45
+2026-09-08 11:47:40 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-08 11:47:40 | Geometries=10; skipped=286; files=60; 10 GHz; Realized Gain; ports 1,2.
+2026-09-08 11:47:40 | Existing geometries=4; existing files=24
+2026-09-08 11:47:40 | Skip geometry (all exports exist): x1=70; x_el=1
+2026-09-08 11:47:40 | Progress: 10,0% (1/10); files=0
+2026-09-08 11:47:40 | Run: x1=70; x_el=2
+2026-09-08 11:48:01 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_2_000_1.txt
+2026-09-08 11:48:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_2_000_2.txt
+2026-09-08 11:48:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_2_045_1.txt
+2026-09-08 11:48:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_2_045_2.txt
+2026-09-08 11:48:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_2_090_1.txt
+2026-09-08 11:48:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_2_090_2.txt
+2026-09-08 11:48:08 | Progress: 20,0% (2/10); files=6
+2026-09-08 11:48:08 | Run: x1=70; x_el=3
+2026-09-08 11:48:26 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_3_000_1.txt
+2026-09-08 11:48:27 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_3_000_2.txt
+2026-09-08 11:48:28 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_3_045_1.txt
+2026-09-08 11:48:29 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_3_045_2.txt
+2026-09-08 11:48:30 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_3_090_1.txt
+2026-09-08 11:48:32 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_3_090_2.txt
+2026-09-08 11:48:32 | Progress: 30,0% (3/10); files=12
+2026-09-08 11:48:32 | Run: x1=70; x_el=4
+2026-09-08 11:48:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_4_000_1.txt
+2026-09-08 11:48:48 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_4_000_2.txt
+2026-09-08 11:48:49 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_4_045_1.txt
+2026-09-08 11:48:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_4_045_2.txt
+2026-09-08 11:48:51 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_4_090_1.txt
+2026-09-08 11:48:52 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\70_4_090_2.txt
+2026-09-08 11:48:52 | Progress: 40,0% (4/10); files=18
+2026-09-08 11:48:52 | Skip geometry (all exports exist): x1=71; x_el=1
+2026-09-08 11:48:52 | Progress: 50,0% (5/10); files=18
+2026-09-08 11:48:52 | Run: x1=71; x_el=2
+2026-09-08 11:49:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_2_000_1.txt
+2026-09-08 11:49:09 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_2_000_2.txt
+2026-09-08 11:49:10 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_2_045_1.txt
+2026-09-08 11:49:11 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_2_045_2.txt
+2026-09-08 11:49:12 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_2_090_1.txt
+2026-09-08 11:49:13 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_2_090_2.txt
+2026-09-08 11:49:13 | Progress: 60,0% (6/10); files=24
+2026-09-08 11:49:13 | Run: x1=71; x_el=3
+2026-09-08 12:14:22 | === START === Input: 71,73,1,1,74,1,1,0,90,45
+2026-09-08 12:14:22 | A=100; a_el=17; edge_margin=0.5; min_gap=1
+2026-09-08 12:14:22 | Geometries=6; skipped=216; files=36; 10 GHz; Realized Gain; ports 1,2.
+2026-09-08 12:14:22 | Existing geometries=4; existing files=24
+2026-09-08 12:14:22 | Skip geometry (all exports exist): x1=71; x_el=1
+2026-09-08 12:14:22 | Progress: 16,7% (1/6); files=0
+2026-09-08 12:14:22 | Skip geometry (all exports exist): x1=71; x_el=2
+2026-09-08 12:14:22 | Progress: 33,3% (2/6); files=0
+2026-09-08 12:14:22 | Run: x1=71; x_el=3
+2026-09-08 12:14:41 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_3_000_1.txt
+2026-09-08 12:14:42 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_3_000_2.txt
+2026-09-08 12:14:43 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_3_045_1.txt
+2026-09-08 12:14:44 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_3_045_2.txt
+2026-09-08 12:14:45 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_3_090_1.txt
+2026-09-08 12:14:47 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\71_3_090_2.txt
+2026-09-08 12:14:47 | Progress: 50,0% (3/6); files=6
+2026-09-08 12:14:47 | Skip geometry (all exports exist): x1=72; x_el=1
+2026-09-08 12:14:47 | Progress: 66,7% (4/6); files=6
+2026-09-08 12:14:47 | Run: x1=72; x_el=2
+2026-09-08 12:15:03 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_2_000_1.txt
+2026-09-08 12:15:04 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_2_000_2.txt
+2026-09-08 12:15:05 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_2_045_1.txt
+2026-09-08 12:15:06 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_2_045_2.txt
+2026-09-08 12:15:07 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_2_090_1.txt
+2026-09-08 12:15:08 | Exported: C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\72_2_090_2.txt
+2026-09-08 12:15:08 | Progress: 83,3% (5/6); files=12
+2026-09-08 12:15:08 | Skip geometry (all exports exist): x1=73; x_el=1
+2026-09-08 12:15:08 | Progress: 100,0% (6/6); files=12
+2026-09-08 12:15:08 | === DONE === Files: 12; time: 0,8 min

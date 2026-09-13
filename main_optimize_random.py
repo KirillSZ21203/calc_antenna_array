@@ -1,4 +1,5 @@
 from datetime import datetime
+import json
 import numpy as np
 import numpy.typing as npt
 import matplotlib.pyplot as plt
@@ -52,6 +53,10 @@ def goal_func_directivity(
     angles: list[tuple[float, float]],
     theta_mesh: npt.NDArray,
     phi_mesh: npt.NDArray,
+    u_mesh: npt.NDArray,
+    v_mesh: npt.NDArray,
+    step_u: float,
+    step_v: float,
 ) -> float:
     """Целевая функция для максимизации КНД."""
     max_val = np.inf
@@ -74,7 +79,8 @@ def goal_func_directivity(
 
 
 if __name__ == "__main__":
-    # np.random.seed(100)
+    random_seed = 42
+    np.random.seed(random_seed)
     freq = 10e9
     wavelength = get_lambda(freq)
 
@@ -83,6 +89,7 @@ if __name__ == "__main__":
     # angles = [(60.0, 0.0), (60.0, 45.0), (60.0, 90.0), (60.0, 135.0)]
     # angles = [(45.0, 0.0), (45.0, 90.0), (45.0, 45.0)]
     angles = [(45.0, 0.0), (45.0, 90.0), (0.0, 0.0), (45.0, 45.0), (45.0, 135.0)] # модуль УБЛ д.б >= 12
+    validation_angles = [(15.0, 22.5), (30.0, 67.5), (45.0, 112.5)]
     # angles = [(0.0, 0.0)]
 
 
@@ -210,7 +217,9 @@ if __name__ == "__main__":
         goal = goal_func_side_lobe(coord, freq, angles, theta_mesh, phi_mesh)
 
         # Максимум КНД
-        # goal = goal_func_directivity(coord, freq, angles, theta_mesh, phi_mesh)
+        # goal = goal_func_directivity(
+        #     coord, freq, angles, theta_mesh, phi_mesh, u_mesh, v_mesh, step_u, step_v
+        # )
 
         # Проверка, появилось ли лушчее решение?
         if goal < best_goal:
@@ -237,10 +246,30 @@ if __name__ == "__main__":
     phase = np.zeros_like(x)
     writeToTSV(coord_fname_out, x, y, z, mag, phase, freq)
 
+    metadata_path = f"{coord_fname_out}.json"
+    with open(metadata_path, "w", encoding="utf-8") as stream:
+        json.dump(
+            {
+                "random_seed": random_seed,
+                "frequency_hz": freq,
+                "element_count": element_count,
+                "aperture_size_m": [size_x, size_y],
+                "minimum_gap_m": [min_gap_x, min_gap_y],
+                "optimization_angles_deg": angles,
+                "validation_angles_deg": validation_angles,
+                "iterations": n,
+                "best_side_lobe_ratio": best_goal,
+            },
+            stream,
+            ensure_ascii=False,
+            indent=2,
+        )
+
     # Нарисуем ДН для лучшего решения на заданных углах отклонения луча
     print(f"Число элементов: {best_coord.shape[0]}")
     # Нарисовать графики на заданных углах + по нормали
-    for theta_0, phi_0 in angles + [(0, 0)]:
+    evaluation_angles = list(dict.fromkeys(angles + validation_angles))
+    for theta_0, phi_0 in evaluation_angles:
         print(f"theta_0={theta_0}, phi_0={phi_0}")
 
         phases_rad = calc_phases(x, y, freq, theta_0, phi_0)

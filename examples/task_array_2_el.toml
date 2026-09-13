@@ -1,0 +1,25 @@
+[general]
+frequency = 10e9
+coord_x = [-25e-3, 20e-3]
+coord_y = [0, 0]
+scan_phi = 0
+scan_theta = 0
+
+[[tasks]]
+task = "plot_array"
+element_sx = 18e-3
+element_sy = 10e-3
+shape = "rect"
+rect_sx = 100e-3
+rect_sy = 30e-3
+
+
+[[tasks]]
+task = "save_tsv"
+tsv_out = "2_el_default.tsv"
+
+[[tasks]]
+task = "save_tsv"
+tsv_out = "2_el_phi_0_theta_0.tsv"
+scan_phi = 0
+scan_theta = 0
