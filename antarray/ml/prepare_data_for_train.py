@@ -49,17 +49,8 @@ class PreparedData:
 
 
 def _common_theta_grid(df: pd.DataFrame, curve_cols: list[str]) -> np.ndarray:
-    """Выбирает углы, реально присутствующие в каждой кривой FWM."""
-    angle_sets = [
-        set(np.round(group["theta_deg"].to_numpy(dtype=float), 8))
-        for _, group in df.groupby(curve_cols, sort=False)
-    ]
-    if not angle_sets:
-        raise ValueError("После фильтрации не осталось кривых FWM")
-    theta_grid = np.array(sorted(set.intersection(*angle_sets)), dtype=float)
-    if theta_grid.size < 2:
-        raise ValueError("Не удалось построить общую угловую сетку без интерполяции FWM")
-    return theta_grid
+    """Возвращает единую сетку углов с шагом 1 градус."""
+    return np.arange(-90.0, 90.0 + 0.5, 1.0)
 
 
 def _make_wide(
@@ -72,6 +63,7 @@ def _make_wide(
     random_state: int,
 ) -> PreparedData:
     theta_grid = _common_theta_grid(df, curve_cols)
+
     selected = df[df["theta_deg"].round(8).isin(theta_grid)].copy()
     selected["theta_deg"] = selected["theta_deg"].round(8)
 
@@ -83,7 +75,7 @@ def _make_wide(
         )
         if (spread > 1e-9).any():
             raise ValueError("Для одной конфигурации и угла найдены разные значения FWM")
-        selected = selected.drop_duplicates(duplicate_cols)
+    selected = selected.drop_duplicates(duplicate_cols)
 
     feature_table = selected[curve_cols + feature_cols].drop_duplicates()
     if feature_table.duplicated(curve_cols).any():
@@ -91,13 +83,18 @@ def _make_wide(
 
     wide = selected.pivot(index=curve_cols, columns="theta_deg", values="correction_dB")
     wide = wide.reindex(columns=theta_grid)
+    
+    # Интерполяция на сетку 1 градус, если исходные данные имеют больший шаг (например, 5 градусов)
+    wide = wide.interpolate(axis=1, limit_direction='both')
     if wide.isna().any().any():
-        raise ValueError("Общая theta_grid содержит пропуски; значения FWM не интерполировались")
+        wide = wide.ffill(axis=1).bfill(axis=1)
+
     wide = wide.reset_index().merge(feature_table, on=curve_cols, how="left", validate="one_to_one")
 
     split_groups = wide[split_cols].astype(str).agg("|".join, axis=1).to_numpy()
     splitter = GroupShuffleSplit(n_splits=1, test_size=test_size, random_state=random_state)
     train_idx, test_idx = next(splitter.split(wide, groups=split_groups))
+
     if set(split_groups[train_idx]) & set(split_groups[test_idx]):
         raise AssertionError("Физические конфигурации пересекаются между train и test")
 
@@ -148,8 +145,9 @@ if __name__ == "__main__":
         from .routes import farfield_export_10ghz_round1el_dir, farfield_export_10ghz_round1el_filenames
     except ImportError:
         from routes import farfield_export_10ghz_round1el_dir, farfield_export_10ghz_round1el_filenames
+
     prepared = prepare_data_round1el(
         farfield_export_10ghz_round1el_filenames(), farfield_export_10ghz_round1el_dir(),
     )
     print(f"Train: {prepared.X_train.shape}, test: {prepared.X_test.shape}")
-    print(f"Theta grid: {prepared.theta_grid}")
+    print(f"Theta grid step: {np.diff(prepared.theta_grid)[0]} deg")

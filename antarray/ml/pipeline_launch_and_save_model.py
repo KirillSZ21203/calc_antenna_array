@@ -9,7 +9,7 @@ from pathlib import Path
 import joblib
 
 try:
-    from .pattern_model import DEFAULT_POWER_FLOOR_DB, TARGET_TRANSFORM_VERSION
+    from .pattern_model import DEFAULT_POWER_FLOOR_DB
     from .prepare_data_for_train import prepare_data_rect1el, prepare_data_round1el
     from .routes import (
         farfield_export_10ghz_1el_dir,
@@ -20,7 +20,7 @@ try:
     )
     from .train_and_eval import train_and_evaluate
 except ImportError:  # pragma: no cover - запуск файла как скрипта
-    from pattern_model import DEFAULT_POWER_FLOOR_DB, TARGET_TRANSFORM_VERSION
+    from pattern_model import DEFAULT_POWER_FLOOR_DB
     from prepare_data_for_train import prepare_data_rect1el, prepare_data_round1el
     from routes import (
         farfield_export_10ghz_1el_dir,
@@ -31,31 +31,25 @@ except ImportError:  # pragma: no cover - запуск файла как скр�
     )
     from train_and_eval import train_and_evaluate
 
-
 RANDOM_STATE = 42
 
 
 def _common_artifact(geometry, prepared, result, domain) -> dict:
     best_kernel = result.grid_search.best_params_["gpr__kernel"]
     return {
-        "artifact_version": 2,
         "geometry": geometry,
         "pipeline": result.final_pipeline,
         "feature_cols": prepared.feature_cols,
         "theta_grid": prepared.theta_grid,
         "target_definition": {
-            "version": TARGET_TRANSFORM_VERSION,
-            "quantity": "normalized power pattern",
             "analytical_pattern": "cos(theta) on the front hemisphere",
             "analytical_floor_db": DEFAULT_POWER_FLOOR_DB,
             "correction_scale": "dB",
-            "output_clipping": None,
         },
         "training_domain": domain,
         "training_info": {
             **result.metrics,
             "random_state": RANDOM_STATE,
-            "split_unit": "physical position",
             "n_train_curves_evaluation": int(prepared.X_train.shape[0]),
             "n_test_curves_evaluation": int(prepared.X_test.shape[0]),
             "n_final_fit_curves": int(prepared.X_all.shape[0]),
@@ -65,7 +59,6 @@ def _common_artifact(geometry, prepared, result, domain) -> dict:
             "evaluation_kernel_fitted": result.fitted_kernel,
             "training_warnings": result.warnings,
             "elapsed_seconds": result.elapsed_seconds,
-            "final_model_fit_scope": "all development curves after one untouched outer-test evaluation",
         },
     }
 
@@ -75,6 +68,7 @@ def train_rect1el_artifact() -> dict:
     filenames = list(farfield_export_10ghz_1el_filenames())
     prepared = prepare_data_rect1el(filenames, base_dir, random_state=RANDOM_STATE)
     result = train_and_evaluate(prepared, random_state=RANDOM_STATE)
+
     positions = sorted(float(item[0]) for item in prepared.all_curve_ids)
     domain = {
         "aperture_width_mm": 100.0,
@@ -89,6 +83,7 @@ def train_round1el_artifact() -> dict:
     filenames = list(farfield_export_10ghz_round1el_filenames())
     prepared = prepare_data_round1el(filenames, base_dir, random_state=RANDOM_STATE)
     result = train_and_evaluate(prepared, random_state=RANDOM_STATE)
+
     positions = sorted({(float(item[0]), float(item[1])) for item in prepared.all_curve_ids})
     phi_cuts = sorted({float(item[2]) for item in prepared.all_curve_ids})
     domain = {
@@ -119,9 +114,9 @@ def main() -> None:
 
     jobs = []
     if args.geometry in ("rect1el", "all"):
-        jobs.append((train_rect1el_artifact, "gpr_corrector_rect1el_v2.joblib"))
+        jobs.append((train_rect1el_artifact, "gpr_corrector_rect1el_v3.joblib"))  # v3 - theta_step = 1.0
     if args.geometry in ("round1el", "all"):
-        jobs.append((train_round1el_artifact, "gpr_corrector_round1el_v2.joblib"))
+        jobs.append((train_round1el_artifact, "gpr_corrector_round1el_v3.joblib"))  # v3 - theta_step = 1.0
 
     for build, filename in jobs:
         artifact = build()

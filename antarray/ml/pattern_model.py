@@ -1,5 +1,4 @@
 """Единые физические преобразования для обучения и инференса.
-
 В проекте ``cos(theta)`` принят как нормированная ДН по мощности.
 Коррекция обучается и применяется только в логарифмической шкале к форме ДН,
 нормированной на собственный максимум.
@@ -10,8 +9,6 @@ from __future__ import annotations
 import numpy as np
 from numpy.typing import ArrayLike, NDArray
 
-
-TARGET_TRANSFORM_VERSION = "normalized-power-cos-v2"
 DEFAULT_POWER_FLOOR_DB = -40.0
 
 

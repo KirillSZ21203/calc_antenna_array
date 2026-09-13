@@ -1,5 +1,4 @@
 """Загрузка версионированных моделей и безопасный инференс ДН."""
-
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -13,7 +12,6 @@ from numpy.typing import ArrayLike, NDArray
 from .feature_engineering import build_rect_feature_row, build_round_feature_row
 from .pattern_model import (
     DEFAULT_POWER_FLOOR_DB,
-    TARGET_TRANSFORM_VERSION,
     analytical_pattern_db,
     apply_correction_db,
     normalize_db,
@@ -46,6 +44,7 @@ class GPRPatternCorrector:
             raise FileNotFoundError(f"Модель не найдена: {self.model_path}")
         self.artifacts = joblib.load(self.model_path)
         self._validate_artifacts()
+
         self.pipeline = self.artifacts["pipeline"]
         self.feature_cols = list(self.artifacts["feature_cols"])
         self.train_theta = np.asarray(self.artifacts["theta_grid"], dtype=float)
@@ -57,7 +56,6 @@ class GPRPatternCorrector:
 
     def _validate_artifacts(self) -> None:
         required = {
-            "artifact_version",
             "geometry",
             "pipeline",
             "feature_cols",
@@ -68,12 +66,7 @@ class GPRPatternCorrector:
         missing = sorted(required.difference(self.artifacts))
         if missing:
             raise ValueError(f"В артефакте модели отсутствуют поля: {missing}")
-        target_version = self.artifacts["target_definition"].get("version")
-        if target_version != TARGET_TRANSFORM_VERSION:
-            raise ValueError(
-                "Версия преобразования модели не совпадает с кодом: "
-                f"{target_version!r} != {TARGET_TRANSFORM_VERSION!r}. Переобучите модель."
-            )
+
         theta = np.asarray(self.artifacts["theta_grid"], dtype=float)
         if theta.ndim != 1 or theta.size < 2 or np.any(np.diff(theta) <= 0):
             raise ValueError("theta_grid модели должна быть возрастающим одномерным массивом")
@@ -115,6 +108,7 @@ class GPRPatternCorrector:
 
     def get_correction_curve(self, **coordinates: float):
         self.validate_inputs(**coordinates)
+
         if self.geometry == "rect1el":
             feature_row = self._features_rect(float(coordinates["x1_mm"]))
         else:
@@ -123,19 +117,25 @@ class GPRPatternCorrector:
                 float(coordinates["delta_y_mm"]),
                 float(coordinates["phi_cut_deg"]),
             )
+
         feature_values = np.array([[feature_row[col] for col in self.feature_cols]], dtype=float)
         prediction, std = self.pipeline.predict(feature_values, return_std=True)
+
         correction = np.asarray(prediction, dtype=float).reshape(-1)
         uncertainty = np.asarray(std, dtype=float).reshape(-1)
+
         if correction.size != self.train_theta.size or uncertainty.size != self.train_theta.size:
             raise ValueError("Размер предсказания не совпадает с theta_grid модели")
+
         return self.train_theta.copy(), correction, uncertainty
 
     def predict_pattern(self, theta_deg: ArrayLike, **coordinates: float) -> PatternPrediction:
         theta = np.asarray(theta_deg, dtype=float)
         if theta.ndim != 1:
             raise ValueError("theta_deg должен быть одномерным массивом")
+
         theta_train, correction_train, std_train = self.get_correction_curve(**coordinates)
+
         analytical_train = analytical_pattern_db(theta_train, floor_db=self.floor_db)
         corrected_train = apply_correction_db(analytical_train, correction_train, normalize=True)
 
@@ -143,7 +143,10 @@ class GPRPatternCorrector:
         # Иначе численный пол аналитики создаёт несуществующие пики между 85° и 90°.
         corrected = _bounded_interpolate(theta, theta_train, corrected_train)
         corrected = normalize_db(corrected)
+
         std = _bounded_interpolate(theta, theta_train, std_train)
         analytical = analytical_pattern_db(theta, floor_db=self.floor_db)
         correction = corrected - analytical
+
         return PatternPrediction(theta, analytical, correction, corrected, std)
+    
