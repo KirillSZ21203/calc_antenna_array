@@ -1,6 +1,6 @@
 import numpy as np
 
-from antarray.check_correction_round import (
+from antarray.ml.single_element.check_correction_round import (
     build_feature_row,
     calculate_corrected_db,
     find_reference_path,
@@ -35,17 +35,17 @@ def test_predict_correction_curve_returns_expected_shape():
         aperture_diameter_mm=150.0,
     )
 
-    assert theta.shape == (37,)
-    assert correction.shape == (37,)
+    assert theta.shape == load_round_model().train_theta.shape
+    assert correction.shape == theta.shape
     assert np.isclose(theta[0], -90.0)
     assert np.isclose(theta[-1], 90.0)
     assert np.isfinite(correction).all()
 
 
 def test_arbitrary_position_does_not_require_reference_file(tmp_path, monkeypatch):
-    # Пустая папка эталонов: тест не зависит от новых CST-файлов проекта.
+    # Пустая папка эталонов: тест не зависит от новых FWM-файлов проекта.
     monkeypatch.setattr(
-        "antarray.check_correction_round.find_reference_path",
+        "antarray.ml.single_element.check_correction_round.find_reference_path",
         lambda x, y, phi: find_reference_path(x, y, phi, reference_dir=tmp_path),
     )
     assert find_reference_path(9.5, 1.5, 0.0, reference_dir=tmp_path) is None

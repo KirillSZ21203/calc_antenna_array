@@ -89,7 +89,7 @@ def calc_F_theta_phi_norm(
     if ml_correction_rect1el and corrector is not None:
         raise ValueError(
             "ML-коррекция больше не применяется внутри линейного расчёта. "
-            "Используйте antarray.ml.inference.GPRPatternCorrector и складывайте величины в дБ."
+            "Используйте antarray.ml.single_element.inference.GPRPatternCorrector и складывайте величины в дБ."
         )
 
     if normalize:

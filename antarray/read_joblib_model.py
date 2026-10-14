@@ -1,9 +1,9 @@
 import joblib
 
-from ml.routes import return_base_path
+from antarray.ml.common.routes import return_base_path
 
 
-model_path = return_base_path() / "models" / "gpr_corrector_round1el_v3.joblib"
+model_path = return_base_path() / "models" / "gpr_corrector_round32_phi0_r2lambda_v1.joblib"
 artifacts = joblib.load(model_path)
 
 print(f"Инфо о target: {artifacts['target_definition']}")
@@ -26,11 +26,11 @@ keys_to_print = [
     'elapsed_seconds',
 ]
 
-for key in keys_to_print:
-    print(f"{key}: {artifacts['training_info'][key]}", end='\n')
+#for key in keys_to_print:
+#    print(f"{key}: {artifacts['training_info'][key]}", end='\n')
 
 
-# print(artifacts)
+print(artifacts)
 
 '''
 gpr_corrector_rect1el_v3.joblib:

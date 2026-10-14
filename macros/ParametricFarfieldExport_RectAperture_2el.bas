@@ -68,7 +68,7 @@ Sub ParametricFarfieldExport()
     If apertureWidth <= 0 Or elementWidth <= 0 Then Err.Raise 1000, , "Invalid A or a_el."
 
     ' === Output folder for TXT files and a separate log ===
-    outputPath = "C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_2el\"
+    outputPath = "C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\fwm_exports\Farfield_Export_10GHz_2el\"
     Set fso = CreateObject("Scripting.FileSystemObject")
     If Not fso.FolderExists(outputPath) Then fso.CreateFolder outputPath
     logFile = outputPath & "farfield_export.log"
@@ -121,7 +121,7 @@ Sub ParametricFarfieldExport()
                     StoreParameter "x_el", CoordinateText(x_el)
                     currentOperation = "Rebuild: x1=" & CoordinateText(x1) & "; x_el=" & CoordinateText(x_el)
                     Rebuild
-                    currentOperation = "Delete previous CST results"
+                    currentOperation = "Delete previous FWM results"
                     DeleteResults
 
                     ' Separate port excitations, as in the original for_2x1 project.
@@ -168,7 +168,7 @@ Sub ParametricFarfieldExport()
 ERR_HANDLER:
     failure = "Error " & CStr(Err.Number) & ": " & Err.Description & vbCrLf & _
               "Stage: " & currentOperation
-    ' Write errors only to the log, never to CST result TXT files.
+    ' Write errors only to the log, never to FWM result TXT files.
     On Error Resume Next
     If logFile <> "" Then WriteLog logFile, "ERROR: " & failure
     On Error GoTo 0

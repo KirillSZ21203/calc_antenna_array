@@ -1,10 +1,10 @@
 Option Explicit
 
-' Run in the matching CST project with geometry units in mm.
+' Run in the matching FWM project with geometry units in mm.
 ' Uses the existing 10 GHz, port 1 farfield monitor and solver settings.
 ' Before running: save a project copy; check theta includes -90 and +90 deg.
 ' The full existing theta range is retained; sampling step is 1 degree.
-' DeleteResults clears previous CST results for each new physical position.
+' DeleteResults clears previous FWM results for each new physical position.
 ' The timeout below covers waiting after FDSolver.Start returns.
 Sub Main
     Dim positions As Variant
@@ -21,7 +21,7 @@ Sub Main
 
     On Error GoTo Failed
     Set fso = CreateObject("Scripting.FileSystemObject")
-    outputPath = "C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\Farfield_Export_10GHz_Round1el\INFERENCE\"
+    outputPath = "C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array\antarray\ml\fwm_exports\Farfield_Export_10GHz_Round1el\INFERENCE\"
     logFile = outputPath & "inference_export.log"
     If Not fso.FolderExists(outputPath) Then
         Err.Raise 1005, , "Create the output folder first: " & outputPath
@@ -31,7 +31,7 @@ Sub Main
     yPositions = Array(-1.7, 1.5, 13.4, -18.6, 8.3, -7.4, 33.4, -34.2)
     phiCuts = Array(0, 45, 90)
 
-    ' Check every destination before changing the CST model.
+    ' Check every destination before changing the FWM model.
     For i = LBound(positions) To UBound(positions)
         For j = LBound(phiCuts) To UBound(phiCuts)
             filename = outputPath & CoordinateText(positions(i)) & "_" & _
@@ -70,7 +70,7 @@ Sub Main
 
 Failed:
     failure = Err.Description
-    ' Log errors only to .log; never append diagnostics to CST data files.
+    ' Log errors only to .log; never append diagnostics to FWM data files.
     On Error Resume Next
     If logFile <> "" Then WriteLog logFile, "ERROR: " & failure
     On Error GoTo 0

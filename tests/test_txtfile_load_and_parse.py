@@ -1,6 +1,6 @@
 import pytest
 
-from antarray.ml.txtfile_load_and_parse import extract_coord_from_filename_round1el
+from antarray.ml.common.txtfile_load_and_parse import extract_coord_from_filename_round1el
 
 
 def test_extract_coord_from_filename_round1el_valid():

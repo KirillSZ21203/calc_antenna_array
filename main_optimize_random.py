@@ -1,17 +1,17 @@
 from datetime import datetime
-import json
+# import json
 import numpy as np
 import numpy.typing as npt
 import matplotlib.pyplot as plt
 
 from antarray.tools import (
     get_lambda,
-    plot_array,
-    plot_surf_uv,
     get_side_lobes,
     calc_F_theta_phi_norm,
     get_directivity_uv,
     calc_phases,
+    plot_array,
+    plot_surf_uv
 )
 from antarray import apertures
 from antarray import arraygrid
@@ -79,7 +79,7 @@ def goal_func_directivity(
 
 
 if __name__ == "__main__":
-    random_seed = 42
+    random_seed = 13
     np.random.seed(random_seed)
     freq = 10e9
     wavelength = get_lambda(freq)
@@ -88,7 +88,7 @@ if __name__ == "__main__":
     # Список кортежей (theta, phi). Углы в градусах.
     # angles = [(60.0, 0.0), (60.0, 45.0), (60.0, 90.0), (60.0, 135.0)]
     # angles = [(45.0, 0.0), (45.0, 90.0), (45.0, 45.0)]
-    angles = [(45.0, 0.0), (45.0, 90.0), (0.0, 0.0), (45.0, 45.0), (45.0, 135.0)] # модуль УБЛ д.б >= 12
+    angles = [(45.0, 0.0), (45.0, 90.0), (0.0, 0.0), (45.0, 45.0)]  # модуль УБЛ д.б >= 12
     validation_angles = [(15.0, 22.5), (30.0, 67.5), (45.0, 112.5)]
     # angles = [(0.0, 0.0)]
 
@@ -109,8 +109,8 @@ if __name__ == "__main__":
     # size_x = 240e-3
     # size_y = 240e-3
     # size_x = 2 * 122e-3
-    size_x = 2 * 90e-3
-    # size_x = 240e-3
+    # size_x = 2 * 90e-3
+    size_x = 148e-3  # Во избежание проблем при FWM
     size_y = size_x
 
     # Минимальный зазор между элементами
@@ -118,8 +118,8 @@ if __name__ == "__main__":
     # min_gap_y = 0.35 * wavelength
     # min_gap_x = 16.5e-3
     # min_gap_y = 9e-3
-    min_gap_x = 18.5e-3
-    min_gap_y = 10.5e-3
+    min_gap_x = 19e-3
+    min_gap_y = 11e-3
     # min_gap_x = 19e-3
     # min_gap_y = 15e-3
 
@@ -131,25 +131,29 @@ if __name__ == "__main__":
 
     # Критерии останова оптимизации
     # Максимальное количество итераций при оптимизации
-    max_iter = 500 # было 150
+    max_iter = 350 # было 150
     # max_iter = 550
 
     # Минимальный шаг случайного смещения элементов
-    max_shift_stop = 0.05e-3 # было 0,1
-    # max_shift_stop = 0.5e-3
+    max_shift_stop = 0.1e-3
+    # max_shift_stop = 0.08e-3
 
     # Коэффициент сжатия максимального смещения
-    # max_shift_change = 0.99
-    max_shift_change = 0.99 # было 0,95
+    max_shift_change = 0.96 # было 0,95
 
     # Форма апертуры
     # aperture = apertures.RectAperture(size_x, size_y)
-    aperture = apertures.RoundAperture(size_x)
+    aperture = apertures.RoundAperture(
+        size_x - np.hypot(min_gap_x, min_gap_y)
+    )  # Чтобы излучатели за края апертуры не заходили
 
     start_time = datetime.now()
 
     # Имя файла для сохранения положения излучателей лучшего решения
-    coord_fname_out = f"main_optimize_X_{start_time:%Y-%m-%d_%H.%M.%S}.tsv"
+    coord_fname_out = (
+        f"round32_D150_seed{random_seed:02d}_"
+        f"{start_time:%Y-%m-%d_%H.%M.%S}.tsv"
+    )
     # coord_fname_out = "main_optimize_random_out.tsv"
 
     # Вывод исходных данных
@@ -190,7 +194,7 @@ if __name__ == "__main__":
     best_coord = None
     first_iterations = 15 # было 15
     n = 0
-    # Проверка критериев установа
+    # Проверка критериев останова
     while (
         n < max_iter and max_shift_x > max_shift_stop and max_shift_y > max_shift_stop
     ):
@@ -246,6 +250,7 @@ if __name__ == "__main__":
     phase = np.zeros_like(x)
     writeToTSV(coord_fname_out, x, y, z, mag, phase, freq)
 
+    '''
     metadata_path = f"{coord_fname_out}.json"
     with open(metadata_path, "w", encoding="utf-8") as stream:
         json.dump(
@@ -264,6 +269,7 @@ if __name__ == "__main__":
             ensure_ascii=False,
             indent=2,
         )
+    '''
 
     # Нарисуем ДН для лучшего решения на заданных углах отклонения луча
     print(f"Число элементов: {best_coord.shape[0]}")
@@ -297,5 +303,5 @@ if __name__ == "__main__":
 
     # Нарисуем сетку располжоения излучателей для лучшего решения
     coord_axes = plot_array(best_coord, min_gap_x, min_gap_y)
-    aperture.plot(coord_axes)
+    apertures.RoundAperture(size_x).plot(coord_axes)  # !!!
     plt.show()

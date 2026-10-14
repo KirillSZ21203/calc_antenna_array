@@ -1,0 +1,11 @@
+status=started
+configuration_id=round32_D150_seed11
+geometry=current FWM project; ID supplied by user; no TSV imported by this macro
+expected_geometry=round aperture 150 mm; 32 elements (verify in FWM)
+frequency_GHz=10
+quantity=Realized Gain; component=Abs; scale=dBi; no curve normalization
+theta_requested_deg=-180..180; step=1; accepted_points=360 or 361; actual_grid_in_export_log
+phi_deg=0,45,90
+excitation=separate ports 1..32; mode=1 expected; loads retained from project
+run_solver=0
+status=complete

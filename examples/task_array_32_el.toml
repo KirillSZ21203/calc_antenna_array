@@ -1,0 +1,57 @@
+[general]
+frequency = 10e9
+
+[geometry]
+shape = "round"
+diameter = 150e-3
+element_count = 32
+
+# Размеры излучателя
+element_sx = 17e-3
+element_sy = 9e-3
+
+# Все элементы ориентированы одинаково, вдоль осей X/Y.
+symmetry = "none"  # "none" или "mirror_xy"
+
+[constraints]
+# Стартовые значения для случайного поиска
+
+# Минимальное расстояние между центрами любых двух элементов.
+min_center_distance = 10.5e-3
+
+# Минимальный зазор между контурами прямоугольных элементов.
+min_element_clearance = 0.5e-3
+
+# Минимальный отступ контура элемента от окружности апертуры.
+edge_clearance = 1e-3
+
+[search]
+criterion = "minimax_sll"
+
+# Направления отклонения луча: [theta, phi], град.
+scan_angles = [
+    [0.0, 0.0],
+    [45.0, 0.0],
+    [45.0, 45.0],
+    [45.0, 90.0],
+]
+
+max_iterations = 500
+initial_shift = 21e-3
+minimum_shift = 0.05e-3
+shift_decay = 0.99
+
+step_u = 0.02
+step_v = 0.02
+
+[batch]
+# Один независимый поиск на каждое начальное состояние.
+seeds = [4201, 4202, 4203, 4204, 4205,
+         4206, 4207, 4208, 4209, 4210]
+
+[output]
+directory = "results/round32_batch"
+save_initial_geometry = true
+save_search_history = true
+save_metadata = true
+overwrite = false

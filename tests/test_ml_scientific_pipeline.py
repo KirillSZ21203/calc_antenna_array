@@ -2,13 +2,13 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from antarray.ml.pattern_model import (
+from antarray.ml.common.pattern_model import (
     analytical_pattern_db,
     apply_correction_db,
     correction_target_db,
     power_cosine_pattern,
 )
-from antarray.ml.prepare_data_for_train import _make_wide
+from antarray.ml.single_element.prepare_data_for_train import _make_wide
 
 
 def test_cosine_is_a_power_pattern():
