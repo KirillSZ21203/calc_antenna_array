@@ -79,7 +79,7 @@ def goal_func_directivity(
 
 
 if __name__ == "__main__":
-    random_seed = 13
+    random_seed = 18
     np.random.seed(random_seed)
     freq = 10e9
     wavelength = get_lambda(freq)
@@ -88,8 +88,8 @@ if __name__ == "__main__":
     # Список кортежей (theta, phi). Углы в градусах.
     # angles = [(60.0, 0.0), (60.0, 45.0), (60.0, 90.0), (60.0, 135.0)]
     # angles = [(45.0, 0.0), (45.0, 90.0), (45.0, 45.0)]
-    angles = [(45.0, 0.0), (45.0, 90.0), (0.0, 0.0), (45.0, 45.0)]  # модуль УБЛ д.б >= 12
-    validation_angles = [(15.0, 22.5), (30.0, 67.5), (45.0, 112.5)]
+    angles = [(45.0, 0.0), (45.0, 45.0), (45.0, 90.0), (0.0, 0.0)]  # модуль УБЛ д.б >= 12
+    validation_angles = [(15.0, 22.5), (30.0, 67.5)]
     # angles = [(0.0, 0.0)]
 
 
@@ -126,8 +126,8 @@ if __name__ == "__main__":
     # Начальный шаг случайного смещения элементов
     # max_shift_x = 1.5 * wavelength
     # max_shift_y = 1.5 * wavelength
-    max_shift_x = 0.7 * wavelength # было по 0,5   
-    max_shift_y = 0.7 * wavelength
+    max_shift_x = 0.72 * wavelength # было по 0,5   
+    max_shift_y = 0.75 * wavelength
 
     # Критерии останова оптимизации
     # Максимальное количество итераций при оптимизации
@@ -135,7 +135,7 @@ if __name__ == "__main__":
     # max_iter = 550
 
     # Минимальный шаг случайного смещения элементов
-    max_shift_stop = 0.1e-3
+    max_shift_stop = 0.0955e-3
     # max_shift_stop = 0.08e-3
 
     # Коэффициент сжатия максимального смещения
@@ -192,7 +192,7 @@ if __name__ == "__main__":
     # Оптимизация методом случайного поиска
     best_goal = np.inf
     best_coord = None
-    first_iterations = 15 # было 15
+    first_iterations = 22  # было 15
     n = 0
     # Проверка критериев останова
     while (
@@ -225,7 +225,7 @@ if __name__ == "__main__":
         #     coord, freq, angles, theta_mesh, phi_mesh, u_mesh, v_mesh, step_u, step_v
         # )
 
-        # Проверка, появилось ли лушчее решение?
+        # Проверка, появилось ли лучшее решение?
         if goal < best_goal:
             best_goal = goal
             best_coord = coord

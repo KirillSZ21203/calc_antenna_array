@@ -41,11 +41,12 @@ def calculate_metrics(reference_db, predicted_db, *, theta_deg=None) -> dict[str
     return metrics
 
 
+# Реализовать показ максимального расхождения кривых прямо на графике
 def format_comparison(metrics: dict[str, float | int], *, same_configuration: bool) -> str:
     """Подписывает ошибку прогноза либо расхождение разных конфигураций."""
     label = (
-        "Ошибка прогноза относительно FWM"
-        if same_configuration else "Расхождение выбранных кривых; конфигурации различаются"
+        "Ошибка прогноза относительно FWM (для данного графика)"
+        if same_configuration else "Расхождение выбранных кривых (для данного графика) - конфигурации различаются"
     )
     correlation = metrics["pearson"]
     pearson_text = f"{correlation:.4f}" if np.isfinite(correlation) else "не определена"

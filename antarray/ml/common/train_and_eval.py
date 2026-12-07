@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 import time
-import warnings
+# import warnings
 
 import numpy as np
 from sklearn.gaussian_process import GaussianProcessRegressor
@@ -28,7 +28,6 @@ class TrainingResult:
     grid_search: GridSearchCV
     metrics: dict[str, float]
     fitted_kernel: str
-    warnings: list[str]
     elapsed_seconds: float
 
 
@@ -54,12 +53,14 @@ def _pattern_mae(reference, predicted, *, theta_grid):
     )
 
 
-def _build_estimator(n_features: int, random_state: int) -> Pipeline:
-    kernel = C(1.0, (1e-3, 1e3)) * Matern(
-        length_scale=np.ones(n_features),
-        length_scale_bounds=(1e-2, 1e2),
-        nu=1.5,
-    )
+def _build_estimator(n_features: int, random_state: int, *, kernel=None) -> Pipeline:
+    """Собирает общий pipeline с переданным ядром либо прежним ядром по умолчанию."""
+    if kernel is None:
+        kernel = C(1.0, (1e-3, 1e3)) * Matern(
+            length_scale=np.ones(n_features),
+            length_scale_bounds=(5e-3, 3e2),
+            nu=1.5,
+        )
     return Pipeline(
         [
             ("scale", StandardScaler()),
@@ -67,9 +68,9 @@ def _build_estimator(n_features: int, random_state: int) -> Pipeline:
                 "gpr",
                 GaussianProcessRegressor(
                     kernel=kernel,
-                    alpha=1e-6,
+                    alpha=1e-5,
                     normalize_y=True,
-                    n_restarts_optimizer=0,
+                    n_restarts_optimizer=1,  # можно потом поменять на 2
                     random_state=random_state,
                 ),
             ),
@@ -90,7 +91,7 @@ def train_and_evaluate(
         C(1.0, (1e-3, 1e3))
         * Matern(
             length_scale=np.ones(len(prepared.feature_cols)),
-            length_scale_bounds=(1e-2, 1e2),
+            length_scale_bounds=(2e-2, 2e2),
             nu=nu,
         )
         for nu in (1.5, 2.5)
@@ -113,30 +114,27 @@ def train_and_evaluate(
     )
 
     start = time.time()
-    with warnings.catch_warnings(record=True) as caught:
-        warnings.simplefilter("always")
-        search.fit(prepared.X_train, prepared.y_train, groups=prepared.train_group_ids)
-        evaluation_pipeline = search.best_estimator_
-        predicted_correction = evaluation_pipeline.predict(prepared.X_test)
+    search.fit(prepared.X_train, prepared.y_train, groups=prepared.train_group_ids)
+    evaluation_pipeline = search.best_estimator_
+    predicted_correction = evaluation_pipeline.predict(prepared.X_test)
 
-        reference_gain = _normalized_gain(prepared.theta_grid, prepared.y_test)
-        predicted_gain = _normalized_gain(prepared.theta_grid, predicted_correction)
-        analytical = np.tile(analytical_pattern_db(prepared.theta_grid), (prepared.y_test.shape[0], 1))
+    reference_gain = _normalized_gain(prepared.theta_grid, prepared.y_test)
+    predicted_gain = _normalized_gain(prepared.theta_grid, predicted_correction)
+    analytical = np.tile(analytical_pattern_db(prepared.theta_grid), (prepared.y_test.shape[0], 1))
 
-        per_curve_mae = np.mean(np.abs(reference_gain - predicted_gain), axis=1)
-        correlations = _pearson_per_curve(reference_gain, predicted_gain)
-        metrics = {
-            "mae_test_db": float(mean_absolute_error(reference_gain.ravel(), predicted_gain.ravel())),
-            "rmse_test_db": float(root_mean_squared_error(reference_gain.ravel(), predicted_gain.ravel())),
-            "mae_analytical_baseline_db": float(mean_absolute_error(reference_gain.ravel(), analytical.ravel())),
-            "pearson_mean": float(np.nanmean(correlations)),
-            "pearson_min": float(np.nanmin(correlations)),
-            "mae_curve_median_db": float(np.median(per_curve_mae)),
-            "mae_curve_max_db": float(np.max(per_curve_mae)),
-            "mae_cv_db": float(-search.best_score_),
-        }
+    per_curve_mae = np.mean(np.abs(reference_gain - predicted_gain), axis=1)
+    correlations = _pearson_per_curve(reference_gain, predicted_gain)
+    metrics = {
+        "mae_test_db": float(mean_absolute_error(reference_gain.ravel(), predicted_gain.ravel())),
+        "rmse_test_db": float(root_mean_squared_error(reference_gain.ravel(), predicted_gain.ravel())),
+        "mae_analytical_baseline_db": float(mean_absolute_error(reference_gain.ravel(), analytical.ravel())),
+        "pearson_mean": float(np.nanmean(correlations)),
+        "pearson_min": float(np.nanmin(correlations)),
+        "mae_curve_median_db": float(np.median(per_curve_mae)),
+        "mae_curve_max_db": float(np.max(per_curve_mae)),
+        "mae_cv_db": float(-search.best_score_),
+    }
 
-    warning_messages = sorted({str(item.message) for item in caught})
     elapsed = time.time() - start
     fitted_kernel = str(evaluation_pipeline.named_steps["gpr"].kernel_)
     return TrainingResult(
@@ -144,6 +142,5 @@ def train_and_evaluate(
         grid_search=search,
         metrics=metrics,
         fitted_kernel=fitted_kernel,
-        warnings=warning_messages,
         elapsed_seconds=elapsed,
     )

@@ -68,15 +68,15 @@ Sub Main()
     operation = "Check all 32 farfield results"
     For Port = 1 To PORT_COUNT
         If Not ResultTree.DoesTreeItemExist(FarfieldItem(Port)) Then
-            Err.Raise 1006, , "Missing result: " & FarfieldItem(port) & ". Check monitor name and separate port excitations."
+            Err.Raise 1006, , "Missing result: " & FarfieldItem(Port) & ". Check monitor name and separate port excitations."
         End If
-    Next port
+    Next Port
 
-    For port = 1 To PORT_COUNT
+    For Port = 1 To PORT_COUNT
         For cut = LBound(cuts) To UBound(cuts)
-            filename = fso.BuildPath(folder, configId & "_port" & Format(port, "00") & "_phi" & Format(cuts(cut), "000") & ".txt")
-            operation = "Plot port " & CStr(port) & ", phi=" & CStr(cuts(cut))
-            treePath = FarfieldItem(port)
+            filename = fso.BuildPath(folder, configId & "_port" & Format(Port, "00") & "_phi" & Format(cuts(cut), "000") & ".txt")
+            operation = "Plot port " & CStr(Port) & ", phi=" & CStr(cuts(cut))
+            treePath = FarfieldItem(Port)
             If Not SelectTreeItem(treePath & "\Abs") Then
                 If Not SelectTreeItem(treePath) Then Err.Raise 1007, , "Cannot select: " & treePath
             End If
@@ -113,7 +113,7 @@ Sub Main()
             LogLine folder, "OK " & filename & "; points=" & CStr(sampleCount) & "; theta_first=-180; theta_last=" & CStr(-180 + (sampleCount - 1) * THETA_STEP)
             ReportInformationToWindow "Farfield exports: " & CStr(exported) & "/96"
         Next cut
-    Next port
+    Next Port
     LogLine folder, "DONE: 96 exports; theta grids verified."
     Set manifest = fso.OpenTextFile(fso.BuildPath(folder, "manifest.txt"), 8)
     manifest.WriteLine "status=complete"
@@ -128,8 +128,9 @@ Failed:
     MsgBox failure & vbCrLf & "Verified exports: " & CStr(exported), vbCritical
 End Sub
 
-Function FarfieldItem(ByVal port As Long) As String
-    FarfieldItem = "Farfields\farfield (f=10) [" & CStr(port) & "]"
+Function FarfieldItem(ByVal Port As Long) As String
+    ' FarfieldItem = "Farfields\farfield (f=10) [" & CStr(Port) & "]"
+    FarfieldItem = "Farfields\Farfield (PAA_FA_FREQ) [" & CStr(Port) & "]"
 End Function
 
 Function ValidId(ByVal value As String) As Boolean

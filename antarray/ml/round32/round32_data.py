@@ -4,13 +4,14 @@ from dataclasses import dataclass
 from hashlib import sha256
 from io import StringIO
 from pathlib import Path
+from os.path import relpath
 import re
 
 import numpy as np
 
 from antarray.ml.common.pattern_model import correction_target_db
 from antarray.ml.common.data import PreparedData
-from antarray.ml.round32.round32_experiment import Round32Settings, default_settings, feature_columns
+from antarray.ml.round32.round32_experiment import PROJECT_ROOT, Round32Settings, default_settings, feature_columns
 from antarray.ml.common.txtfile_load_and_parse import parse_txtfile
 
 
@@ -61,13 +62,16 @@ def discover_configurations(
     for directory in (tsv_dir, farfield_root):
         if not directory.is_dir():
             raise FileNotFoundError(f"Каталог не найден: {directory}")
+    selected = None if settings.train_ids is None else set(settings.train_ids) | set(settings.holdout_ids)
 
     def collect(paths):
         found = {}
         for path in sorted(paths):
             data = parse_round32_name(path.name)
-            _check_diameter(data, settings)
             key = data["config_id"]
+            if selected is not None and key not in selected:
+                continue
+            _check_diameter(data, settings)
             if key in found:
                 raise ValueError(f"Неоднозначная конфигурация {key}: {found[key]} и {path}")
             found[key] = path.resolve()
@@ -84,6 +88,10 @@ def discover_configurations(
     missing = set(settings.holdout_ids) - set(geometries)
     if missing:
         raise ValueError(f"Отсутствуют согласованные holdout-конфигурации: {sorted(missing)}")
+    if settings.train_ids is not None:
+        missing = set(settings.train_ids) - set(geometries)
+        if missing:
+            raise ValueError(f"Отсутствуют согласованные обучающие конфигурации: {sorted(missing)}")
     return [ArrayConfiguration(key, geometries[key], exports[key]) for key in sorted(geometries)]
 
 
@@ -102,7 +110,7 @@ def load_array_geometry(path: str | Path, settings: Round32Settings | None = Non
         raise ValueError(f"Нужны 32 строки и 9 конечных числовых столбцов TSV: {path}")
     table = table[np.argsort(table[:, 0])]
     if not np.array_equal(table[:, 0], np.arange(1, settings.n_elements + 1)):
-        raise ValueError(f"Element должен содержать номера 1…32 без повторений: {path}")
+        raise ValueError(f"Element должен содержать номера 1...32 без повторений: {path}")
     if not np.allclose(table[:, 3], 0, rtol=0, atol=1e-12):
         raise ValueError("Поддерживается плоская решётка в z=0")
     if not np.allclose(table[:, 6:9], 0, rtol=0, atol=1e-12):
@@ -127,10 +135,11 @@ def _validate_xy(xy_m, settings):
 
 
 def build_environment_features(xy_m, settings: Round32Settings | None = None):
-    """x,y в метрах; 1/r в м⁻¹; направления в градусах относительно +X."""
+    """Координаты в метрах, направления в градусах или как sin/cos относительно оси X."""
     settings = settings or default_settings()
     xy = _validate_xy(xy_m, settings)
-    X = np.zeros((len(xy), 2 + 2 * settings.n_neighbors))
+    slot_size = 3 if settings.neighbor_angle_encoding == "sincos" else 2
+    X = np.zeros((len(xy), 2 + slot_size * settings.n_neighbors))
     X[:, :2] = xy
     counts = np.zeros(len(xy), dtype=int)
     for index in range(len(xy)):
@@ -139,11 +148,20 @@ def build_environment_features(xy_m, settings: Round32Settings | None = None):
         angle = np.degrees(np.arctan2(delta[:, 1], delta[:, 0]))
         candidates = np.flatnonzero((radius > 0) & (radius <= settings.neighbor_radius_m))
         counts[index] = len(candidates)
-        # Сначала расстояние, затем направление: порядок не зависит от строк TSV.
+        # Сначала расстояние, затем направление: порядок не зависит от строк TSV
         selected = candidates[np.lexsort((angle[candidates], radius[candidates]))][:settings.n_neighbors]
-        slots = X[index, 2:].reshape(settings.n_neighbors, 2)
+        slots = X[index, 2:].reshape(settings.n_neighbors, slot_size)
         slots[:len(selected), 0] = 1.0 / radius[selected]
-        slots[:len(selected), 1] = angle[selected]
+        if settings.neighbor_angle_encoding == "sincos":
+            radians = np.deg2rad(angle[selected])
+            slots[:len(selected), 1] = np.sin(radians)
+            slots[:len(selected), 2] = np.cos(radians)
+        else:
+            slots[:len(selected), 1] = angle[selected]
+    if settings.include_edge_distance:
+        # Кратчайшее расстояние от центра элемента до окружности апертуры
+        edge_distance = settings.aperture_diameter_m / 2 - np.linalg.norm(xy, axis=1)
+        X = np.column_stack((X, np.maximum(edge_distance, 0.0)))
     return X, counts
 
 
@@ -167,7 +185,7 @@ def load_farfield_curve(path, phi_cut_deg, theta_grid):
         raise ValueError(f"Повторяющиеся или неупорядоченные theta в {path}")
     front = frame[frame.theta_deg.between(-90.0, 90.0)]
     if len(front) != len(theta_grid) or not np.allclose(front.theta_deg, theta_grid, rtol=0, atol=1e-8):
-        raise ValueError(f"Неполная реальная сетка theta −90…90° с шагом 1°: {path}")
+        raise ValueError(f"Неполная реальная сетка theta −90...90° с шагом 1°: {path}")
     return front.gain_dbi.to_numpy(), sha256(Path(path).read_bytes()).hexdigest()
 
 
@@ -185,8 +203,9 @@ def prepare_data_round32(tsv_dir, farfield_root, *, settings: Round32Settings | 
         hashes = holdout_hashes if key in settings.holdout_ids else source_hashes
         hashes[str(configuration.tsv_path)] = geometry.source_sha256
         registry[key] = {
-            "tsv_path": str(configuration.tsv_path), "farfield_dir": str(configuration.farfield_dir),
-            "geometry_sha256": geometry.geometry_sha256,
+            # Относительно корня проекта, независимо от рабочего каталога запуска.
+            "tsv_path": Path(relpath(configuration.tsv_path, PROJECT_ROOT)).as_posix(),
+            "farfield_dir": Path(relpath(configuration.farfield_dir, PROJECT_ROOT)).as_posix(),
         }
         files = {}
         for path in sorted(configuration.farfield_dir.glob("round32_*_port*_phi*.txt")):
@@ -227,7 +246,6 @@ def prepare_data_round32(tsv_dir, farfield_root, *, settings: Round32Settings | 
         train_group_ids=groups[~test], test_group_ids=groups[test], all_group_ids=groups,
         all_curve_ids=curve_ids, train_curve_ids=curve_ids[~test], test_curve_ids=curve_ids[test],
         position_size=1, random_state=settings.random_state, test_size=float(test.mean()),
-        source_sha256=source_hashes, external_reference_sha256=holdout_hashes,
     )
     prepared.validate_split()
     summary = {

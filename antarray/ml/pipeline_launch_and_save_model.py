@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import argparse
-from hashlib import sha256
+from dataclasses import replace
 import json
 from pathlib import Path
 
@@ -19,20 +19,34 @@ from antarray.ml.common.routes import (
     return_model_path,
 )
 from antarray.ml.common.train_and_eval import train_and_evaluate
+from antarray.ml.round32.round32_data import prepare_data_round32
+from antarray.ml.round32.round32_experiment import (
+    PROJECT_ROOT, TRAIN_PHI_CUTS_DEG, default_model_filename, settings_for_cut,
+)
+from antarray.ml.round32.round32_training import train_round32_artifact
+
 
 RANDOM_STATE = 42
+
+
+def _phi_argument(value):
+    if value.lower() == "all":
+        return "all"
+    try:
+        return float(value)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError("Укажите all или угол 0, 45, 90") from error
 
 
 def _common_artifact(geometry, prepared, result, domain) -> dict:
     best_kernel = result.grid_search.best_params_["gpr__kernel"]
     return {
         "geometry": geometry,
-        "artifact_version": 4,
+        "artifact_version": 5,
         "pipeline": result.pipeline,
         "feature_cols": prepared.feature_cols,
         "theta_grid": prepared.theta_grid,
         "target_definition": {
-            "version": "normalized-power-cos-v2",
             "analytical_pattern": "cos(theta) on the front hemisphere",
             "analytical_floor_db": DEFAULT_POWER_FLOOR_DB,
             "correction_scale": "dB",
@@ -60,14 +74,7 @@ def _common_artifact(geometry, prepared, result, domain) -> dict:
             "test_curve_ids": [list(item) for item in prepared.test_curve_ids],
             "selected_kernel_start": str(best_kernel),
             "evaluation_kernel_fitted": result.fitted_kernel,
-            "training_warnings": result.warnings,
             "elapsed_seconds": result.elapsed_seconds,
-            "source_sha256": prepared.source_sha256,
-            "external_reference_sha256": prepared.external_reference_sha256,
-            "code_sha256": {
-                str(path.relative_to(Path(__file__).parent)): sha256(path.read_bytes()).hexdigest()
-                for path in sorted(Path(__file__).parent.rglob("*.py"))
-            },
         },
     }
 
@@ -119,41 +126,69 @@ def save_model(artifacts: dict, output_filename: str) -> Path:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    # parser.add_argument("geometry", choices=("rect1el", "round1el", "round32", "all"), default="round32", nargs="?")
-    parser.add_argument("geometry", choices=("rect1el", "round1el", "round32", "all"), default="all", nargs="?")
+    # parser.add_argument("geometry", choices=("rect1el", "round1el", "round32", "all"), default="round1el", nargs="?")
+    parser.add_argument("geometry", choices=("rect1el", "round1el", "round32", "all"), default="round32", nargs="?")
     parser.add_argument("--output", help="новое имя .joblib для одной выбранной геометрии")
     parser.add_argument("--check-data", action="store_true", help="round32: проверить данные без обучения и сохранения")
-    parser.add_argument("--no-progress", action="store_true", help="round32: отключить индикатор прогресса")
+    parser.add_argument("--no-progress", action="store_true", default=False, help="round32: отключить индикатор прогресса")
     parser.add_argument("--tsv-dir", type=Path, help="round32: каталог исходных TSV")
     parser.add_argument("--farfield-root", type=Path, help="round32: каталог конфигураций FWM")
+    parser.add_argument("--phi", type=_phi_argument, nargs="+", choices=(0.0, 45.0, 90.0, "all"),
+                        default=["all"], help="round32: углы 0 45 90 или all; без аргумента TRAIN_PHI_CUTS_DEG")
+    parser.add_argument("--neighbor-angle-encoding", choices=("degrees", "sincos"), default=None,
+                        help="round32: формат направления соседей; по умолчанию degrees")
     args = parser.parse_args()
     if args.output and (args.geometry == "all" or Path(args.output).name != args.output or not args.output.endswith(".joblib")):
         parser.error("--output требует одну геометрию и имя файла .joblib без пути")
 
-    if args.geometry != "round32" and (args.check_data or args.no_progress or args.tsv_dir or args.farfield_root):
-        parser.error("--check-data, --no-progress, --tsv-dir и --farfield-root доступны только для round32")
+    if args.geometry != "round32" and (args.check_data or args.no_progress or args.tsv_dir or args.farfield_root or args.phi is not None or args.neighbor_angle_encoding is not None):
+        parser.error("--check-data, --no-progress, --tsv-dir, --farfield-root и --phi доступны только для round32")
     if args.geometry == "round32":
-        from antarray.ml.round32.round32_data import prepare_data_round32
-        from antarray.ml.round32.round32_experiment import PROJECT_ROOT, default_model_filename, default_settings
-        from antarray.ml.round32.round32_training import train_round32_artifact
+        if args.phi and "all" in args.phi and args.phi != ["all"]:
+            parser.error("--phi all нельзя смешивать с отдельными углами")
+        cuts = list(TRAIN_PHI_CUTS_DEG if args.phi is None else
+                    (0.0, 45.0, 90.0) if args.phi == ["all"] else args.phi)
+        if not cuts or len(cuts) != len(set(cuts)):
+            parser.error("Нужен непустой список сечений без повторений")
+        if args.output and len(cuts) != 1:
+            parser.error("--output требует ровно одно сечение: например --phi 45")
+        jobs = []
+        for phi in cuts:
+            settings = settings_for_cut(phi)
+            if args.neighbor_angle_encoding is not None:
+                settings = replace(settings, neighbor_angle_encoding=args.neighbor_angle_encoding)
+            filename = args.output or default_model_filename(settings)
+            if not args.check_data and (return_model_path() / filename).exists():
+                parser.error(
+                    f"Модель {filename} уже существует; для её нового варианта задайте "
+                    f"--phi {phi:g} --output новое_имя.joblib. Ни одно обучение не начато."
+                )
+            jobs.append((settings, filename))
 
-        settings = default_settings()
-        filename = args.output or default_model_filename(settings)
-        if not args.check_data and (return_model_path() / filename).exists():
-            parser.error(f"Модель {filename} уже существует; выберите новое имя через --output")
-        prepared, summary = prepare_data_round32(
-            args.tsv_dir or PROJECT_ROOT / "tsv files",
-            args.farfield_root or PROJECT_ROOT / "antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random",
-            settings=settings,
-        )
-        print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+        # Проверяем все выбранные сечения до первого fit, чтобы не обнаружить
+        # неполные данные следующего сечения после длительного обучения первого.
+        prepared_jobs = []
+        for settings, filename in jobs:
+            prepared, summary = prepare_data_round32(
+                args.tsv_dir or PROJECT_ROOT / "tsv files",
+                args.farfield_root or PROJECT_ROOT / "antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random",
+                settings=settings,
+            )
+            print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+            prepared_jobs.append((settings, filename, prepared, summary))
         if args.check_data:
             print("Проверка завершена. Обучение и сохранение модели не выполнялись.")
             return
-        artifact = train_round32_artifact(prepared, summary, settings=settings, progress=not args.no_progress)
-        path = save_model(artifact, filename)
-        print(json.dumps(artifact["training_info"], ensure_ascii=False, indent=2, default=str))
-        print(f"Модель сохранена: {path.resolve()}")
+        for number, (settings, filename, prepared, summary) in enumerate(prepared_jobs, start=1):
+            print(
+                f"Модель {number}/{len(prepared_jobs)}: phi={settings.phi_cuts_deg[0]:g}° → {filename}",
+                flush=True,
+            )
+            artifact = train_round32_artifact(prepared, summary, settings=settings, progress=not args.no_progress)
+            path = save_model(artifact, filename)
+            print(json.dumps(artifact["training_info"], ensure_ascii=False, indent=2, default=str))
+            print(f"Модель сохранена: {path.resolve()}", flush=True)
+            del artifact  # Не держим прежний GPR при обучении следующего сечения.
         return
 
     jobs = []
@@ -175,3 +210,19 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+"""
+Пример запуска через консоль:
+python -m antarray.ml.pipeline_launch_and_save_model round32 --phi 0 --output gpr_corrector_round32_phi0_r2lambda_v2.joblib
+python -m antarray.ml.pipeline_launch_and_save_model round32 --phi 45 --output gpr_corrector_round32_phi45_r2lambda_v2.joblib
+python -m antarray.ml.pipeline_launch_and_save_model round32 --phi 90 --output gpr_corrector_round32_phi90_r2lambda_v2.joblib
+
+python -m antarray.ml.pipeline_launch_and_save_model round32 --phi 0 --output gpr_corrector_round32_phi0_r2.5lambda_v2.joblib
+
+python -m antarray.ml.pipeline_launch_and_save_model round32 --phi 0 --neighbor-angle-encoding sincos --output gpr_corrector_round32_phi0_r2.5lambda_n15_sincos_v1.joblib
+
+python -m antarray.ml.pipeline_launch_and_save_model round32 --phi 45 --neighbor-angle-encoding sincos --output gpr_corrector_round32_phi45_r2.5lambda_n15_sincos_v1.joblib; if ($LASTEXITCODE -eq 0) { python -m antarray.ml.pipeline_launch_and_save_model round32 --phi 90 --neighbor-angle-encoding sincos --output gpr_corrector_round32_phi90_r2.5lambda_n15_sincos_v1.joblib }
+
+wavelength = c / f = 3*10^8 / 10*10^9 = 0.03 m = 30 mm
+радиус обзора сейчас - 2.5 длины волны, 15 эл.
+"""

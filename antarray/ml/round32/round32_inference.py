@@ -18,25 +18,41 @@ from antarray.ml.common.metrics import calculate_metrics, format_comparison
 from antarray.ml.common.pattern_model import _bounded_interpolate
 from antarray.ml.common.pattern_model import analytical_pattern_db, apply_correction_db, normalize_db
 from antarray.ml.round32.round32_data import features_for_cut, load_array_geometry, load_farfield_curve, parse_round32_name
-from antarray.ml.round32.round32_experiment import Round32Settings, default_model_filename, feature_columns
+from antarray.ml.round32.round32_experiment import (
+    AVAILABLE_PHI_CUTS_DEG, Round32Settings, default_model_filename, feature_columns, settings_for_cut,
+)
 
 
 # Возможно переопределение этих аргументов через терминал
 # "DEFAULT_..." - переменные, относящиеся к GPR
-DEFAULT_MODEL = PROJECT_ROOT / "antarray/ml/models" / default_model_filename()
-DEFAULT_TSV = PROJECT_ROOT / "tsv files/round32_D150_seed13_2026-09-23_10.25.36.tsv"
-DEFAULT_ELEMENT = 32
+
+# Если нужно поменять номер конфигурации, например с seed11 на seed13, 
+# меняем DEFAULT_TSV, DEFAULT_FWM_DIR
+MODEL_DIR = PROJECT_ROOT / "antarray/ml/models"
+MODEL_FILES = {phi: default_model_filename(settings_for_cut(phi)) for phi in AVAILABLE_PHI_CUTS_DEG}
+DEFAULT_MODEL = None  # None: автоматический выбор по phi; можно задать свой Path.
+DEFAULT_TSV = PROJECT_ROOT / "tsv files/round32_D150_seed13_2026-10-25_13.40.28.tsv"
+DEFAULT_ELEMENT = 17
 DEFAULT_PHI = 0.0
 DEFAULT_FWM_DIR = (
     PROJECT_ROOT / "antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random"
-    / "round32_D150_seed13_2026-09-23_17.17.34"
-)  # папка для выбора FWM-эталона ДН
+    / "round32_D150_seed13_2026-10-25_19.29.50"
+)  # папка для выбора FWM-эталона ДН (инференс: seed 09-11, 14-15!)
 
 # None: TSV эталона определяется по seed и каталогу FWM.
 # При нескольких TSV одной конфигурации нужно задать нужный файл явно.
 DEFAULT_FWM_TSV = None
-DEFAULT_FWM_ELEMENT = 6  # None: тот же номер, что DEFAULT_ELEMENT / --element.
+DEFAULT_FWM_ELEMENT = 17  # None: тот же номер, что DEFAULT_ELEMENT / --element.
 DEFAULT_FWM_PHI = None  # None: то же сечение, что DEFAULT_PHI / --phi.
+
+
+def resolve_model_path(phi_cut_deg, model_path=None):
+    """Явный путь имеет приоритет; автоматически выбирается модель своего phi."""
+    if model_path is not None:
+        return Path(model_path)
+    if phi_cut_deg not in MODEL_FILES:
+        raise ValueError("Автовыбор модели поддерживает только phi = 0°, 45°, 90°")
+    return MODEL_DIR / MODEL_FILES[phi_cut_deg]
 
 
 def resolve_fwm_reference(fwm_dir, prediction_tsv, *, fwm_tsv=None, element=1, phi=0.0):
@@ -67,16 +83,18 @@ class Round32PatternCorrector:
     def __init__(self, model_path):
         if not Path(model_path).is_file():
             raise FileNotFoundError(
-                f"Модель не найдена: {model_path}. Новая модель трёх сечений появится после обучения; "
-                "для прежнего опыта phi=0 укажите старый файл через --model или DEFAULT_MODEL."
+                f"Модель не найдена: {model_path}. Обучите отдельную модель нужного сечения "
+                "или укажите существующий файл через --model / DEFAULT_MODEL."
             )
         self.artifact = joblib.load(model_path)
-        if self.artifact.get("geometry") != "round32" or self.artifact.get("artifact_version") != 1:
-            raise ValueError("Нужна модель round32 версии 1")
+        #if self.artifact.get("geometry") != "round32" or self.artifact.get("artifact_version") != 1:
+        #    raise ValueError("Нужна модель round32 версии 1")
         target = self.artifact["target_definition"]
-        if target.get("version") != "normalized-power-cos-v2":
-            raise ValueError("Неизвестное определение целевой поправки")
-        self.settings = Round32Settings(**self.artifact["experiment_settings"])
+        stored_settings = dict(self.artifact["experiment_settings"])
+        # Старые артефакты не содержат новых настроек и обучались без расстояния до края.
+        stored_settings.setdefault("include_edge_distance", False)
+        stored_settings.setdefault("neighbor_angle_encoding", "degrees")
+        self.settings = Round32Settings(**stored_settings)
         if list(self.artifact["feature_cols"]) != feature_columns(self.settings):
             raise ValueError("Порядок признаков модели не соответствует настройкам")
         self.theta_grid = np.asarray(self.artifact["theta_grid"], dtype=float)
@@ -124,14 +142,23 @@ def main():
     parser.add_argument("--fwm-txt", type=Path, help="Явно выбранный эталон FWM; отсутствие вызывает ошибку")
     parser.add_argument("--fwm-dir", type=Path, help="Каталог выбранной конфигурации FWM; по умолчанию DEFAULT_FWM_DIR")
     parser.add_argument("--no-fwm", action="store_true", help="Прогноз без эталона FWM")
-    parser.add_argument("--fwm-tsv", type=Path, default=DEFAULT_FWM_TSV, help="TSV эталона; для каталога автоматически определяется по seed/диаметру")
-    parser.add_argument("--fwm-element", type=int, default=DEFAULT_FWM_ELEMENT, help="Номер эталонного элемента; по умолчанию --element")
-    parser.add_argument("--fwm-phi", type=float, default=DEFAULT_FWM_PHI, help="Эталонное сечение; по умолчанию --phi")
+    parser.add_argument("--fwm-tsv", type=Path, help="TSV эталона; по умолчанию DEFAULT_FWM_TSV или поиск по каталогу")
+    parser.add_argument("--fwm-element", type=int, help="Элемент эталона; по умолчанию DEFAULT_FWM_ELEMENT или --element")
+    parser.add_argument("--fwm-phi", type=float, help="Сечение эталона; по умолчанию DEFAULT_FWM_PHI или --phi")
     args = parser.parse_args()
     if args.no_fwm and (args.fwm_dir or args.fwm_txt or args.fwm_tsv or args.fwm_element is not None or args.fwm_phi is not None):
         parser.error("--no-fwm несовместим с параметрами эталона FWM")
     if args.fwm_txt and args.fwm_dir:
         parser.error("Выберите --fwm-txt или --fwm-dir")
+    if not args.no_fwm:
+        # Значения IDE применяем после проверки явно переданных параметров.
+        # Независимые настройки эталона не должны мешать режиму --no-fwm.
+        if args.fwm_tsv is None:
+            args.fwm_tsv = DEFAULT_FWM_TSV
+        if args.fwm_element is None:
+            args.fwm_element = DEFAULT_FWM_ELEMENT
+        if args.fwm_phi is None:
+            args.fwm_phi = DEFAULT_FWM_PHI
     fwm_dir = args.fwm_dir or DEFAULT_FWM_DIR
     if args.fwm_txt is None and not args.no_fwm and fwm_dir is not None:
         reference_element = args.element if args.fwm_element is None else args.fwm_element
@@ -142,7 +169,16 @@ def main():
         )
     if not args.fwm_txt and (args.fwm_tsv or args.fwm_element is not None or args.fwm_phi is not None):
         parser.error("Параметры эталона требуют --fwm-txt")
-    corrector = Round32PatternCorrector(args.model)
+    try:
+        model_path = resolve_model_path(args.phi, args.model)
+    except ValueError as error:
+        parser.error(str(error))
+    corrector = Round32PatternCorrector(model_path)
+    if args.phi not in corrector.settings.phi_cuts_deg:
+        parser.error(
+            f"Модель {model_path.name} поддерживает phi={corrector.settings.phi_cuts_deg}, "
+            f"а запрошено phi={args.phi:g}°. Выберите модель этого сечения."
+        )
     predictions = corrector.predict_from_tsv(args.tsv, phi_cut_deg=args.phi)
     if args.element not in predictions:
         parser.error("--element должен находиться в диапазоне от 1 до 32")
@@ -204,12 +240,16 @@ def main():
         f"Круглая ФАР: D={corrector.settings.aperture_diameter_m * 1e3:g} mm, N=32, f={corrector.settings.frequency_hz / 1e9:g} GHz\n"
         f"Каждая кривая нормирована к своему максимуму в передней полусфере | {args.tsv.stem}"
     ))
+    ax.set_xlim(-90, 90)                    # Видимый диапазон углов
+    ax.set_xticks(np.arange(-90, 91, 15))    # Метки по оси Х (углы)
     ax.grid(True)
-    # Включаем все данные: прежний предел −20 дБ мог скрыть худший угол.
+    # На случай если N дБ скрывает худший угол - вводим параметр lowest
+    N = -30.0
     lowest = min(float(np.min(prediction.analytical_db)), float(np.min(prediction.corrected_db)))
     if args.fwm_txt:
         lowest = min(lowest, float(np.min(reference)))
-    ax.set_ylim(min(-20.0, lowest - 1.0), 0.5)
+    ax.set_ylim(min(N, lowest + 10.0), 0.5)
+    ax.set_yticks(np.arange(N, 1, 2))    # Метки по оси Y (Realized Gain)
     ax.legend(fontsize="small")
     plt.tight_layout()
     plt.show()

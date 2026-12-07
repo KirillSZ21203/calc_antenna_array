@@ -1,9 +1,35 @@
+from pathlib import Path
 import joblib
 
-from antarray.ml.common.routes import return_base_path
+path = (
+    Path(__file__).resolve().parent
+    / "ml"
+    / "models"
+    / "gpr_corrector_round32_phi90_r2lambda_v1.joblib"
+)
+
+artifact = joblib.load(path)
+
+print(type(artifact))
+print(*artifact.keys(), '***', *artifact.values(), sep="\n\n")
 
 
-model_path = return_base_path() / "models" / "gpr_corrector_round32_phi0_r2lambda_v1.joblib"
+'''
+Keys:
+geometry
+artifact_version
+pipeline
+feature_cols
+theta_grid
+target_definition
+experiment_settings
+training_domain
+training_info
+'''
+
+'''
+phi = 90
+model_path = return_base_path() / "models" / f"gpr_corrector_round32_phi{phi}_r2lambda_v1.joblib"
 artifacts = joblib.load(model_path)
 
 print(f"Инфо о target: {artifacts['target_definition']}")
@@ -26,12 +52,12 @@ keys_to_print = [
     'elapsed_seconds',
 ]
 
-#for key in keys_to_print:
-#    print(f"{key}: {artifacts['training_info'][key]}", end='\n')
+for key in keys_to_print:
+    print(f"{key}: {artifacts['training_info'][key]}", end='\n')
 
 
-print(artifacts)
-
+# print(artifacts)
+'''
 '''
 gpr_corrector_rect1el_v3.joblib:
 Инфо о target: {'analytical_pattern': 'cos(theta) on the front hemisphere', 

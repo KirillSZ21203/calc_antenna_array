@@ -21,7 +21,7 @@ def normalize_db(values_db: ArrayLike) -> NDArray[np.float64]:
 
 
 def power_cosine_pattern(theta_deg: ArrayLike) -> NDArray[np.float64]:
-    """Возвращает ``cos(theta)`` как ДН по мощности передней полусферы."""
+    """Возвращает cos(theta) как ДН по мощности передней полусферы."""
     theta = np.asarray(theta_deg, dtype=float)
     if np.any((theta < -90.0) | (theta > 90.0)):
         raise ValueError("Модель cos(theta) определена здесь только для theta от -90 до 90 градусов")
@@ -60,7 +60,7 @@ def apply_correction_db(
     *,
     normalize: bool = True,
 ) -> NDArray[np.float64]:
-    """Складывает аналитику и поправку в дБ без ограничения выходного диапазона."""
+    """Складывает аналитический расчет и поправку в дБ без ограничения выходного диапазона."""
     analytical = np.asarray(analytical_db, dtype=float)
     correction = np.asarray(correction_db, dtype=float)
     if analytical.shape != correction.shape:

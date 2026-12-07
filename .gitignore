@@ -10,7 +10,6 @@ __pycache__/
 antarray/__pycache__/
 antarray/ml/__pycache__/
 antarray/ml/common/__pycache__
-antarray/ml/single_element
 antarray/ml/fwm_exports/Farfield_Export_10GHz_2el
 antarray/ml/models/old/
 
@@ -19,17 +18,9 @@ tests/__pycache__/
 
 # Прочее
 docs/
-files_from_colab/
-To-do.txt
 AGENTS.md
-2_el_default.tsv
-2_el_phi_0_theta_0.tsv
-VKR_PLAN_2026-10-08.md
-calc_array.egg-info/
-macros/README_RectAperture_2el.md
 macros/ParametricFarfieldExport_RectAperture_2el.bas
-PROJECT_GUIDE.md
-round32_D150_seed01_2026-09-15_15.58.14.tsv.json
+New Folder/
 
 # Окружения
 .venv/
