@@ -2,9 +2,7 @@ Option Explicit
 
 ' CST Studio Suite: run as a Control Macro in the solved 3D project.
 ' The selected TSV must match the geometry and port numbering in CST.
-Private Const PROJECT_ROOT As String = "C:\Users\kiril\OneDrive\Desktop\Student\Prog_diplom\Magister\calc_array"
-Private Const DEFAULT_TSV As String = "tsv files\round32_D150_seed01_2026-09-20_11.01.02.tsv"
-Private Const OUTPUT_PARENT As String = "antarray\ml\fwm_exports\Farfield_Export_10GHz_32el_Random"
+Private Const DEFAULT_TSV As String = "antarray\ml\round32\round32_tsv_files\round32_D150_seed01_2026-09-20_11.01.02.tsv"
 Private Const MONITOR_NAME As String = "Farfield (PAA_FA_FREQ)"
 Private Const PORT_COUNT As Long = 32
 Private Const FREQ_HZ As Double = 10000000000#
@@ -21,13 +19,13 @@ Sub Main()
     Dim x(1 To PORT_COUNT) As Double, y(1 To PORT_COUNT) As Double
 
     ' Each pair is (theta_0, phi_0), degrees. Add pairs to the list as needed.
-    directions = Array(Array(45#, 90#))
+    directions = Array(Array(0#, 0#), Array(0#, 45#), Array(0#, 90#), Array(45#, 0#), Array(45#, 45#), Array(45#, 90#))
 
     On Error GoTo Failed
     stage = "Read geometry TSV"
     Set fso = CreateObject("Scripting.FileSystemObject")
     tsv = Trim$(InputBox("TSV matching this solved CST project (Element = CST port):", _
-                       "Combine farfields at 10 GHz", PROJECT_ROOT & "\" & DEFAULT_TSV))
+                       "Combine farfields at 10 GHz", DEFAULT_TSV))
     If tsv = "" Then Exit Sub
     If Not fso.FileExists(tsv) Then Err.Raise 1101, , "TSV not found: " & tsv
     Set matcher = CreateObject("VBScript.RegExp")
@@ -45,7 +43,9 @@ Sub Main()
     Next portNo
 
     stage = "Prepare export folder"
-    outputDir = PROJECT_ROOT & "\" & OUTPUT_PARENT & "\3D_Patterns"
+    ' From ml/round32/round32_tsv_files to ml/fwm_exports.
+    outputDir = fso.GetParentFolderName(fso.GetParentFolderName(fso.GetParentFolderName(fso.GetAbsolutePathName(tsv))))
+    outputDir = fso.BuildPath(outputDir, "fwm_exports\Farfield_Export_10GHz_32el_Random\3D_Patterns")
     If Not fso.FolderExists(outputDir) Then fso.CreateFolder outputDir
     stamp = Format$(Now, "yyyy-mm-dd_hh.nn.ss")
 
@@ -58,7 +58,7 @@ Sub Main()
             Err.Raise 1104, , "Use theta_0 from 0 to 90 and phi_0 from 0 to less than 360 degrees."
         End If
         label = configId & "_theta_" & AngleText(theta) & "_phi_" & AngleText(phi) & "_" & stamp
-        filename = fso.BuildPath(outputDir, label & ".txt")
+        filename = fso.BuildPath(outputDir, configId & "_" & stamp & "_scan_theta" & AngleText(theta) & "_phi" & AngleText(phi) & ".txt")
         item = baseItem & " [" & label & "]"
         If fso.FileExists(filename) Then Err.Raise 1105, , "Output already exists: " & filename
         If ResultTree.DoesTreeItemExist(item) Then Err.Raise 1106, , "Result already exists: " & item

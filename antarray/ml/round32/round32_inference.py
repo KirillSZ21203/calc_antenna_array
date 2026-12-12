@@ -31,7 +31,7 @@ from antarray.ml.round32.round32_experiment import (
 MODEL_DIR = PROJECT_ROOT / "antarray/ml/models"
 MODEL_FILES = {phi: default_model_filename(settings_for_cut(phi)) for phi in AVAILABLE_PHI_CUTS_DEG}
 DEFAULT_MODEL = None  # None: автоматический выбор по phi; можно задать свой Path.
-DEFAULT_TSV = PROJECT_ROOT / "tsv files/round32_D150_seed13_2026-10-25_13.40.28.tsv"
+DEFAULT_TSV = PROJECT_ROOT / "antarray/ml/round32/round32_tsv_files/round32_D150_seed13_2026-10-25_13.40.28.tsv"
 DEFAULT_ELEMENT = 17
 DEFAULT_PHI = 0.0
 DEFAULT_FWM_DIR = (

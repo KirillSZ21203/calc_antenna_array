@@ -5,7 +5,7 @@ path = (
     Path(__file__).resolve().parent
     / "ml"
     / "models"
-    / "gpr_corrector_round32_phi90_r2lambda_v1.joblib"
+    / "round32_partials_2d_extended_v1.joblib"
 )
 
 artifact = joblib.load(path)

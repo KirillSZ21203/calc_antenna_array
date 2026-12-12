@@ -1,34 +1,44 @@
 import sys
+from types import SimpleNamespace
 import numpy as np
 import pytest
-from types import SimpleNamespace
 from antarray.ml.round32 import array2d_inference as inference
+from antarray.ml.round32.round32_experiment import default_settings
+from dataclasses import asdict
 
 
-@pytest.mark.parametrize("arguments,expected_seed,expected_phi", [
-    (["--seed", "seed13", "--phi", "10"], "seed13", 10),
-    (["--seed", "seed13", "--phi", "10", "--worst"], "seed12", 20),
-])
-def test_selection_and_global_worst(monkeypatch, capsys, arguments, expected_seed, expected_phi):
-    phi, theta = inference.PHI, inference.THETA
-    reference = np.zeros((2, len(phi), len(theta)))
-    reference[0, int(np.flatnonzero(phi == 20)[0]), int(np.flatnonzero(theta == 30)[0])] = -9
-    reference[1, int(np.flatnonzero(phi == 10)[0]), int(np.flatnonzero(theta == 90)[0])] = -30
-    reference[0, phi == 20, np.flatnonzero(theta == 30)[0]] = -23
-    reference[1, phi == 10, np.flatnonzero(theta == 40)[0]] = -24
-    fake = {"kind": "round32_total2d", "phi_deg": phi, "theta_deg": theta,
-            "train_ids": ("seed01",),
-            "pipeline": SimpleNamespace(predict=lambda X: np.zeros((len(X), len(phi) * len(theta))))}
-    data = {"ids": ("seed12", "seed13"), "X": np.zeros((2, 64)),
-            "baseline": np.zeros_like(reference), "reference": reference}
-    monkeypatch.setattr(inference, "HOLDOUT_IDS", data["ids"])
-    monkeypatch.setattr(inference, "INFERENCE_WORST", False)
-    monkeypatch.setattr(inference.joblib, "load", lambda path: fake)
-    monkeypatch.setattr(inference, "prepare_dataset", lambda **kwargs: data)
-    monkeypatch.setattr(sys, "argv", ["infer", "--no-show", "--theta-0", "0", "--phi-0", "0", "--min-fwm-db", "-23", *arguments])
+@pytest.mark.parametrize("kind", ["partial", "total"])
+def test_prediction_without_reference_uses_only_tsv(monkeypatch, tmp_path, kind, capsys):
+    model_path = tmp_path / "model.joblib"
+    model_path.touch()
+    tsv = tmp_path / "new.tsv"
+    rng = np.random.default_rng(42)
+    geo = SimpleNamespace(xy_m=rng.uniform(-.04,.04,(32,2)))
+    monkeypatch.setattr(inference, "load_array_geometry", lambda *args: geo)
+    def unavailable(*args, **kwargs):
+        pytest.fail("Запрошен эталон при автономном прогнозе")
+    for name in ("read_port_gain", "find_files", "read_fwm_map", "selected_configurations"):
+        monkeypatch.setattr(inference, name, unavailable)
+    width = len(inference.PHI)*len(inference.THETA)
+    artifact = dict(kind=inference.MODEL_KIND, cuts=inference.PHI, theta=inference.THETA,
+                    settings=asdict(default_settings()), pipeline=SimpleNamespace(predict=lambda X: np.ones((len(X),width))))
+    monkeypatch.setattr(inference.joblib, "load", lambda _: artifact)
+    monkeypatch.setattr(sys,"argv",["infer","--model",str(model_path),"--tsv",str(tsv),"--kind",kind,"--no-worst","--no-show"])
     inference.main()
-    output = capsys.readouterr().out
-    assert "Общий максимум: seed12, phi=20°, theta=30°" in output
-    assert f"график: {expected_seed}, phi={expected_phi}°" in output
-    section_max = 23 if "--worst" in arguments else 0
-    assert f"Макс. |Δ|={section_max:.4f} дБ" in output
+    assert "new" in capsys.readouterr().out
+
+
+def test_report_compares_same_fwm_mask_and_keeps_all_angles_for_mae(capsys):
+    p = int(np.flatnonzero(inference.PHI == 0)[0])
+    ref = np.zeros((len(inference.PHI), len(inference.THETA)))
+    ref[p, 89] = -24
+    ref[p, 90] = -23
+    for label, amount in (("Аналитика", 6), ("GPR", 3)):
+        curve = ref.copy()
+        curve[p, 89] += 20
+        curve[p, 90] += amount
+        indices, errors = inference.masked_errors(ref, curve, -1, 1, -23)
+        assert inference.report_comparison(ref, curve, indices, errors, p, label) == 90
+        out = capsys.readouterr().out
+        assert f"{label}, двумерная ДН: max |Δ|={amount:.4f} дБ" in out
+        assert f"MAE={(20 + amount) / 3:.4f} дБ" in out

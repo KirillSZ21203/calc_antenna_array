@@ -1,17 +1,27 @@
 import numpy as np
 import pytest
-from antarray.ml.round32.array2d_data import PHI, THETA
-from antarray.ml.round32.array2d_train import cv_error_metrics
+
+from antarray.ml.round32.array2d_data import PHI, THETA, read_port_map
 
 
-def test_cv_reports_full_map_and_restricted_cut_separately():
-    expected = np.zeros((1, len(PHI), len(THETA)))
-    actual = expected.copy()
-    p = np.flatnonzero(PHI == 0)[0]
-    actual[0, p, np.flatnonzero(THETA == 80)[0]] = 3
-    actual[0, p, np.flatnonzero(THETA == 90)[0]] = 10
-    scores = cv_error_metrics(expected, actual, phi_deg=0, theta_min=-80, theta_max=80)
-    assert scores["section_max_db"] == 3
-    assert scores["section_mae_db"] == pytest.approx(3 / 161)
-    assert scores["map_max_db"] == 10
-    assert scores["map_mae_db"] == pytest.approx(13 / (len(PHI) * len(THETA)))
+def test_port_map_reads_all_angles_and_ignores_trailing_columns(tmp_path):
+    path = tmp_path / "round32_D150_seed01_port01_2d.txt"
+    with path.open("w", encoding="utf-8") as file:
+        file.write("Theta [deg.] Phi [deg.] Abs(Grlz)[dBi] Ignored [deg.]\n---\n")
+        for phi in range(360):
+            for theta in range(91):
+                file.write(f"{theta} {phi} {theta + phi / 1000} ignored\n")
+
+    gain = read_port_map(path)
+    assert gain.shape == (len(PHI), len(THETA))
+    assert gain[PHI == 45, THETA == 20].item() == pytest.approx(20.045)
+    assert gain[PHI == 45, THETA == -20].item() == pytest.approx(20.225)
+    assert gain[PHI == -90, THETA == 20].item() == pytest.approx(20.270)
+    assert gain[PHI == -90, THETA == -20].item() == pytest.approx(20.090)
+
+
+def test_port_map_rejects_missing_angular_points(tmp_path):
+    path = tmp_path / "incomplete.txt"
+    path.write_text("Theta [deg.] Phi [deg.] Abs(Grlz)[dBi]\n---\n0 0 -12\n")
+    with pytest.raises(ValueError, match="Нет узла"):
+        read_port_map(path)

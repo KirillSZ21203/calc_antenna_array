@@ -1,110 +1,145 @@
-"""Данные суммарной 2D ДН: одна геометрия и одна карта на решётку."""
+"""Парциальные ДН и суммарные ДН на угловой сетке."""
+from dataclasses import replace
 from pathlib import Path
 import re
 import numpy as np
 from scipy.constants import c
 
 from antarray.arrayfactor import PhaseCalculator
-from antarray.ml.round32.round32_data import load_array_geometry, parse_round32_name
-from antarray.ml.round32.round32_experiment import PROJECT_ROOT, Round32Settings
-
-# TRAIN_IDS = tuple(f"seed{i:02d}" for i in range(1, 12))
-TRAIN_IDS = tuple(
-    f"seed{i:02d}"
-    for i in range(1, 12)
-    if i != 6
+from antarray.ml.round32.round32_data import parse_round32_name
+from antarray.ml.round32.round32_experiment import (
+    PROJECT_ROOT, default_settings,
 )
-HOLDOUT_IDS = tuple(f"seed{i:02d}" for i in range(12, 15))
-SCAN_DIRECTIONS = tuple((theta, phi) for theta in (0, 45, 90) for phi in (0, 45, 90))
+
+SCAN_DIRECTIONS = tuple((theta, phi) for theta in (0, 45) for phi in (0, 45, 90))
 PHI_STEP = 1
 PHI = np.arange(-90., 91., PHI_STEP)
 THETA = np.arange(-90., 91.)
-TSV_DIR = PROJECT_ROOT / "tsv files"
-FWM_DIR = PROJECT_ROOT / "antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random/3D_Patterns"
-SETTINGS = Round32Settings(include_edge_distance=False, train_ids=TRAIN_IDS, holdout_ids=HOLDOUT_IDS)
+TSV_DIR = PROJECT_ROOT / "antarray/ml/round32/round32_tsv_files"
+FWM_DIR = PROJECT_ROOT / "antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random/2D_Summary_Patterns"
+PARTIAL_PATTERN_FOLDER = "2D_Partial_Patterns"
+
+TRAIN_IDS = tuple(f"seed{i:02d}" for i in (1, 2, 3, 4, 5, 7, 8, 9, 10, 11))
+HOLDOUT_IDS = tuple(f"seed{i:02d}" for i in range(12, 15))
+
+MODEL_KIND = "round32_partials_2d_extended_v2"
+MODEL_PATH = PROJECT_ROOT / "antarray/ml/models" / f"{MODEL_KIND}.joblib"
+SETTINGS = replace(default_settings(), train_ids=TRAIN_IDS, holdout_ids=HOLDOUT_IDS)
 FLOOR_DB = -50.0
+PORT_HEADER = re.compile(r"\s*Theta\s*\[deg\.\]\s+Phi\s*\[deg\.\]\s+Abs\(Grlz\)\s*\[dBi\s*\]")
+
+
+def find_port_map_root(fwm_root):
+    """Возвращает путь к папке двумерных парциальных ДН в экспортах FWM."""
+    folder = fwm_root / PARTIAL_PATTERN_FOLDER
+    if folder.is_dir():
+        return folder
+    raise FileNotFoundError(
+        f"Нет двумерных портовых экспортов в {folder}. "
+        "Экспортируйте их макросом FarfieldExport_Round32_PartialPattern_2D.bas."
+    )
+
+
+def read_port_map(path, theta=THETA, phi=PHI):
+    """Читает Abs(Grlz) одного порта и переносит данные на сетку со знаковым θ."""
+    with path.open(encoding="utf-8-sig") as file:
+        if not PORT_HEADER.match(file.readline()):
+            raise ValueError(f"В первых трёх столбцах нужны Theta, Phi и Abs(Grlz) [dBi]: {path}")
+        values = np.loadtxt(file, skiprows=1, usecols=(0, 1, 2), ndmin=2)
+    angles = values[:, :2]
+    if not np.isfinite(values).all() or not np.allclose(angles, np.rint(angles), rtol=0, atol=1e-7):
+        raise ValueError(f"Ожидаются конечное усиление и целые углы с шагом 1°: {path}")
+    t, p = np.rint(angles).astype(int).T
+    if np.any((t < 0) | (t > 180) | (p < 0) | (p > 360)):
+        raise ValueError(f"Нужен сферический экспорт с theta=0...180° и phi=0...360°: {path}")
+    # При наличии замыкающей строки phi = 360° используем исходный phi = 0°
+    keep = (t <= 90) & (p < 360)
+    t, p = t[keep], p[keep]
+    if len(np.unique(t * 360 + p)) != len(t):
+        raise ValueError(f"Повторяющиеся угловые узлы: {path}")
+    source = np.full((91, 360), np.nan)
+    source[t, p] = values[keep, 2]
+    t_signed = np.asarray(theta, dtype=int)[None, :]
+    p_signed = np.asarray(phi, dtype=int)[:, None]
+    gain = source[abs(t_signed), (p_signed + 180 * (t_signed < 0)) % 360]
+    if np.isnan(gain).any():
+        row, col = np.argwhere(np.isnan(gain))[0]
+        raise ValueError(f"Нет узла theta={theta[col]:g}°, phi={phi[row]:g}° в {path}")
+    return gain
+
+
+def read_port_gain(config):
+    """Собирает двумерные ДН всех портов заданной конфигурации по Abs(Grlz) в дБи."""
+    diameter = SETTINGS.aperture_diameter_m * 1e3
+    return np.stack([
+        read_port_map(config.farfield_dir / f"round32_D{diameter:g}_{config.config_id}_port{port:02d}_2d.txt")
+        for port in range(1, SETTINGS.n_elements + 1)
+    ])
+
+
+def normalize_pattern(gain_db):
+    """Нормирует каждую ДН к максимуму по обеим угловым осям."""
+    return gain_db - gain_db.max(axis=(-2, -1), keepdims=True)
+
+
+def blend_total_pattern(analytical_db, gpr_db, weight):
+    """Смешивает нормированные двумерные ДН в дБ и нормирует результат к 0 дБ."""
+    return normalize_pattern(analytical_db + weight * (gpr_db - analytical_db))
 
 
 def scan_tag(theta_0, phi_0):
-    """Суффикс имени экспорта и модели для направления луча."""
+    """Проверяет углы фазирования и формирует суффикс имени суммарного TXT."""
     if not 0 <= theta_0 <= 90 or not -90 <= phi_0 <= 90:
         raise ValueError("Углы сканирования должны быть в диапазонах theta_0=0...90°, phi_0=−90...90°")
     return f"scan_theta{theta_0:g}_phi{phi_0:g}"
 
 
-def scan_model_path(theta_0, phi_0):
-    return PROJECT_ROOT / "antarray/ml/models" / f"gpr_round32_total2d_{scan_tag(theta_0, phi_0)}_v1.joblib"
-
-
-def inference_model_path(theta_0, phi_0):
-    """Для старых опытов по нормали сохраняем прежний путь до появления новой модели."""
-    path = scan_model_path(theta_0, phi_0)
-    if (theta_0, phi_0) == (0, 0) and not path.exists():
-        legacy = path.with_name("gpr_round32_total2d_phi1_v4_min_max_delta.joblib")
-        if legacy.is_file():
-            return legacy
-    return path
-
-
-def model_data_options(artifact, theta_0, phi_0):
-    """Согласует направление и состав эталона с сохранённой моделью."""
-    if (artifact.get("kind") != "round32_total2d"
-            or not np.array_equal(artifact["phi_deg"], PHI)
-            or not np.array_equal(artifact["theta_deg"], THETA)):
-        raise ValueError("Несовместимая модель или угловая сетка")
-    saved_scan = tuple(artifact.get("scan_angles_deg", (0, 0)))
-    if saved_scan != (theta_0, phi_0):
-        raise ValueError(
-            f"Модель обучена для (theta_0, phi_0)={saved_scan}, запрошено {(theta_0, phi_0)}"
-        )
-    return {"theta_0": theta_0, "phi_0": phi_0,
-            "use_components": artifact.get("use_fwm_components", False),
-            "training_geometries": artifact.get("training_geometries", {})}
-
-
-def geometry_features(xy):
-    """Канонический порядок центров исключает зависимость от строк TSV файлов."""
-    xy = np.asarray(xy, float)
-    if xy.shape != (32, 2) or not np.isfinite(xy).all():
-        raise ValueError("Ожидаются координаты 32 элементов в метрах")
-    return xy[np.lexsort((xy[:, 1], xy[:, 0]))].ravel()
-
-
-def analytical_map(xy, theta=THETA, phi=PHI, *, theta_0=0, phi_0=0):
-    """ДН по мощности с cos(theta) и фазированием в направлении (theta_0, phi_0)."""
+def _array_phase(xy, theta, phi, theta_0, phi_0, frequency_hz):
+    """Вычисляет сумму геометрической фазы и фазы возбуждения в радианах."""
     xy = np.asarray(xy, float)
     t, p = np.meshgrid(np.deg2rad(theta), np.deg2rad(phi))
     u, v = np.sin(t) * np.cos(p), np.sin(t) * np.sin(p)
-    phase = (2 * np.pi * SETTINGS.frequency_hz / c) * (u[..., None] * xy[:, 0] + v[..., None] * xy[:, 1])
-    phase += PhaseCalculator(xy[:, 0], xy[:, 1], SETTINGS.frequency_hz).getPhase(phi_0, theta_0)
-    power = np.abs(np.exp(1j * phase).mean(axis=-1)) ** 2 * np.clip(np.cos(t), 0, None)
+    phase = (2 * np.pi * frequency_hz / c) * (u[..., None] * xy[:, 0] + v[..., None] * xy[:, 1])
+    return phase + PhaseCalculator(*xy.T, frequency_hz).getPhase(phi_0, theta_0)
+
+
+def analytical_map(xy, theta=THETA, phi=PHI, *, theta_0=0, phi_0=0):
+    """Строит нормированную суммарную ДН с множителем мощности cos(θ)."""
+    phase = _array_phase(xy, theta, phi, theta_0, phi_0, SETTINGS.frequency_hz)
+    power = np.abs(np.exp(1j * phase).mean(axis=-1)) ** 2 * np.clip(np.cos(np.deg2rad(theta)), 0, None)
     db = 10 * np.log10(np.maximum(power, 10 ** (FLOOR_DB / 10)))
     return db - db.max()
 
 
-def read_fwm_map(path, theta=THETA, phi=PHI, *, use_components=False):
-    """Извлекает значения на исходной сетке theta и phi без перестановки углов."""
+def scalar_sum_pattern(gain_dbi, xy, frequency_hz, scan):
+    """Строит суммарную ДН из парциальных усилений и аналитически заданных фаз."""
+    if tuple(scan) not in SCAN_DIRECTIONS:
+        raise ValueError(f"Допустимые направления фазирования: {SCAN_DIRECTIONS}")
+    phase = _array_phase(xy, THETA, PHI, *scan, frequency_hz)
+    # Один общий сдвиг сохраняет относительные уровни портов и итоговую форму.
+    amplitude = 10**((gain_dbi - gain_dbi.max()) / 20)
+    field = np.sum(amplitude.transpose(1, 2, 0) * np.exp(1j * phase), axis=-1)
+    power = np.abs(field)**2
+    return normalize_pattern(10 * np.log10(np.maximum(power, np.finfo(float).tiny)))
+
+
+def read_fwm_map(path, theta=THETA, phi=PHI):
+    """Читает Abs(Dir.) суммарной ДН на заданной сетке и нормирует к максимуму."""
     path = Path(path)
     with path.open(encoding="utf-8-sig") as file:
         fields = re.findall(r"([^\[]+)\[([^\]]+)\]", file.readline())
     by_name = {"".join(name.split()): (i, unit.strip().lower()) for i, (name, unit) in enumerate(fields)}
-    names = ("Abs(Theta)", "Abs(Phi)") if use_components else ("Abs(Dir.)",)
-    for name in names:
-        if name not in by_name or by_name[name][1] != "dbi":
-            raise ValueError(f"В экспорте нужен столбец {name} в дБи: {path}")
-    columns = (0, 1, *(by_name[name][0] for name in names))
+    if "Abs(Dir.)" not in by_name or by_name["Abs(Dir.)"][1] != "dbi":
+        raise ValueError(f"В экспорте нужен столбец Abs(Dir.) в дБи: {path}")
+    columns = (0, 1, by_name["Abs(Dir.)"][0])
     values = np.loadtxt(path, skiprows=2, usecols=columns, ndmin=2)
     if not np.isfinite(values).all():
         raise ValueError(f"NaN/inf в {path}")
-    # Все Abs только целые градусы; дубли не допускаются.
+    # Все Abs только целые градусы; дубли не допускаются
     angles = values[:, :2]
     if not np.allclose(angles, np.rint(angles), rtol=0, atol=1e-7):
         raise ValueError(f"Угловая сетка не целочисленная: {path}")
     gain_db = values[:, 2]
-    if use_components:
-        # 10 log10(10**(Theta/10) + 10**(Phi/10)) без округления в линейной шкале.
-        db_factor = np.log(10.0) / 10.0
-        gain_db = np.logaddexp(values[:, 2] * db_factor, values[:, 3] * db_factor) / db_factor
     lookup = {}
     for (t, p), gain in zip(np.rint(angles).astype(int), gain_db):
         if (t, p) in lookup:
@@ -123,12 +158,13 @@ def read_fwm_map(path, theta=THETA, phi=PHI, *, use_components=False):
 
 def find_files(tsv_dir=TSV_DIR, fwm_dir=FWM_DIR, ids=TRAIN_IDS + HOLDOUT_IDS, *,
                theta_0=0, phi_0=0):
+    """Подбирает геометрию по seed и суммарный FWM-эталон по seed и углам фазирования."""
     tag = scan_tag(theta_0, phi_0)
     fwm_dir = Path(fwm_dir)
     tsv_dir = Path(tsv_dir)
     for directory in (tsv_dir, fwm_dir):
         if not directory.is_dir():
-            raise FileNotFoundError(f"Нет папки: {directory}")
+            raise FileNotFoundError(f"Нет папки для {tag}: {directory}")
     result = {}
     for seed in ids:
         prefix = f"round32_D150_{seed}_*"
@@ -147,39 +183,12 @@ def find_files(tsv_dir=TSV_DIR, fwm_dir=FWM_DIR, ids=TRAIN_IDS + HOLDOUT_IDS, *,
                 path = paths[0]
                 parse_round32_name(path.stem.removesuffix(f"_{tag}"))
                 result[seed][extension] = path
-    missing = [f"{seed}: {ext}" for seed in ids for ext in (".tsv", ".txt") if ext not in result.get(seed, {})]
+    missing = [
+        f"{seed}: {ext} в {directory}"
+        for seed in ids
+        for ext, directory in ((".tsv", tsv_dir), (".txt", fwm_dir))
+        if ext not in result[seed]
+    ]
     if missing:
         raise FileNotFoundError(f"Не хватает данных для {tag}: " + ", ".join(missing))
     return result
-
-
-def prepare_dataset(tsv_dir=TSV_DIR, fwm_dir=None, ids=TRAIN_IDS + HOLDOUT_IDS, *,
-                    theta_0=0, phi_0=0, use_components=False, training_geometries=None):
-    if fwm_dir is None:
-        fwm_dir = FWM_DIR
-    registry = find_files(tsv_dir, fwm_dir, ids, theta_0=theta_0, phi_0=phi_0)
-    X, y, baselines, references, seen = [], [], [], [], {}
-    for seed in ids:
-        files = registry[seed]
-        geometry = load_array_geometry(files[".tsv"], SETTINGS)
-        if training_geometries and geometry.geometry_sha256 in training_geometries:
-            train_seed = training_geometries[geometry.geometry_sha256]
-            raise ValueError(f"Геометрия проверочной решётки {seed} совпадает с обучающей {train_seed}")
-        if geometry.geometry_sha256 in seen:
-            raise ValueError(f"Одинаковая геометрия {seed} и {seen[geometry.geometry_sha256]}")
-        seen[geometry.geometry_sha256] = seed
-        x = geometry_features(geometry.xy_m)
-        base = analytical_map(geometry.xy_m, theta_0=theta_0, phi_0=phi_0)
-        reference = read_fwm_map(files[".txt"], use_components=use_components)
-        X.append(x)
-        y.append((reference - base).ravel())
-        baselines.append(base)
-        references.append(reference)
-    return {"ids": tuple(ids), "X": np.asarray(X), "y": np.asarray(y),
-            "baseline": np.asarray(baselines), "reference": np.asarray(references), "files": registry,
-            "geometry_by_hash": seen}
-
-
-if __name__ == "__main__":
-    from antarray.ml.round32.array2d_inference import main
-    main()

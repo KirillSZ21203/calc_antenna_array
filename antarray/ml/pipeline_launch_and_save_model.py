@@ -170,7 +170,7 @@ def main() -> None:
         prepared_jobs = []
         for settings, filename in jobs:
             prepared, summary = prepare_data_round32(
-                args.tsv_dir or PROJECT_ROOT / "tsv files",
+                args.tsv_dir or PROJECT_ROOT / "antarray/ml/round32/round32_tsv_files",
                 args.farfield_root or PROJECT_ROOT / "antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random",
                 settings=settings,
             )

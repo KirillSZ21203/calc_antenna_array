@@ -17,7 +17,9 @@ antarray/ml/models/old/
 tests/__pycache__/
 
 # Прочее
-docs/
+docs/*
+!docs/README_array2d.md
+!docs/ARRAY2D_PORT_GAIN.md
 AGENTS.md
 macros/ParametricFarfieldExport_RectAperture_2el.bas
 New Folder/

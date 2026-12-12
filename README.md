@@ -1,6 +1,6 @@
 # calc_array — расчёт и ML-коррекция диаграмм направленности ФАР
 
-Программная часть магистерской выпускной квалификационной работы (ВКР) по повышению точности расчёта диаграмм направленности (ДН) фазированных антенных решёток (ФАР). Версия пакета: **0.20**. Сверено с рабочей копией **20 октября 2026 года**.
+Программная часть магистерской выпускной квалификационной работы (ВКР) по повышению точности расчёта диаграмм направленности (ДН) фазированных антенных решёток (ФАР).
 
 Проект сочетает аналитический расчёт и машинное обучение (ML). Регрессия на основе гауссовских процессов — Gaussian Process Regression (GPR) — предсказывает поправку к аналитической ДН. Эталонами служат результаты полноволнового моделирования — Full-Wave Modeling (FWM).
 
@@ -43,7 +43,7 @@ ML-модели реализованы для `rect1el` — прямоуголь
 
 Каждая кривая нормируется к своему максимуму: исследуется **форма**, а абсолютный Realized Gain не восстанавливается. Модель round32 описывает парциальные ДН, а не результирующее поле всей ФАР.
 
-Комплексные поля и их фазы также не восстанавливаются. Нормированные ДН мощности нельзя сложить в дБ и получить полную ДН решётки.
+В эксперименте round32 предсказывается нормированная мощность. В [array2d](docs/README_array2d.md) модель прогнозирует реализованное усиление портов, а суммарная ДН рассчитывается в скалярном приближении с аналитическим фазированием.
 
 Наличие сохранённой модели не означает завершения эксперимента. Для выводов ВКР нужны метрики на отложенных конфигурациях, сравнение с аналитикой, анализ ошибок и воспроизводимые параметры запуска.
 
@@ -59,7 +59,7 @@ calc_array/
 ├── main_optimize_random.py          случайный поиск без симметрии
 ├── main_optimize_random_symmetry.py случайный поиск с симметрией
 ├── examples/                       примеры заданий
-├── tsv files/                      геометрии для FWM и ML
+├── antarray/ml/round32/round32_tsv_files/                      геометрии для FWM и ML
 ├── macros/                         материалы подготовки и экспорта FWM
 ├── antarray/
 │   ├── arrayfactor.py               фазирование и множитель решётки
@@ -151,7 +151,7 @@ python -m venv .venv
 ~~~toml
 [general]
 frequency = 10e9
-coord_tsv = "tsv files/round32_D150_seed09_2026-09-18_16.02.24.tsv"
+coord_tsv = "antarray/ml/round32/round32_tsv_files/round32_D150_seed09_2026-09-18_16.02.24.tsv"
 scan_phi = 0
 scan_theta = 0
 
@@ -242,7 +242,7 @@ Element  X  Y  Z  Magnitude  Phase  Phi  Theta  Gamma
 ### 5.3. Имена и связь файлов
 
 ~~~text
-tsv files/
+antarray/ml/round32/round32_tsv_files/
 └── round32_D150_seed09_2026-09-18_16.02.24.tsv
 
 antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random/
@@ -605,7 +605,7 @@ python -m antarray.ml.round32.round32_inference --phi 90 --no-fwm
 Рабочий пример для существующей модели 0°:
 
 ~~~powershell
-python -m antarray.ml.round32.round32_inference --phi 0 --tsv "tsv files/round32_D150_seed09_2026-09-18_16.02.24.tsv" --element 5 --fwm-element 5 --fwm-txt "antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random/round32_D150_seed09_2026-09-22_13.59.39/round32_D150_seed09_port05_phi000.txt"
+python -m antarray.ml.round32.round32_inference --phi 0 --tsv "antarray/ml/round32/round32_tsv_files/round32_D150_seed09_2026-09-18_16.02.24.tsv" --element 5 --fwm-element 5 --fwm-txt "antarray/ml/fwm_exports/Farfield_Export_10GHz_32el_Random/round32_D150_seed09_2026-09-22_13.59.39/round32_D150_seed09_port05_phi000.txt"
 ~~~
 
 Доступны `--fwm-dir`, `--fwm-tsv`, `--fwm-element`, `--fwm-phi`. Одновременно `--fwm-dir` и `--fwm-txt` запрещены. `resolve_fwm_reference` связывает каталог с его TSV по seed/диаметру.
@@ -623,7 +623,7 @@ corrector = Round32PatternCorrector(
     "antarray/ml/models/gpr_corrector_round32_phi0_r2lambda_v1.joblib"
 )
 predictions = corrector.predict_from_tsv(
-    "tsv files/round32_D150_seed09_2026-09-18_16.02.24.tsv",
+    "antarray/ml/round32/round32_tsv_files/round32_D150_seed09_2026-09-18_16.02.24.tsv",
     phi_cut_deg=0.0,
 )
 
@@ -744,3 +744,5 @@ SHA-256 остаётся. При полном удалении `hashlib` зам�
 - **Геометрия/оптимизация:** ML проверяет центры внутри круга, но не контуры, зазоры и запас до края. Это проверять при генерации/FWM. Формализовать главный лепесток, УБЛ и область интегрирования КНД.
 
 Приоритет: исправить выбор эталона и фиксацию набора, получить воспроизводимое сравнение phi = 0° и оформить результаты. SVD, новые признаки и частотное расширение проводить отдельными опытами, чтобы можно было объяснить источник улучшения.
+
+Обучение на парциальных ДН, фазирование и карта ошибок описаны в [инструкции array2d](docs/README_array2d.md).

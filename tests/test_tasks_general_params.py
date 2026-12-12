@@ -35,7 +35,7 @@ def test_frequency_error():
 def test_geometry_tsv_elements_count():
     toml = """
 [general]
-coord_tsv = "tsv files/testdata/example_01.tsv"
+coord_tsv = "tests/data/example_01.tsv"
 
 [[tasks]]
 """
@@ -87,7 +87,7 @@ def test_geometry_duplicate_coord():
     toml = """
 [general]
 frequency = 1e9
-coord_tsv = "tsv files/testdata/example_01.tsv"
+coord_tsv = "tests/data/example_01.tsv"
 coord_x = [0.1, 0.2, 0.3, 0.4, 0.5]
 coord_y = [1.0, 2.0, 3.0, 4.0, 5.0]
 
@@ -152,8 +152,8 @@ def test_magnitudes_tsv():
     toml = """
 [general]
 frequency = 1e9
-coord_tsv = "tsv files/testdata/example_01.tsv"
-mag_tsv = "tsv files/testdata/example_01.tsv"
+coord_tsv = "tests/data/example_01.tsv"
+mag_tsv = "tests/data/example_01.tsv"
 
 [[tasks]]
 """
@@ -172,7 +172,7 @@ def test_magnitudes_duplicate():
 frequency = 1e9
 coord_x = [0.1, 0.2, 0.3, 0.4, 0.5]
 coord_y = [1.0, 2.0, 3.0, 4.0, 5.0]
-mag_tsv = "tsv files/testdata/example_01.tsv"
+mag_tsv = "tests/data/example_01.tsv"
 mag = [1.1, 2.1, 3.1, 4.1, 5.1]
 
 [[tasks]]
@@ -220,8 +220,8 @@ def test_phases_tsv():
     toml = """
 [general]
 frequency = 1e9
-coord_tsv = "tsv files/testdata/example_01.tsv"
-phases_tsv = "tsv files/testdata/example_01.tsv"
+coord_tsv = "tests/data/example_01.tsv"
+phases_tsv = "tests/data/example_01.tsv"
 
 [[tasks]]
 """

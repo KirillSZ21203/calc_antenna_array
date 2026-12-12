@@ -175,7 +175,7 @@ def features_for_cut(xy_m, phi_cut_deg, settings: Round32Settings):
     return X, counts
 
 
-def load_farfield_curve(path, phi_cut_deg, theta_grid):
+def read_farfield_gain(path, phi_cut_deg, theta_grid):
     """Берёт только реальные узлы передней полусферы, без интерполяции меток."""
     frame = parse_txtfile(path)
     if not np.allclose(frame.phi_deg, phi_cut_deg, rtol=0, atol=1e-8):
@@ -186,7 +186,11 @@ def load_farfield_curve(path, phi_cut_deg, theta_grid):
     front = frame[frame.theta_deg.between(-90.0, 90.0)]
     if len(front) != len(theta_grid) or not np.allclose(front.theta_deg, theta_grid, rtol=0, atol=1e-8):
         raise ValueError(f"Неполная реальная сетка theta −90...90° с шагом 1°: {path}")
-    return front.gain_dbi.to_numpy(), sha256(Path(path).read_bytes()).hexdigest()
+    return front.gain_dbi.to_numpy()
+
+
+def load_farfield_curve(path, phi_cut_deg, theta_grid):
+    return read_farfield_gain(path, phi_cut_deg, theta_grid), sha256(Path(path).read_bytes()).hexdigest()
 
 
 def prepare_data_round32(tsv_dir, farfield_root, *, settings: Round32Settings | None = None):
